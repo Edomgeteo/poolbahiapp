@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Pool Bahía · Piscina climatizada en Riosucio</title>
+<meta name="description" content="Pool Bahía: piscina climatizada en Riosucio, Caldas. Precios del pasadía, horarios, eventos y reservas por WhatsApp.">
+<meta name="theme-color" content="#0a1840">
+<meta property="og:title" content="Pool Bahía · Piscina climatizada">
+<meta property="og:description" content="Pasadía, horarios y eventos. Reserva por WhatsApp.">
+<meta property="og:image" content="icon-512.png">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+:root{--tx:#eef3ff;--mu:#a9b9e6;--bd:rgba(255,255,255,.14);--ok:#4ade80;--bad:#fb7185;--ac:#5b8cff;--wa:#25d366}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;color:var(--tx);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#040917;overflow-x:clip}
+body::before{content:'';position:fixed;inset:0;z-index:-1;background:radial-gradient(700px 520px at 15% -8%,rgba(64,118,255,.55),transparent 70%),radial-gradient(620px 520px at 105% 35%,rgba(22,148,230,.3),transparent 70%),radial-gradient(800px 600px at 50% 120%,rgba(46,76,190,.35),transparent 70%),linear-gradient(180deg,#0a1840,#040917 75%)}
+a{color:inherit}
+.w{max-width:720px;margin:auto;padding:0 16px}
+.card{background:linear-gradient(160deg,rgba(40,64,140,.55),rgba(14,26,66,.72));border:1px solid var(--bd);border-radius:24px;padding:18px;margin:14px 0;box-shadow:inset 0 1px 0 rgba(255,255,255,.14),0 8px 22px rgba(0,0,0,.3)}
+h2{font-size:22px;margin:0 0 10px;line-height:1.2}
+.mu{color:var(--mu);font-size:14px}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;padding:15px 18px;border:0;border-radius:999px;font:700 17px/1.2 inherit;color:#fff;text-decoration:none;cursor:pointer;background:linear-gradient(135deg,#6b97ff,#2f56e0);box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 8px 20px rgba(47,86,224,.4)}
+.btn.wa{background:linear-gradient(135deg,#3ee37a,#1da851);box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 8px 20px rgba(29,168,81,.35)}
+.btn.gl{background:rgba(255,255,255,.1);border:1px solid var(--bd);box-shadow:inset 0 1px 0 rgba(255,255,255,.14)}
+.btn:focus-visible,input:focus-visible,select:focus-visible,.cd:focus-visible{outline:3px solid #9fc0ff;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:5;background:rgba(6,14,40,.92);border-bottom:1px solid rgba(255,255,255,.06)}
+.top .w{display:flex;align-items:center;gap:10px;padding-top:10px;padding-bottom:10px}
+.top img{width:36px;height:36px;border-radius:50%}
+.top b{flex:1;font-size:17px}
+.top nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}.top nav::-webkit-scrollbar{display:none}
+.top nav a{flex:none;text-decoration:none;font-size:14px;font-weight:600;color:var(--mu);padding:8px 10px;border-radius:999px}
+.top nav a:hover{background:rgba(255,255,255,.08);color:#fff}
+@media(max-width:560px){.top nav{display:none}}
+.hero{text-align:center;padding:34px 0 10px}
+.hero img{width:120px;height:120px;border-radius:32px;box-shadow:0 0 0 4px rgba(255,255,255,.14),0 16px 40px rgba(0,0,0,.45)}
+.hero h1{font-size:clamp(34px,9vw,50px);line-height:1.05;margin:18px 0 6px}
+.hero p{margin:0 auto 18px;max-width:440px;color:#c9d6ff;font-size:17px}
+.est{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;padding:7px 14px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid var(--bd);margin-bottom:18px}
+.est i{width:10px;height:10px;border-radius:50%;background:var(--mu)}.est.ab i{background:var(--ok);box-shadow:0 0 0 4px rgba(74,222,128,.25)}.est.ce i{background:var(--bad)}
+.hero .btns{display:grid;gap:10px;max-width:420px;margin:auto}
+</style>
+<header class="top"><div class="w"><img src="icon-192.png" alt=""><b>Pool Bahía</b>
+<nav><a href="#pasadia">Pasadía</a><a href="#horario">Horario</a><a href="#eventos">Eventos</a><a href="#ubicacion">Ubicación</a></nav></div></header>
+
+<main class="w">
+<section class="hero">
+<img src="icon-512.png" alt="Logo de Pool Bahía">
+<h1>Pool Bahía</h1>
+<p>Piscina climatizada en Riosucio, Caldas. Ven a pasar el día o celebra tu evento con nosotros.</p>
+<div class="est" id="est"><i></i><span>Horario de hoy</span></div>
+<div class="btns"><a class="btn wa" id="waTop" href="#">💬 Escríbenos por WhatsApp</a><a class="btn gl" href="#eventos">🎉 Ver fechas para eventos</a></div>
+</section>
+
+<style>
+.pr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:6px}
+.pc{border-radius:20px;padding:16px;color:#fff;box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 6px 16px rgba(0,0,0,.3)}
+.pc b{display:block;font-size:16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pc span{display:block;font-size:26px;font-weight:800;margin-top:4px;font-variant-numeric:tabular-nums}
+.pc.azul{background:linear-gradient(135deg,#3b82f6,#1d4ed8)}.pc.verde{background:linear-gradient(135deg,#22c55e,#15803d)}.pc.bebe{background:linear-gradient(135deg,#4ade80,#16a34a)}.pc.rojo{background:linear-gradient(135deg,#ef4444,#b91c1c)}
+.rg{margin:14px 0 0;padding:0;list-style:none}.rg li{display:flex;gap:10px;padding:8px 0;border-top:1px solid rgba(255,255,255,.08)}
+</style>
+<section class="card" id="pasadia">
+<h2>🏊 Pasadía</h2>
+<p class="mu" style="margin:0 0 10px">Ingreso a la piscina climatizada. Valor por persona:</p>
+<div class="pr" id="precios">
+<div class="pc azul"><b>🔵 Adulto</b><span data-m="azul">$15.000</span></div>
+<div class="pc verde"><b>🟢 Niño</b><span data-m="verde">$12.000</span></div>
+<div class="pc bebe"><b>👶 Bebé</b><span>$10.000</span></div>
+<div class="pc rojo"><b>🔴 Acompañante</b><span data-m="rojo">$5.000</span></div>
+</div>
+<ul class="rg">
+<li><span>🚫</span><span>No se permite ingresar comida ni bebidas propias.</span></li>
+<li><span>🍺</span><span>Tenemos cervezas, licores y micheladas a la venta.</span></li>
+<li><span>💳</span><span>Pagas en efectivo o por transferencia.</span></li>
+</ul>
+</section>
+
+<style>
+.hr{width:100%;border-collapse:collapse;font-size:16px}.hr td{padding:11px 4px;border-top:1px solid rgba(255,255,255,.08)}.hr td:last-child{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.hr tr.hoy td{color:#fff;font-weight:800}.hr tr.hoy td:first-child::after{content:' · hoy';color:#9fc0ff;font-weight:600}
+</style>
+<section class="card" id="horario">
+<h2>🕐 Horario</h2>
+<table class="hr"><tbody id="hrs">
+<tr data-d="1,2,3,4"><td>Lunes a jueves</td><td>1:00 p. m. – 10:00 p. m.</td></tr>
+<tr data-d="5,6"><td>Viernes y sábado</td><td>1:00 p. m. – 11:00 p. m.</td></tr>
+<tr data-d="0"><td>Domingo</td><td>11:00 a. m. – 10:30 p. m.</td></tr>
+</tbody></table>
+</section>
+
+<style>
+.inc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:10px 0 4px}
+.inc div{display:flex;align-items:center;gap:8px;padding:10px 12px;border-radius:16px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1);font-size:15px;font-weight:600}
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;margin-top:10px}.cal em{font-style:normal;text-align:center;font-size:12px;font-weight:700;color:var(--mu)}
+.cd{aspect-ratio:1;border:1px solid transparent;border-radius:11px;font:700 15px/1 inherit;display:flex;align-items:center;justify-content:center;cursor:pointer;color:#fff;padding:0}
+.cd.lib{background:#0f2a1c;color:#86efac;border-color:#166534}.cd.res{background:#4a1222;color:#fecdd3;border-color:#be123c;cursor:not-allowed}.cd.pas{background:rgba(255,255,255,.04);color:#5b6a95;cursor:default}
+.cd.sel{box-shadow:0 0 0 3px #fff}.cd.hoy{outline:2px solid #ffd166;outline-offset:1px}
+.cn{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:6px}.cn b{font-size:18px}
+.cn button{width:44px;height:44px;border-radius:50%;border:1px solid var(--bd);background:rgba(255,255,255,.1);color:#fff;font-size:22px;cursor:pointer}
+.leg{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--mu);margin-top:10px}.leg span{display:inline-flex;align-items:center;gap:6px}.leg i{width:14px;height:14px;border-radius:4px;display:inline-block}
+label{display:block;margin:10px 0 0;font-size:14px;color:var(--mu)}
+input,select{width:100%;margin-top:5px;padding:12px 14px;font:16px inherit;color:var(--tx);background:rgba(255,255,255,.07);border:1px solid var(--bd);border-radius:14px}
+select option{background:#0b1433}
+.row2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.av{margin-top:10px;padding:10px 12px;border-radius:14px;font-size:15px;font-weight:600;display:none}.av.ok{display:block;background:#0f2a1c;color:#86efac}.av.no{display:block;background:#4a1222;color:#fecdd3}
+</style>
+<section class="card" id="eventos">
+<h2>🎉 Eventos</h2>
+<p class="mu" style="margin:0">Cumpleaños, bodas, integraciones, despedidas de colegio y más. El alquiler incluye:</p>
+<div class="inc"><div>🏊 Piscina climatizada</div><div>🏛️ Salón de eventos</div><div>📺 Televisor</div><div>🔊 Parlante</div><div>📶 Internet</div></div>
+<p style="margin:12px 0 0;padding:12px 14px;border-radius:16px;background:rgba(255,209,102,.12);border:1px solid rgba(255,209,102,.35);font-size:15px">📌 <b>Separa tu fecha con el 35%</b> del valor del evento, en efectivo o por transferencia.</p>
+<p class="mu" style="margin:14px 0 0">Mira qué días están libres y elige el tuyo:</p>
+<div class="cn"><button type="button" id="mAnt" aria-label="Mes anterior">‹</button><b id="mTit">Mes</b><button type="button" id="mSig" aria-label="Mes siguiente">›</button></div>
+<div class="cal" id="cal"></div>
+<div class="leg"><span><i style="background:#0f2a1c;border:1px solid #166534"></i>Disponible</span><span><i style="background:#4a1222;border:1px solid #be123c"></i>Reservado</span><span><i style="background:rgba(255,255,255,.06)"></i>Ya pasó</span></div>
+<p class="mu" id="calMsg" style="margin:8px 0 0"></p>
+
+<h2 style="margin-top:22px;font-size:19px">Pide tu cotización</h2>
+<form id="fEv" novalidate>
+<div class="row2"><label>Fecha<input id="fFe" type="date" required></label><label>Personas<input id="fPe" type="number" min="1" inputmode="numeric" placeholder="Ej: 40"></label></div>
+<div class="av" id="fAv"></div>
+<label>Tipo de evento<select id="fTi"><option>Cumpleaños</option><option>Boda</option><option>Integración</option><option>Despedida de colegio</option><option>Primera comunión</option><option>Otro</option></select></label>
+<label>Tu nombre<input id="fNo" autocomplete="name" placeholder="Ej: Laura Gómez"></label>
+<button class="btn wa" style="margin-top:14px" type="submit">💬 Enviar por WhatsApp</button>
+</form>
+</section>
+
+<section class="card" id="ubicacion">
+<h2>📍 Ubicación</h2>
+<p style="margin:0 0 12px">Riosucio, Caldas</p>
+<div style="display:grid;gap:10px"><a class="btn gl" id="maps" href="#" target="_blank" rel="noopener">🗺️ Ver en Google Maps</a><a class="btn wa" id="waBot" href="#">💬 +57 321 202 3497</a></div>
+</section>
+<p class="mu" style="text-align:center;margin:20px 0 40px">© Pool Bahía · Riosucio, Caldas</p>
+</main>
+
+<script>
+{
+// ---------- Datos que puedes cambiar fácilmente ----------
+const WA='573212023497';
+const MAPS='https://maps.app.goo.gl/ACsFDGTYv2cmFsTN8';
+const SB='https://zhotvvapkhcfkgaskjxw.supabase.co',KEY='sb_publishable_JhxggMV9J6dKIN_NoEr2Sw_GXdLvFqy';
+// Horario: día de la semana (0 = domingo) → [abre, cierra] en minutos
+const H={0:[660,1350],1:[780,1320],2:[780,1320],3:[780,1320],4:[780,1320],5:[780,1380],6:[780,1380]};
+// ---------------------------------------------------------
+const $=s=>document.querySelector(s),pad=n=>String(n).padStart(2,'0');
+const wa=t=>'https://wa.me/'+WA+'?text='+encodeURIComponent(t);
+const money=n=>'$'+Math.round(n).toLocaleString('es-CO');
+const hm=m=>{const h=Math.floor(m/60),mi=m%60,ap=h>=12?'p. m.':'a. m.';return (h%12||12)+(mi?':'+pad(mi):'')+' '+ap};
+$('#waTop').href=$('#waBot').href=wa('Hola Pool Bahía, quiero información sobre el pasadía 🏊');
+$('#maps').href=MAPS;
+
+// Hora de Colombia, para saber si está abierto
+const bog=()=>{const p=new Intl.DateTimeFormat('en-US',{timeZone:'America/Bogota',weekday:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date()),g=t=>p.find(x=>x.type===t).value;
+return{dw:['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(g('weekday')),min:+g('hour')*60+ +g('minute'),ymd:g('year')+'-'+g('month')+'-'+g('day')}};
+const now=bog();
+document.querySelectorAll('#hrs tr').forEach(r=>{if(r.dataset.d.split(',').includes(String(now.dw)))r.classList.add('hoy')});
+{const[a,c]=H[now.dw],e=$('#est'),s=e.querySelector('span');
+if(now.min>=a&&now.min<c){e.classList.add('ab');s.textContent='Abierto ahora · hasta las '+hm(c)}
+else if(now.min<a){e.classList.add('ce');s.textContent='Cerrado · hoy abrimos a la '+hm(a)}
+else{const n=H[(now.dw+1)%7];e.classList.add('ce');s.textContent='Cerrado · mañana abrimos a la '+hm(n[0])}}
+
+// Precios actuales desde la app (si no hay conexión, quedan los de la página)
+const rpc=(fn,b)=>fetch(SB+'/rest/v1/rpc/'+fn,{method:'POST',headers:{apikey:KEY,'Content-Type':'application/json'},body:JSON.stringify(b||{})}).then(r=>r.ok?r.json():Promise.reject(r.status));
+rpc('info_precios').then(L=>L.forEach(p=>{const e=document.querySelector('[data-m="'+p.manilla+'"]');if(e)e.textContent=money(p.precio)})).catch(()=>{});
+
+// Calendario de disponibilidad para eventos
+let OC=new Set(),OK=false,off=0,sel='';
+const MES=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
+const draw=()=>{const[y0,m0]=now.ymd.split('-').map(Number),d=new Date(y0,m0-1+off,1),y=d.getFullYear(),mo=d.getMonth(),n=new Date(y,mo+1,0).getDate(),sh=(d.getDay()+6)%7;
+$('#mTit').textContent=MES[mo][0].toUpperCase()+MES[mo].slice(1)+' '+y;$('#mAnt').disabled=off<=0;$('#mAnt').style.opacity=off<=0?.35:1;
+let h=['L','M','M','J','V','S','D'].map(x=>'<em>'+x+'</em>').join('')+'<span></span>'.repeat(sh);
+for(let k=1;k<=n;k++){const f=y+'-'+pad(mo+1)+'-'+pad(k),ps=f<now.ymd,oc=OC.has(f);
+h+='<button type="button" class="cd '+(ps?'pas':oc?'res':'lib')+(f===sel?' sel':'')+(f===now.ymd?' hoy':'')+'" data-f="'+f+'"'+(ps?' disabled':'')+' aria-label="'+k+' de '+MES[mo]+(ps?'':oc?', reservado':', disponible')+'">'+k+'</button>'}
+$('#cal').innerHTML=h};
+$('#cal').addEventListener('click',e=>{const b=e.target.closest('.cd');if(!b||b.disabled)return;const f=b.dataset.f;
+if(OC.has(f)){$('#calMsg').textContent='Ese día ya está reservado. Elige otro día en verde.';return}
+sel=f;$('#fFe').value=f;check();draw();$('#calMsg').textContent='';$('#fPe').focus({preventScroll:true});$('#fEv').scrollIntoView({behavior:'smooth',block:'center'})});
+$('#mAnt').onclick=()=>{if(off>0){off--;draw()}};$('#mSig').onclick=()=>{if(off<12){off++;draw()}};
+const check=()=>{const f=$('#fFe').value,a=$('#fAv');a.className='av';if(!f||!OK)return;
+if(f<now.ymd){a.className='av no';a.textContent='Esa fecha ya pasó.'}
+else if(OC.has(f)){a.className='av no';a.textContent='🔴 Ese día ya está reservado. Elige otra fecha.'}
+else{a.className='av ok';a.textContent='🟢 ¡Ese día está disponible!'}};
+$('#fFe').min=now.ymd;$('#fFe').addEventListener('change',()=>{sel=$('#fFe').value;check();draw()});
+draw();
+{const[y,m]=now.ymd.split('-').map(Number),h=new Date(y,m+12,1);
+rpc('info_ocupados',{p_desde:now.ymd,p_hasta:h.getFullYear()+'-'+pad(h.getMonth()+1)+'-01'}).then(L=>{OC=new Set(L.map(x=>String(x.fecha).slice(0,10)));OK=true;draw();check()})
+.catch(()=>{$('#calMsg').textContent='No pudimos cargar la disponibilidad. Escríbenos por WhatsApp y te confirmamos la fecha.'})}
+
+// Cotización por WhatsApp con el mensaje ya escrito
+$('#fEv').addEventListener('submit',e=>{e.preventDefault();const f=$('#fFe').value,p=$('#fPe').value,t=$('#fTi').value,no=$('#fNo').value.trim();
+if(!f){$('#fFe').focus();const a=$('#fAv');a.className='av no';a.textContent='Elige la fecha del evento.';return}
+const fl=new Date(f+'T12:00').toLocaleDateString('es-CO',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+const msg='Hola Pool Bahía 👋 Quiero cotizar un evento:\n• Tipo: '+t+'\n• Fecha: '+fl+(p?'\n• Personas: '+p:'')+(no?'\n• Nombre: '+no:'')+'\n¿Me cuentan precio y disponibilidad?';
+location.href=wa(msg)});
+}
+</script>
+</body>
+</html>
