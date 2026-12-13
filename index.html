@@ -1545,9 +1545,58 @@
           transform: translateX(104%);
         }
       }
-    </style>
+    .ico{width:1.2em;height:1.2em;flex:none;display:inline-block;vertical-align:-.24em;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+</style>
   </head>
   <body>
+<!-- Íconos vectoriales: un solo trazo, toman el color del texto -->
+<svg style="display:none" aria-hidden="true">
+<symbol id="i-offline" viewBox="0 0 24 24"><path d="M12 20h.01M8.5 16.4a5 5 0 0 1 7 0M5 12.9a10 10 0 0 1 5.2-2.7M19 12.9a10 10 0 0 0-2-1.5M2 8.8a15 15 0 0 1 4.2-2.6M22 8.8a15 15 0 0 0-11.3-3.8M2 2l20 20"/></symbol>
+<symbol id="i-hourglass" viewBox="0 0 24 24"><path d="M5 22h14M5 2h14M17 22v-4.2a2 2 0 0 0-.6-1.4L12 12l-4.4 4.4a2 2 0 0 0-.6 1.4V22M7 2v4.2a2 2 0 0 0 .6 1.4L12 12l4.4-4.4a2 2 0 0 0 .6-1.4V2"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m8.5 12 2.5 2.5 5-5"/></symbol>
+<symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><path d="M9 21v-7h6v7"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+<symbol id="i-expense" viewBox="0 0 24 24"><path d="M22 17 13.5 8.5l-5 5L2 7"/><path d="M16 17h6v-6"/></symbol>
+<symbol id="i-file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h8"/></symbol>
+<symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+<symbol id="i-dollar" viewBox="0 0 24 24"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></symbol>
+<symbol id="i-tag" viewBox="0 0 24 24"><path d="M12.6 2.6A2 2 0 0 0 11.2 2H4a2 2 0 0 0-2 2v7.2a2 2 0 0 0 .6 1.4l8.7 8.7a2.4 2.4 0 0 0 3.4 0l6.6-6.6a2.4 2.4 0 0 0 0-3.4z"/><circle cx="7.5" cy="7.5" r="1"/></symbol>
+<symbol id="i-key" viewBox="0 0 24 24"><circle cx="7.5" cy="15.5" r="5.5"/><path d="m11.4 11.6 9.6-9.6M15.5 7.5l3 3L22 7l-3-3"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+<symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M6.3 17.7l-1.4 1.4M19.1 4.9l-1.4 1.4"/></symbol>
+<symbol id="i-flask" viewBox="0 0 24 24"><path d="M9 2h6M10 2v7.5L4.7 19a2 2 0 0 0 1.8 3h11a2 2 0 0 0 1.8-3L14 9.5V2M7 15h10"/></symbol>
+<symbol id="i-cart" viewBox="0 0 24 24"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2 2h2l2.7 12.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L22 7H5.1"/></symbol>
+<symbol id="i-ticket" viewBox="0 0 24 24"><path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2z"/><path d="M13 5v2M13 11v2M13 17v2"/></symbol>
+<symbol id="i-beer" viewBox="0 0 24 24"><path d="M5 8h12v12a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2z"/><path d="M17 11h1a3 3 0 0 1 3 3v1a3 3 0 0 1-3 3h-1M9 12v6M13 12v6"/><path d="M5 8a3 3 0 0 1 1.5-5.6A4 4 0 0 1 13 3.2 2.7 2.7 0 0 1 17 8"/></symbol>
+<symbol id="i-receipt" viewBox="0 0 24 24"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1z"/><path d="M8 8h8M8 12h8M8 16h5"/></symbol>
+<symbol id="i-event" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/><path d="m9 16 2 2 4-4"/></symbol>
+<symbol id="i-clipboard" viewBox="0 0 24 24"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2M8 11h8M8 16h8"/></symbol>
+<symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v16a2 2 0 0 0 2 2h16M8 17v-4M13 17V6M18 17V10"/></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+<symbol id="i-trash" viewBox="0 0 24 24"><path d="M3 6h18M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M10 11v6M14 11v6"/></symbol>
+<symbol id="i-adult" viewBox="0 0 24 24"><circle cx="12" cy="7" r="4"/><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/></symbol>
+<symbol id="i-companion" viewBox="0 0 24 24"><circle cx="9" cy="7" r="4"/><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M19 8v6M22 11h-6"/></symbol>
+<symbol id="i-child" viewBox="0 0 24 24"><circle cx="12" cy="5" r="3"/><path d="M5 10.5c4 2 10 2 14 0M9 12v9M15 12v9M9 16.5h6"/></symbol>
+<symbol id="i-baby" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 11h.01M15 11h.01M9.5 15.5c1.5 1 3.5 1 5 0M12 3c-1.5 1.5-.5 3.5 1.2 3"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+<symbol id="i-backspace" viewBox="0 0 24 24"><path d="M10 5a2 2 0 0 0-1.4.6L2 12l6.6 6.4A2 2 0 0 0 10 19h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zM12 9l6 6M18 9l-6 6"/></symbol>
+<symbol id="i-glass" viewBox="0 0 24 24"><path d="M5 3h14l-1.7 16.2a2 2 0 0 1-2 1.8H8.7a2 2 0 0 1-2-1.8zM6 12h12"/></symbol>
+<symbol id="i-cocktail" viewBox="0 0 24 24"><path d="M8 22h8M12 11v11M19 3l-7 8-7-8zM7.6 6h8.8"/></symbol>
+<symbol id="i-bag" viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4zM3 6h18M16 10a4 4 0 0 1-8 0"/></symbol>
+<symbol id="i-cash" viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M6 12h.01M18 12h.01"/></symbol>
+<symbol id="i-transfer" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M9 12h6M12.5 9.5 15 12l-2.5 2.5M11 18.5h2"/></symbol>
+<symbol id="i-camera" viewBox="0 0 24 24"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3z"/><circle cx="12" cy="13" r="3"/></symbol>
+<symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.1-3.1a2 2 0 0 0-2.8 0L6 21"/></symbol>
+<symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/><path d="M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01"/></symbol>
+<symbol id="i-busy" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6M9 9l6 6"/></symbol>
+<symbol id="i-pencil" viewBox="0 0 24 24"><path d="M17 3a2.85 2.85 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5zM15 5l4 4"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.8 12.8 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.8 12.8 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+<symbol id="i-note" viewBox="0 0 24 24"><path d="M16 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V8zM15 3v6h6M7 13h8M7 17h5"/></symbol>
+<symbol id="i-box" viewBox="0 0 24 24"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16zM3.3 7l8.7 5 8.7-5M12 22V12"/></symbol>
+<symbol id="i-bulb" viewBox="0 0 24 24"><path d="M15 14c.2-1 .7-1.7 1.5-2.5A6 6 0 1 0 6 8c0 1.3.5 2.6 1.5 3.5.8.8 1.3 1.5 1.5 2.5M9 18h6M10 22h4"/></symbol>
+<symbol id="i-refresh" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8M21 3v5h-5"/></symbol>
+<symbol id="i-folder" viewBox="0 0 24 24"><path d="M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-8l-2-3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2z"/></symbol>
+</svg>
     <div id="app"></div>
     <div id="toast"></div>
     <script>
@@ -1729,9 +1778,9 @@
         const k = Q.length;
         n.hidden = !OFF && !k;
         n.className = OFF ? "off" : "";
-        n.textContent = OFF
-          ? `📴 Sin conexión${k ? ` · ${k} ${k === 1 ? "registro guardado" : "registros guardados"} en el celular` : " · puedes seguir registrando"}`
-          : `⏳ Enviando ${k} ${k === 1 ? "registro" : "registros"} guardado${k === 1 ? "" : "s"} sin conexión…`;
+        n.innerHTML = OFF
+          ? `<svg class=ico aria-hidden=true><use href=#i-offline></use></svg> Sin conexión${k ? ` · ${k} ${k === 1 ? "registro guardado" : "registros guardados"} en el celular` : " · puedes seguir registrando"}`
+          : `<svg class=ico aria-hidden=true><use href=#i-hourglass></use></svg> Enviando ${k} ${k === 1 ? "registro" : "registros"} guardado${k === 1 ? "" : "s"} sin conexión…`;
       };
       const setOff = (v) => {
         if (OFF !== v) {
@@ -1765,7 +1814,9 @@
           setTimeout(
             () =>
               toast(
-                "📴 Sin internet: quedó guardado en el celular y se enviará solo",
+                "Sin internet: quedó guardado en el celular y se enviará solo",
+                0,
+                "<svg class=ico aria-hidden=true><use href=#i-offline></use></svg>",
               ),
             400,
           );
@@ -1920,7 +1971,11 @@
               `Se enviaron los registros guardados; ${bad} no se aceptaron (revisa los datos)`,
               1,
             );
-          else toast("✅ Todo lo registrado sin conexión ya quedó guardado");
+          else toast(
+              "Todo lo registrado sin conexión ya quedó guardado",
+              0,
+              "<svg class=ico aria-hidden=true><use href=#i-check></use></svg>",
+            );
           QMAP = {};
           LS.set("pisc_qmap", {});
           if (S) render();
@@ -1934,9 +1989,10 @@
       setInterval(() => {
         if (Q.length) flush();
       }, 20000);
-      const toast = (m, bad) => {
+      const toast = (m, bad, ic) => {
         const t = $("#toast");
         t.textContent = m;
+        if (ic) t.insertAdjacentHTML("afterbegin", ic + " ");
         t.className = "show" + (bad ? " bad" : "");
         clearTimeout(toast.h);
         toast.h = setTimeout(() => (t.className = ""), 3500);
@@ -1978,12 +2034,12 @@
           .join(
             "",
           )}</div><div class=mu style="margin:-4px 0 10px">${rl()}</div>`;
-      const tabs = () => [["inicio", "🏠", "Inicio"]];
+      const tabs = () => [["inicio", "<svg class=ico aria-hidden=true><use href=#i-home></use></svg>", "Inicio"]];
 
       function shell() {
         const T = tabs();
         $("#app").innerHTML =
-          `<div id=net hidden></div><header><button class=g id=bk hidden onclick="history.back()" aria-label="Atrás">‹</button><div class=av>${esc(S.nombre[0])}</div><div>${S.rol === "admin" ? `<b>Administrador</b>${S.nombre && S.nombre !== "Administrador" ? `<div class=mu>${esc(S.nombre)}</div>` : ""}` : `<b>${esc(S.nombre)}</b><div class=mu>Trabajador</div>`}</div><button class=g id=hb onclick="menu()" aria-label="Menú">☰</button></header><main id=m></main><nav style="--n:${T.length};--i:${T.findIndex((x) => x[0] === tab)}"><i></i>${T.map(([k, i, l]) => `<button data-k=${k} class="${tab === k ? "on" : ""}" onclick="go('${k}')">${i}<span>${l}</span></button>`).join("")}</nav><div id=mn hidden onclick="menu()"></div>`;
+          `<div id=net hidden></div><header><button class=g id=bk hidden onclick="history.back()" aria-label="Atrás">‹</button><div class=av>${esc(S.nombre[0])}</div><div>${S.rol === "admin" ? `<b>Administrador</b>${S.nombre && S.nombre !== "Administrador" ? `<div class=mu>${esc(S.nombre)}</div>` : ""}` : `<b>${esc(S.nombre)}</b><div class=mu>Trabajador</div>`}</div><button class=g id=hb onclick="menu()" aria-label="Menú"><svg class=ico aria-hidden=true><use href=#i-menu></use></svg></button></header><main id=m></main><nav style="--n:${T.length};--i:${T.findIndex((x) => x[0] === tab)}"><i></i>${T.map(([k, i, l]) => `<button data-k=${k} class="${tab === k ? "on" : ""}" onclick="go('${k}')">${i}<span>${l}</span></button>`).join("")}</nav><div id=mn hidden onclick="menu()"></div>`;
       }
       let NEV = 0;
       // Menú lateral con efecto vidrio: secciones, submenús y la pantalla actual en blanco
@@ -1997,9 +2053,9 @@
         const sub = (on, f, t, b) =>
           `<button class="${on ? "on" : ""}" onclick="${f}">${t}${b ? ` <span class=bd style="margin-left:auto;min-width:20px;height:20px;padding:0 6px;border-radius:99px;background:#ff9f43;color:#2a1400;font-size:11px;font-weight:800;display:grid;place-items:center">${b}</span>` : ""}</button>`;
         return `<aside class=sb onclick="event.stopPropagation()"><div class=sbh><img src="icon-192.png" alt=""><div><b>Pool Bahía</b><br><small>${adm ? "Administración" : "Equipo de trabajo"}</small></div><button class=sbx onclick="menu()" aria-label="Cerrar">›</button></div>
-${adm ? `<div class=sbl>Administración</div>${sbI("gastos", "💸", "Gastos")}${sbI("informes", "📄", "Informes")}${sbI("equipo", "👥", "Colaboradores")}${sbI("costos", "💲", "Tarifa de horas y servicios")}${sbI("productos", "🏷️", "Productos y precios")}` : ""}
-<div class=sbl>Mi cuenta</div>${sbI("perfil", "🔑", "Cambiar mi PIN")}
-<div class=sbc><div class=rg style="--p:${OFF ? "35%" : k ? "60%" : "100%"}"><i>${OFF ? "📴" : k ? "⏳" : "✅"}</i></div><div style="flex:1;line-height:1.25"><b>${OFF ? "Sin conexión" : k ? "Enviando registros" : "Todo al día"}</b><div class=mu style="font-size:13px">${OFF ? (k ? k + " guardados en el celular" : "Puedes seguir registrando") : k ? k + " por enviar" : "Conectado"}</div></div></div>
+${adm ? `<div class=sbl>Administración</div>${sbI("gastos", "<svg class=ico aria-hidden=true><use href=#i-expense></use></svg>", "Gastos")}${sbI("informes", "<svg class=ico aria-hidden=true><use href=#i-file></use></svg>", "Informes")}${sbI("equipo", "<svg class=ico aria-hidden=true><use href=#i-users></use></svg>", "Colaboradores")}${sbI("costos", "<svg class=ico aria-hidden=true><use href=#i-dollar></use></svg>", "Tarifa de horas y servicios")}${sbI("productos", "<svg class=ico aria-hidden=true><use href=#i-tag></use></svg>", "Productos y precios")}` : ""}
+<div class=sbl>Mi cuenta</div>${sbI("perfil", "<svg class=ico aria-hidden=true><use href=#i-key></use></svg>", "Cambiar mi PIN")}
+<div class=sbc><div class=rg style="--p:${OFF ? "35%" : k ? "60%" : "100%"}"><i>${OFF ? "<svg class=ico aria-hidden=true><use href=#i-offline></use></svg>" : k ? "<svg class=ico aria-hidden=true><use href=#i-hourglass></use></svg>" : "<svg class=ico aria-hidden=true><use href=#i-check></use></svg>"}</i></div><div style="flex:1;line-height:1.25"><b>${OFF ? "Sin conexión" : k ? "Enviando registros" : "Todo al día"}</b><div class=mu style="font-size:13px">${OFF ? (k ? k + " guardados en el celular" : "Puedes seguir registrando") : k ? k + " por enviar" : "Conectado"}</div></div></div>
 <div class=sbu><div class=av>${esc(S.nombre[0])}</div><div><b>${esc(S.nombre)}</b><div class=mu style="font-size:13px">${adm ? "Administrador" : "Trabajador"}</div></div><button onclick="menu();out()">Salir</button></div></aside>`;
       };
       const menu = () => {
@@ -2117,8 +2173,9 @@ ${adm ? `<div class=sbl>Administración</div>${sbI("gastos", "💸", "Gastos")}$
             setTimeout(
               () =>
                 toast(
-                  "📴 Sin internet: para entrar necesitas conexión. Si ya habías entrado, la app abre sola sin pedir el PIN.",
+                  "Sin internet: para entrar necesitas conexión. Si ya habías entrado, la app abre sola sin pedir el PIN.",
                   1,
+                  "<svg class=ico aria-hidden=true><use href=#i-offline></use></svg>",
                 ),
               300,
             );
@@ -2352,7 +2409,7 @@ ${adm ? `<div class=sbl>Administración</div>${sbI("gastos", "💸", "Gastos")}$
             .map((k) => {
               const v = D[k],
                 c = sum(v.h, "costo") + sum(v.r, "precio");
-              return `<div class=card><div class=row><b>${fdia(k)}</b><b>${fh(sum(v.h))}${adm ? " · " + money(c) : ""}</b></div>${v.h.map((x) => `<div class=mu>⏱️ ${hm(x.entrada)} → ${hm(x.salida)}${x.salida ? " · " + fh(x.horas) : ""}${adm && x.festivas > 0 ? " · 🎉 festivo" : ""}</div>`).join("")}${v.r.map((x) => `<div>🧪 ${esc(x.tarea)}${x.lectura != null ? ": " + x.lectura + (x.unidad ? " " + x.unidad : "") : ""}${adm ? " · " + money(x.precio) : ""}</div>`).join("")}</div>`;
+              return `<div class=card><div class=row><b>${fdia(k)}</b><b>${fh(sum(v.h))}${adm ? " · " + money(c) : ""}</b></div>${v.h.map((x) => `<div class=mu><svg class=ico aria-hidden=true><use href=#i-clock></use></svg> ${hm(x.entrada)} → ${hm(x.salida)}${x.salida ? " · " + fh(x.horas) : ""}${adm && x.festivas > 0 ? " · <svg class=ico aria-hidden=true><use href=#i-sun></use></svg> festivo" : ""}</div>`).join("")}${v.r.map((x) => `<div><svg class=ico aria-hidden=true><use href=#i-flask></use></svg> ${esc(x.tarea)}${x.lectura != null ? ": " + x.lectura + (x.unidad ? " " + x.unidad : "") : ""}${adm ? " · " + money(x.precio) : ""}</div>`).join("")}</div>`;
             })
             .join("") || "<p class=mu>Sin registros en este periodo.</p>"
         );
@@ -2361,7 +2418,7 @@ ${adm ? `<div class=sbl>Administración</div>${sbI("gastos", "💸", "Gastos")}$
         const adm = S.rol === "admin",
           B = (k, i, t) =>
             `<button class="xl nv" onclick="go('${k}')"><span class=ic>${i}</span><span class=t>${t}</span><span class=ar>›</span></button>`,
-          VB = `<div class=sec>💰 Ventas</div><div class=grid style="margin-top:8px"><button class=tile onclick="irV('manillas')"><b>🎟️ Ingresos</b><span class=mu>Manillas</span></button><button class=tile onclick="irV('bebidas')"><b>🍺 Licores</b><span class=mu>Cervezas, licores y micheladas</span></button></div><button class="tile wide" onclick="go('cuentas')"><b>🧾 Cuentas abiertas</b><span class=mu>Mesas y clientes que pagan al final</span></button>`;
+          VB = `<div class=sec><svg class=ico aria-hidden=true><use href=#i-cart></use></svg> Ventas</div><div class=grid style="margin-top:8px"><button class=tile onclick="irV('manillas')"><b><svg class=ico aria-hidden=true><use href=#i-ticket></use></svg> Ingresos</b><span class=mu>Manillas</span></button><button class=tile onclick="irV('bebidas')"><b><svg class=ico aria-hidden=true><use href=#i-beer></use></svg> Licores</b><span class=mu>Cervezas, licores y micheladas</span></button></div><button class="tile wide" onclick="go('cuentas')"><b><svg class=ico aria-hidden=true><use href=#i-receipt></use></svg> Cuentas abiertas</b><span class=mu>Mesas y clientes que pagan al final</span></button>`;
         // Si cambiaron el nombre en la base, se actualiza sin tener que salir y entrar
         rpc("lista_login")
           .then((l) => {
@@ -2376,9 +2433,9 @@ ${adm ? `<div class=sbl>Administración</div>${sbI("gastos", "💸", "Gastos")}$
           .catch(() => {});
         const NE = await evCuenta();
         NEV = NE;
-        const EB = `<button class="xl nv" onclick="go('eventos')"><span class=ic>🎉</span><span class=t>Eventos</span>${NE ? `<span class=bdg>${NE} esta semana</span>` : ""}<span class=ar>›</span></button>`;
+        const EB = `<button class="xl nv" onclick="go('eventos')"><span class=ic><svg class=ico aria-hidden=true><use href=#i-event></use></svg></span><span class=t>Eventos</span>${NE ? `<span class=bdg>${NE} esta semana</span>` : ""}<span class=ar>›</span></button>`;
         if (adm) {
-          m.innerHTML = `<div class="card hero"><div class=nm>Hola, ${esc(S.nombre)}</div></div>${B("vivo", "📋", "Actividad del día")}${B("resumen", "📊", "Resumen")}${B("mant", "🧪", "Mantenimiento")}${B("vmenu", "💰", "Ventas")}${EB}`;
+          m.innerHTML = `<div class="card hero"><div class=nm>Hola, ${esc(S.nombre)}</div></div>${B("vivo", "<svg class=ico aria-hidden=true><use href=#i-clipboard></use></svg>", "Actividad del día")}${B("resumen", "<svg class=ico aria-hidden=true><use href=#i-chart></use></svg>", "Resumen")}${B("mant", "<svg class=ico aria-hidden=true><use href=#i-flask></use></svg>", "Mantenimiento")}${B("vmenu", "<svg class=ico aria-hidden=true><use href=#i-cart></use></svg>", "Ventas")}${EB}`;
           return;
         }
         let e = {};
@@ -2390,7 +2447,7 @@ ${adm ? `<div class=sbl>Administración</div>${sbI("gastos", "💸", "Gastos")}$
           e = { entrada_abierta: TU.ab };
         else LS.set("pisc_turno_" + S.id, { ab: e.entrada_abierta || null });
         const ab = e.entrada_abierta;
-        m.innerHTML = `<div class="card hero"><span class="pill ${ab ? "on" : ""}">${ab ? "● En turno" : "Fuera de turno"}</span><div id=ck class=big>00:00:00</div><div class=mu>${ab ? "Desde " + fd(ab) : "Toca para iniciar tu hora laboral"}</div><button class="xl ${ab ? "bad" : ""}" id=bt>${ab ? "Terminar jornada" : "Iniciar hora laboral"}</button></div>${B("horas", "⏱️", "Mis horas")}${B("mant", "🧪", "Mantenimiento")}${B("resumen", "📊", "Resumen")}${B("vmenu", "💰", "Ventas")}${EB}`;
+        m.innerHTML = `<div class="card hero"><span class="pill ${ab ? "on" : ""}">${ab ? "● En turno" : "Fuera de turno"}</span><div id=ck class=big>00:00:00</div><div class=mu>${ab ? "Desde " + fd(ab) : "Toca para iniciar tu hora laboral"}</div><button class="xl ${ab ? "bad" : ""}" id=bt>${ab ? "Terminar jornada" : "Iniciar hora laboral"}</button></div>${B("horas", "<svg class=ico aria-hidden=true><use href=#i-clock></use></svg>", "Mis horas")}${B("mant", "<svg class=ico aria-hidden=true><use href=#i-flask></use></svg>", "Mantenimiento")}${B("resumen", "<svg class=ico aria-hidden=true><use href=#i-chart></use></svg>", "Resumen")}${B("vmenu", "<svg class=ico aria-hidden=true><use href=#i-cart></use></svg>", "Ventas")}${EB}`;
         if (ab) {
           const t0 = new Date(ab),
             u = () => {
@@ -2421,7 +2478,7 @@ ${adm ? `<div class=sbl>Administración</div>${sbI("gastos", "💸", "Gastos")}$
 
       function perfil(m) {
         m.innerHTML = `<div class="card hero"><div class=av style="margin:auto;width:56px;height:56px;font-size:24px">${esc(S.nombre[0])}</div><div class=nm>${esc(S.nombre)}</div><div class=mu>${S.rol === "admin" ? "Administrador" : "Trabajador"}</div></div>
-<div class=card><b>🔑 Cambiar mi PIN</b><label>PIN actual<input id=p1 type=password inputmode=numeric maxlength=4></label><label>PIN nuevo<input id=p2 type=password inputmode=numeric maxlength=4></label><button id=pg>Cambiar PIN</button></div>
+<div class=card><b><svg class=ico aria-hidden=true><use href=#i-key></use></svg> Cambiar mi PIN</b><label>PIN actual<input id=p1 type=password inputmode=numeric maxlength=4></label><label>PIN nuevo<input id=p2 type=password inputmode=numeric maxlength=4></label><button id=pg>Cambiar PIN</button></div>
 <button class="bad xl" onclick="out()">Cerrar sesión</button>`;
         $("#pg").onclick = () =>
           run(async () => {
@@ -2479,7 +2536,7 @@ ${adm ? `<div class=sbl>Administración</div>${sbI("gastos", "💸", "Gastos")}$
                 day: "numeric",
                 month: "short",
               });
-          m.innerHTML = `${pers()}<div class=nm style="margin:4px 0 10px">${esc(P[SC].n)}</div><div class=card><b>Horas trabajadas</b><table class=vt><thead><tr><th>Fecha</th><th>Horas</th><th>Total</th></tr></thead><tbody>${K.map((k) => `<tr><td>${fc(k)}${G[k].f > 0 ? " 🎉" : ""}</td><td>${fh(G[k].h)}</td><td>${money(G[k].c)}</td></tr>`).join("") || "<tr><td colspan=3 class=mu>Sin horas en este periodo</td></tr>"}</tbody>${K.length ? `<tfoot><tr><td><b>Total</b></td><td><b>${fh(th)}</b></td><td><b>${money(ch)}</b></td></tr></tfoot>` : ""}</table>${K.some((k) => G[k].f > 0) ? '<p class=mu style="margin:8px 0 0">🎉 Incluye horas de domingo o festivo.</p>' : ""}</div>${
+          m.innerHTML = `${pers()}<div class=nm style="margin:4px 0 10px">${esc(P[SC].n)}</div><div class=card><b>Horas trabajadas</b><table class=vt><thead><tr><th>Fecha</th><th>Horas</th><th>Total</th></tr></thead><tbody>${K.map((k) => `<tr><td>${fc(k)}${G[k].f > 0 ? " <svg class=ico role=img aria-label=Festivo><use href=#i-sun></use></svg>" : ""}</td><td>${fh(G[k].h)}</td><td>${money(G[k].c)}</td></tr>`).join("") || "<tr><td colspan=3 class=mu>Sin horas en este periodo</td></tr>"}</tbody>${K.length ? `<tfoot><tr><td><b>Total</b></td><td><b>${fh(th)}</b></td><td><b>${money(ch)}</b></td></tr></tfoot>` : ""}</table>${K.some((k) => G[k].f > 0) ? '<p class=mu style="margin:8px 0 0"><svg class=ico aria-hidden=true><use href=#i-sun></use></svg> Incluye horas de domingo o festivo.</p>' : ""}</div>${
             b.length
               ? `<div class=card><b>Mantenimiento</b><table class=vt><thead><tr><th>Fecha</th><th>Tarea</th><th>Valor</th></tr></thead><tbody>${b
                   .slice()
@@ -2496,14 +2553,14 @@ ${adm ? `<div class=sbl>Administración</div>${sbI("gastos", "💸", "Gastos")}$
           return;
         }
         const T = Object.entries(P);
-        m.innerHTML = `<div class=grid style="margin-bottom:10px"><button class=tile onclick="go('horas')"><b>⏱️ Horas del equipo</b><span class=mu>Turnos de cada colaborador</span></button><button class=tile onclick="go('mant')"><b>🧪 Mantenimiento</b><span class=mu>Tareas y lecturas</span></button></div>${pers()}${T.map(([id, o]) => `<button class=tile style="width:100%;margin-bottom:10px" onclick="selC('${id}')"><div class=row><b>${esc(o.n)}</b><b>${money(o.c)}</b></div><span class=mu>${fh(o.h)}</span></button>`).join("") || "<p class=mu>Aún no hay colaboradores.</p>"}`;
+        m.innerHTML = `<div class=grid style="margin-bottom:10px"><button class=tile onclick="go('horas')"><b><svg class=ico aria-hidden=true><use href=#i-clock></use></svg> Horas del equipo</b><span class=mu>Turnos de cada colaborador</span></button><button class=tile onclick="go('mant')"><b><svg class=ico aria-hidden=true><use href=#i-flask></use></svg> Mantenimiento</b><span class=mu>Tareas y lecturas</span></button></div>${pers()}${T.map(([id, o]) => `<button class=tile style="width:100%;margin-bottom:10px" onclick="selC('${id}')"><div class=row><b>${esc(o.n)}</b><b>${money(o.c)}</b></div><span class=mu>${fh(o.h)}</span></button>`).join("") || "<p class=mu>Aún no hay colaboradores.</p>"}`;
       }
       async function horas(m) {
         const adm = S.rol === "admin",
           r = await rpc("horas_listar", { p_token: S.token, ...range(per) });
         m.innerHTML = `${pers()}<div class=st><div class=lb>${adm ? "Horas del equipo" : "Mis horas"}</div><div class=nm>${fh(sum(r))}</div></div>
-${adm ? "" : `<details class=card open><summary>➕ Registrar horas a mano</summary><label>Fecha<input id=hf type=date value="${dv(new Date())}"></label><label>Hora de entrada</label>${pick("he", "08:00")}<label>Hora de salida</label>${pick("hs", "12:00")}<label>Nota<input id=hn></label><button id=hg>Guardar</button></details>`}
-${r.map((x) => `<div class=card><div class=row><b>${adm ? esc(x.trabajador) + " · " : ""}${x.salida ? fh(x.horas) : "En curso"}${adm && x.salida ? " · " + money(x.costo) : ""}</b>${adm ? `<button class=g onclick="del('admin_eliminar_horas','${x.id}')">🗑️</button>` : ""}</div><div class=mu>${fd(x.entrada)} → ${fd(x.salida)} · ${x.origen === "manual" ? "manual" : "botón"}${adm && x.festivas > 0 ? " · 🎉 " + fh(x.festivas) + " festivas" : ""}</div>${x.nota ? `<div>${esc(x.nota)}</div>` : ""}</div>`).join("") || "<p class=mu>Sin registros en este periodo.</p>"}`;
+${adm ? "" : `<details class=card open><summary><svg class=ico aria-hidden=true><use href=#i-plus></use></svg> Registrar horas a mano</summary><label>Fecha<input id=hf type=date value="${dv(new Date())}"></label><label>Hora de entrada</label>${pick("he", "08:00")}<label>Hora de salida</label>${pick("hs", "12:00")}<label>Nota<input id=hn></label><button id=hg>Guardar</button></details>`}
+${r.map((x) => `<div class=card><div class=row><b>${adm ? esc(x.trabajador) + " · " : ""}${x.salida ? fh(x.horas) : "En curso"}${adm && x.salida ? " · " + money(x.costo) : ""}</b>${adm ? `<button class=g onclick="del('admin_eliminar_horas','${x.id}')" aria-label=Eliminar><svg class=ico aria-hidden=true><use href=#i-trash></use></svg></button>` : ""}</div><div class=mu>${fd(x.entrada)} → ${fd(x.salida)} · ${x.origen === "manual" ? "manual" : "botón"}${adm && x.festivas > 0 ? " · <svg class=ico aria-hidden=true><use href=#i-sun></use></svg> " + fh(x.festivas) + " festivas" : ""}</div>${x.nota ? `<div>${esc(x.nota)}</div>` : ""}</div>`).join("") || "<p class=mu>Sin registros en este periodo.</p>"}`;
         if (!adm) {
           PK.he = "08:00";
           PK.hs = "12:00";
@@ -2533,8 +2590,8 @@ ${r.map((x) => `<div class=card><div class=row><b>${adm ? esc(x.trabajador) + " 
           ]),
           adm = S.rol === "admin",
           n = new Date();
-        m.innerHTML = `<details class=card open><summary>➕ Registrar tarea</summary><label>Tarea<select id=mt>${t.map((x) => `<option value="${x.id}">${esc(x.nombre)}</option>`).join("")}</select></label><label id=ml>Lectura<input id=mv type=number step=any inputmode=decimal></label><label>Fecha<input id=mf type=date value="${dv(n)}"></label><label>Hora</label>${pick("mh", tv(n))}<label>Nota<input id=mo></label><button id=mg>Guardar</button></details>
-${pers()}${r.map((x) => `<div class=card><div class=row><b>${esc(x.tarea)}${x.lectura != null ? ": " + x.lectura + (x.unidad ? " " + x.unidad : "") : ""}${adm ? " · " + money(x.precio) : ""}</b>${adm ? `<button class=g onclick="del('admin_eliminar_mantenimiento','${x.id}')">🗑️</button>` : ""}</div><div class=mu>${adm ? esc(x.trabajador) + " · " : ""}${fd(x.realizado_en)}</div>${x.nota ? `<div>${esc(x.nota)}</div>` : ""}</div>`).join("") || "<p class=mu>Sin registros en este periodo.</p>"}`;
+        m.innerHTML = `<details class=card open><summary><svg class=ico aria-hidden=true><use href=#i-plus></use></svg> Registrar tarea</summary><label>Tarea<select id=mt>${t.map((x) => `<option value="${x.id}">${esc(x.nombre)}</option>`).join("")}</select></label><label id=ml>Lectura<input id=mv type=number step=any inputmode=decimal></label><label>Fecha<input id=mf type=date value="${dv(n)}"></label><label>Hora</label>${pick("mh", tv(n))}<label>Nota<input id=mo></label><button id=mg>Guardar</button></details>
+${pers()}${r.map((x) => `<div class=card><div class=row><b>${esc(x.tarea)}${x.lectura != null ? ": " + x.lectura + (x.unidad ? " " + x.unidad : "") : ""}${adm ? " · " + money(x.precio) : ""}</b>${adm ? `<button class=g onclick="del('admin_eliminar_mantenimiento','${x.id}')" aria-label=Eliminar><svg class=ico aria-hidden=true><use href=#i-trash></use></svg></button>` : ""}</div><div class=mu>${adm ? esc(x.trabajador) + " · " : ""}${fd(x.realizado_en)}</div>${x.nota ? `<div>${esc(x.nota)}</div>` : ""}</div>`).join("") || "<p class=mu>Sin registros en este periodo.</p>"}`;
         PK.mh = tv(n);
         const cur = () => t.find((y) => y.id == $("#mt").value),
           sel = () => {
@@ -2572,7 +2629,12 @@ ${pers()}${r.map((x) => `<div class=card><div class=row><b>${esc(x.tarea)}${x.le
         CUL = null,
         CUS = null,
         CUBACK = false;
-      const mdot = { azul: "🔵", rojo: "🔴", verde: "🟢", bebe: "👶" },
+      const mdot = {
+          azul: "<svg class=ico role=img aria-label=Adulto><use href=#i-adult></use></svg>",
+          rojo: "<svg class=ico role=img aria-label=Acompañante><use href=#i-companion></use></svg>",
+          verde: "<svg class=ico role=img aria-label=Niño><use href=#i-child></use></svg>",
+          bebe: "<svg class=ico role=img aria-label=Bebé><use href=#i-baby></use></svg>",
+        },
         MN = {
           azul: "Adulto",
           verde: "Niño",
@@ -2612,7 +2674,7 @@ ${pers()}${r.map((x) => `<div class=card><div class=row><b>${esc(x.tarea)}${x.le
         if (x)
           x.innerHTML = EXTRA.map(
             (x, i) =>
-              `<div class=row><span>${esc(x.nombre)} ×${x.cantidad} · ${money(x.precio * x.cantidad)}</span><button class=g onclick="xdel(${i})">✕</button></div>`,
+              `<div class=row><span>${esc(x.nombre)} ×${x.cantidad} · ${money(x.precio * x.cantidad)}</span><button class=g onclick="xdel(${i})" aria-label=Cerrar><svg class=ico aria-hidden=true><use href=#i-x></use></svg></button></div>`,
           ).join("");
       };
       const selE = (id) => {
@@ -2649,8 +2711,8 @@ ${pers()}${r.map((x) => `<div class=card><div class=row><b>${esc(x.tarea)}${x.le
         KP = { p, v: CART[id] > 0 ? String(CART[id]) : "" };
         const d = document.createElement("div");
         d.id = "kp";
-        d.innerHTML = `<div><div class=row><b style="font-size:19px">${p.manilla ? mdot[p.manilla] + " " + esc(mname(p)) : esc(p.nombre) + (p.variante ? " · " + esc(p.variante) : "")}</b><button class=g onclick="kpX()">✕</button></div><div class=mu>¿Cuántos?</div><div class=kd id=kpd></div><div class=mu id=kps style="text-align:center"></div>
-<div class=kg>${[1, 2, 3, 4, 5, 6, 7, 8, 9].map((n) => `<button onclick="kpK('${n}')">${n}</button>`).join("")}<button class=k2 onclick="kpK('c')">Quitar</button><button onclick="kpK('0')">0</button><button onclick="kpK('b')">⌫</button></div><button class=xl onclick="kpOk()">Listo</button></div>`;
+        d.innerHTML = `<div><div class=row><b style="font-size:19px">${p.manilla ? mdot[p.manilla] + " " + esc(mname(p)) : esc(p.nombre) + (p.variante ? " · " + esc(p.variante) : "")}</b><button class=g onclick="kpX()" aria-label=Cerrar><svg class=ico aria-hidden=true><use href=#i-x></use></svg></button></div><div class=mu>¿Cuántos?</div><div class=kd id=kpd></div><div class=mu id=kps style="text-align:center"></div>
+<div class=kg>${[1, 2, 3, 4, 5, 6, 7, 8, 9].map((n) => `<button onclick="kpK('${n}')">${n}</button>`).join("")}<button class=k2 onclick="kpK('c')">Quitar</button><button onclick="kpK('0')">0</button><button onclick="kpK('b')" aria-label=Borrar><svg class=ico aria-hidden=true><use href=#i-backspace></use></svg></button></div><button class=xl onclick="kpOk()">Listo</button></div>`;
         d.onclick = (e) => {
           if (e.target === d) kpX();
         };
@@ -2785,21 +2847,21 @@ ${pers()}${r.map((x) => `<div class=card><div class=row><b>${esc(x.tarea)}${x.le
             ),
           lic = g("licor");
         return (
-          grp("🍺 Cervezas", g("cerveza")) +
+          grp("<svg class=ico aria-hidden=true><use href=#i-beer></use></svg> Cervezas", g("cerveza")) +
           [...new Set(lic.map((p) => p.grupo || "Otros"))]
             .map((t) =>
               grp(
-                "🥃 " + esc(t),
+                "<svg class=ico aria-hidden=true><use href=#i-glass></use></svg> " + esc(t),
                 lic.filter((p) => (p.grupo || "Otros") === t),
               ),
             )
             .join("") +
-          grp("🍹 Micheladas", g("michelada")) +
-          grp("🛍️ Otros productos", g("otro"))
+          grp("<svg class=ico aria-hidden=true><use href=#i-cocktail></use></svg> Micheladas", g("michelada")) +
+          grp("<svg class=ico aria-hidden=true><use href=#i-bag></use></svg> Otros productos", g("otro"))
         );
       };
       const pay = () =>
-        `<div class=card><b>Pago</b><div class=chips style="margin-top:8px"><button type=button class="opt on" data-k=efectivo onclick="setM('efectivo')">💵 Efectivo</button><button type=button class=opt data-k=transferencia onclick="setM('transferencia')">📲 Transferencia</button>${CUL ? `<button type=button class=opt data-k=cuenta onclick="setM('cuenta')">🧾 A cuenta</button>` : ""}</div><div id=vtr style="display:none"><label>Referencia o número de la transferencia<input id=vr></label><div class=mu style="margin-top:8px">Foto del comprobante</div><div class=grid style="margin-top:6px"><label class=fbt>📷 Tomar foto<input id=vf type=file accept="image/*" capture=environment hidden></label><label class=fbt>🖼️ Galería<input id=vf2 type=file accept="image/*" hidden></label></div><div id=vp></div></div>${CUL ? `<div id=vcu style="display:none"><label>Anotar en la cuenta<select id=vcs onchange="CUS=this.value;$('#vcnw').style.display=this.value==='nueva'?'':'none'">${CUL.map((c) => `<option value="${c.id}"${c.id === CUS ? " selected" : ""}>${esc(c.nombre)} · ${money(c.total)}</option>`).join("")}<option value=nueva${CUL.some((c) => c.id === CUS) ? "" : " selected"}>➕ Nueva cuenta…</option></select></label><label id=vcnw style="display:${CUL.some((c) => c.id === CUS) ? "none" : ""}">Mesa o nombre del cliente<input id=vcn maxlength=60 placeholder="Mesa 3, Don Carlos, gorra roja…"></label></div>` : ""}<div class=row style="margin-top:12px"><b>Total</b><b id=vt class=nm>$ 0</b></div><button class=xl id=vg>Registrar venta</button></div>`;
+        `<div class=card><b>Pago</b><div class=chips style="margin-top:8px"><button type=button class="opt on" data-k=efectivo onclick="setM('efectivo')"><svg class=ico aria-hidden=true><use href=#i-cash></use></svg> Efectivo</button><button type=button class=opt data-k=transferencia onclick="setM('transferencia')"><svg class=ico aria-hidden=true><use href=#i-transfer></use></svg> Transferencia</button>${CUL ? `<button type=button class=opt data-k=cuenta onclick="setM('cuenta')"><svg class=ico aria-hidden=true><use href=#i-receipt></use></svg> A cuenta</button>` : ""}</div><div id=vtr style="display:none"><label>Referencia o número de la transferencia<input id=vr></label><div class=mu style="margin-top:8px">Foto del comprobante</div><div class=grid style="margin-top:6px"><label class=fbt><svg class=ico aria-hidden=true><use href=#i-camera></use></svg> Tomar foto<input id=vf type=file accept="image/*" capture=environment hidden></label><label class=fbt><svg class=ico aria-hidden=true><use href=#i-image></use></svg> Galería<input id=vf2 type=file accept="image/*" hidden></label></div><div id=vp></div></div>${CUL ? `<div id=vcu style="display:none"><label>Anotar en la cuenta<select id=vcs onchange="CUS=this.value;$('#vcnw').style.display=this.value==='nueva'?'':'none'">${CUL.map((c) => `<option value="${c.id}"${c.id === CUS ? " selected" : ""}>${esc(c.nombre)} · ${money(c.total)}</option>`).join("")}<option value=nueva${CUL.some((c) => c.id === CUS) ? "" : " selected"}>+ Nueva cuenta…</option></select></label><label id=vcnw style="display:${CUL.some((c) => c.id === CUS) ? "none" : ""}">Mesa o nombre del cliente<input id=vcn maxlength=60 placeholder="Mesa 3, Don Carlos, gorra roja…"></label></div>` : ""}<div class=row style="margin-top:12px"><b>Total</b><b id=vt class=nm>$ 0</b></div><button class=xl id=vg>Registrar venta</button></div>`;
       // Valor de un ítem vendido: usa el que trae la venta; si no viene, lo calcula
       const isub = (x, i) =>
         i.subtotal != null
@@ -2919,7 +2981,7 @@ ${pers()}${r.map((x) => `<div class=card><div class=row><b>${esc(x.tarea)}${x.le
             }),
             L = r.eventos;
           return L.length
-            ? `<button class="tile wide aviso" onclick="go('eventos')"><b>📅 Próximos eventos</b>${L.map((e) => `<span class=mu style="display:block;margin-top:5px"><b style="display:inline;color:#ffd166">${evDias(e.fecha)}</b> · ${evLinea(e)}</span>`).join("")}</button>`
+            ? `<button class="tile wide aviso" onclick="go('eventos')"><b><svg class=ico aria-hidden=true><use href=#i-cal></use></svg> Próximos eventos</b>${L.map((e) => `<span class=mu style="display:block;margin-top:5px"><b style="display:inline;color:#ffd166">${evDias(e.fecha)}</b> · ${evLinea(e)}</span>`).join("")}</button>`
             : "";
         } catch (e) {
           return "";
@@ -2963,7 +3025,7 @@ ${pers()}${r.map((x) => `<div class=card><div class=row><b>${esc(x.tarea)}${x.le
         const sd = (EVD && by[EVD]) || [];
         return `<div class=card><div class=row><button class=g style="font-size:26px;padding:2px 14px" onclick="evMes(-1)">‹</button><b style="font-size:18px">${cap(ms.toLocaleDateString("es-CO", { month: "long", year: "numeric" }))}</b><button class=g style="font-size:26px;padding:2px 14px" onclick="evMes(1)">›</button></div>
 <div class=cal>${["L", "M", "M", "J", "V", "S", "D"].map((x) => `<em>${x}</em>`).join("")}${c}</div><div class=leg><span class="cd res"></span>Reservado <span class="cd lib" style="margin-left:8px"></span>Disponible <span class="cd pas" style="margin-left:8px;border-color:var(--bd)"></span>Ya pasó</div>
-${EVD ? `<div style="margin-top:12px;padding-top:10px;border-top:1px solid var(--bd)"><b>${cap(fLarga(EVD))}</b>${sd.length ? sd.map((e) => `<div class=mu style="margin-top:6px">🔴 <b style="color:var(--tx)">Reservado</b>${e.hora ? " · " + h12(e.hora) : ""} · ${esc(e.tipo)} · ${esc(e.cliente)}${e.personas ? ` (${e.personas} pers.)` : ""}</div>`).join("") : `<div class=mu style="margin-top:6px">🟢 <b style="color:#86efac">Disponible:</b> no hay eventos ese día.</div>`}${adm && EVD >= hoy ? `<button class=wide style="margin-top:10px" onclick="evNuevo('${EVD}')">➕ Reservar este día</button>` : ""}</div>` : '<p class=mu style="margin:10px 0 0">Toca un día para ver si está reservado.</p>'}</div>`;
+${EVD ? `<div style="margin-top:12px;padding-top:10px;border-top:1px solid var(--bd)"><b>${cap(fLarga(EVD))}</b>${sd.length ? sd.map((e) => `<div class=mu style="margin-top:6px"><svg class=ico aria-hidden=true><use href=#i-busy></use></svg> <b style="color:var(--tx)">Reservado</b>${e.hora ? " · " + h12(e.hora) : ""} · ${esc(e.tipo)} · ${esc(e.cliente)}${e.personas ? ` (${e.personas} pers.)` : ""}</div>`).join("") : `<div class=mu style="margin-top:6px"><svg class=ico aria-hidden=true><use href=#i-check></use></svg> <b style="color:#86efac">Disponible:</b> no hay eventos ese día.</div>`}${adm && EVD >= hoy ? `<button class=wide style="margin-top:10px" onclick="evNuevo('${EVD}')"><svg class=ico aria-hidden=true><use href=#i-plus></use></svg> Reservar este día</button>` : ""}</div>` : '<p class=mu style="margin:10px 0 0">Toca un día para ver si está reservado.</p>'}</div>`;
       };
       const evEd = (id) => {
         EVE = EVL.find((e) => e.id === id) || null;
@@ -2998,7 +3060,7 @@ ${EVD ? `<div style="margin-top:12px;padding-top:10px;border-top:1px solid var(-
             }),
           ]);
         } catch (e) {
-          m.innerHTML = `<div class=card><b>🎉 Eventos</b><p class=mu>${esc(e.message)}</p><p class=mu>Si es la primera vez, falta ejecutar en Supabase el archivo piscina_migracion_gastos_eventos.sql.</p></div>`;
+          m.innerHTML = `<div class=card><b><svg class=ico aria-hidden=true><use href=#i-event></use></svg> Eventos</b><p class=mu>${esc(e.message)}</p><p class=mu>Si es la primera vez, falta ejecutar en Supabase el archivo piscina_migracion_gastos_eventos.sql.</p></div>`;
           return;
         }
         EVP = r.precios;
@@ -3009,23 +3071,23 @@ ${EVD ? `<div style="margin-top:12px;padding-top:10px;border-top:1px solid var(-
         const sem = r.eventos.filter(
           (e) => e.fecha >= dv(h) && e.fecha < dv(addD(h, 8)),
         );
-        m.innerHTML = `<div class=nm style="margin:2px 0 10px">🎉 Eventos</div>
+        m.innerHTML = `<div class=nm style="margin:2px 0 10px"><svg class=ico aria-hidden=true><use href=#i-event></use></svg> Eventos</div>
 ${evCal(ms, rc.eventos, adm)}
-${EVV === "prox" ? `<div class="card aviso"><b>📅 Próximos 7 días</b>${sem.map((e) => `<div class=mu style="margin-top:6px"><b style="color:#ffd166">${evDias(e.fecha)}</b> · ${evLinea(e)}</div>`).join("") || '<div class=mu style="margin-top:6px">No hay eventos esta semana.</div>'}</div>` : ""}
+${EVV === "prox" ? `<div class="card aviso"><b><svg class=ico aria-hidden=true><use href=#i-cal></use></svg> Próximos 7 días</b>${sem.map((e) => `<div class=mu style="margin-top:6px"><b style="color:#ffd166">${evDias(e.fecha)}</b> · ${evLinea(e)}</div>`).join("") || '<div class=mu style="margin-top:6px">No hay eventos esta semana.</div>'}</div>` : ""}
 ${
   adm
-    ? `<details class=card id=evf ${EVE || EVNF ? "open" : ""}><summary>${EVE ? "✏️ Editar evento" : "➕ Nuevo evento"}</summary>
+    ? `<details class=card id=evf ${EVE || EVNF ? "open" : ""}><summary>${EVE ? "<svg class=ico aria-hidden=true><use href=#i-pencil></use></svg> Editar evento" : "<svg class=ico aria-hidden=true><use href=#i-plus></use></svg> Nuevo evento"}</summary>
 <label>Fecha<input id=ef type=date value="${e.fecha || EVNF || dv(new Date())}"></label><label>Hora</label>${pick("eh", e.hora || "14:00")}
 <label>Tipo de evento<select id=et>${ETIPOS.map((t) => `<option${(e.tipo || "Cumpleaños") === t ? " selected" : ""}>${t}</option>`).join("")}</select></label>
 <label>Cliente o nombre del evento<input id=ec maxlength=80 value="${esc(e.cliente || "")}" placeholder="Familia Pérez, Colegio San José…"></label>
 <div class=row><label>Teléfono<input id=etl type=tel maxlength=30 value="${esc(e.telefono || "")}"></label><label>Personas<input id=ep type=number min=0 inputmode=numeric value="${e.personas ?? ""}"></label></div>
 <div class=mu id=efin style="margin-top:4px"></div>
 <div class=row><label>Alquiler<input id=eb type=number min=0 inputmode=numeric value="${e.valor_base ?? ""}"></label><label>Valor por persona<input id=evp type=number min=0 inputmode=numeric value="${e.valor_persona ?? ""}"></label></div>
-<label>Abono recibido<input id=ea type=number min=0 inputmode=numeric value="${e.abono ?? ""}"></label><div class=mu style="margin-top:6px">Forma de pago del abono</div><div class=chips style="margin-top:6px"><button type=button class="opt on" data-k=efectivo onclick="setM('efectivo')">💵 Efectivo</button><button type=button class=opt data-k=transferencia onclick="setM('transferencia')">📲 Transferencia</button></div><div id=vtr style="display:none"><label>Referencia o número de la transferencia<input id=vr maxlength=60 value="${esc(e.abono_referencia || "")}"></label><div class=mu style="margin-top:8px">Foto del comprobante${e.tiene_comprobante ? " (ya tiene una; toma otra solo si quieres cambiarla)" : ""}</div><div class=grid style="margin-top:6px"><label class=fbt>📷 Tomar foto<input id=vf type=file accept="image/*" capture=environment hidden></label><label class=fbt>🖼️ Galería<input id=vf2 type=file accept="image/*" hidden></label></div><div id=vp></div></div>
+<label>Abono recibido<input id=ea type=number min=0 inputmode=numeric value="${e.abono ?? ""}"></label><div class=mu style="margin-top:6px">Forma de pago del abono</div><div class=chips style="margin-top:6px"><button type=button class="opt on" data-k=efectivo onclick="setM('efectivo')"><svg class=ico aria-hidden=true><use href=#i-cash></use></svg> Efectivo</button><button type=button class=opt data-k=transferencia onclick="setM('transferencia')"><svg class=ico aria-hidden=true><use href=#i-transfer></use></svg> Transferencia</button></div><div id=vtr style="display:none"><label>Referencia o número de la transferencia<input id=vr maxlength=60 value="${esc(e.abono_referencia || "")}"></label><div class=mu style="margin-top:8px">Foto del comprobante${e.tiene_comprobante ? " (ya tiene una; toma otra solo si quieres cambiarla)" : ""}</div><div class=grid style="margin-top:6px"><label class=fbt><svg class=ico aria-hidden=true><use href=#i-camera></use></svg> Tomar foto<input id=vf type=file accept="image/*" capture=environment hidden></label><label class=fbt><svg class=ico aria-hidden=true><use href=#i-image></use></svg> Galería<input id=vf2 type=file accept="image/*" hidden></label></div><div id=vp></div></div>
 <label>Notas (decoración, menú, horario…)<textarea id=en rows=2 maxlength=500>${esc(e.notas || "")}</textarea></label>
 <div class=row style="margin-top:8px"><b>Total</b><b class=nm id=etot style="margin:0">$ 0</b></div><div class=mu id=esal style="text-align:right"></div>
 <button class=xl id=eg>${EVE ? "Guardar cambios" : "Guardar evento"}</button>${EVE ? `<button class="g wide" onclick="EVE=null;EVNF='';render()">Cancelar</button>` : ""}</details>
-<details class=card><summary>💲 Precios de eventos</summary><p class=mu style="margin:6px 0 0">Sábados, domingos y festivos usan la tarifa de fin de semana. Al elegir la fecha de un evento nuevo, la app pone estos precios (puedes cambiarlos en cada evento).</p>
+<details class=card><summary><svg class=ico aria-hidden=true><use href=#i-dollar></use></svg> Precios de eventos</summary><p class=mu style="margin:6px 0 0">Sábados, domingos y festivos usan la tarifa de fin de semana. Al elegir la fecha de un evento nuevo, la app pone estos precios (puedes cambiarlos en cada evento).</p>
 <div class=row><label>Alquiler entre semana<input id=pbs type=number min=0 inputmode=numeric value="${EVP?.base_semana ?? 0}"></label><label>Alquiler fin de semana<input id=pbf type=number min=0 inputmode=numeric value="${EVP?.base_finde ?? 0}"></label></div>
 <div class=row><label>Por persona entre semana<input id=pps type=number min=0 inputmode=numeric value="${EVP?.persona_semana ?? 0}"></label><label>Por persona fin de semana<input id=ppf type=number min=0 inputmode=numeric value="${EVP?.persona_finde ?? 0}"></label></div>
 <button class=wide id=pg>Guardar precios</button></details>`
@@ -3037,12 +3099,12 @@ ${
     (
       e,
     ) => `<div class=card><div class=row style="align-items:flex-start"><b>${esc(e.tipo)} · ${esc(e.cliente)}</b><span class="pill ${e.finde ? "on" : ""}" style="white-space:nowrap">${e.finde ? "Fin de semana" : "Entre semana"}</span></div>
-<div style="margin-top:4px">📅 ${fLarga(e.fecha)}${e.hora ? " · " + h12(e.hora) : ""} <span class=mu>(${evDias(e.fecha)})</span></div>
-${e.personas ? `<div class=mu>👥 ${e.personas} personas</div>` : ""}${e.telefono ? `<div class=mu>📞 <a href="tel:${esc(e.telefono)}" style="color:#8fb0ff">${esc(e.telefono)}</a></div>` : ""}${e.notas ? `<div class=mu style="white-space:pre-wrap">📝 ${esc(e.notas)}</div>` : ""}
+<div style="margin-top:4px"><svg class=ico aria-hidden=true><use href=#i-cal></use></svg> ${fLarga(e.fecha)}${e.hora ? " · " + h12(e.hora) : ""} <span class=mu>(${evDias(e.fecha)})</span></div>
+${e.personas ? `<div class=mu><svg class=ico aria-hidden=true><use href=#i-users></use></svg> ${e.personas} personas</div>` : ""}${e.telefono ? `<div class=mu><svg class=ico aria-hidden=true><use href=#i-phone></use></svg> <a href="tel:${esc(e.telefono)}" style="color:#8fb0ff">${esc(e.telefono)}</a></div>` : ""}${e.notas ? `<div class=mu style="white-space:pre-wrap"><svg class=ico aria-hidden=true><use href=#i-note></use></svg> ${esc(e.notas)}</div>` : ""}
 ${
   adm
-    ? `<table class=vt style="margin-top:6px"><tbody><tr><td>Alquiler</td><td></td><td>${money(e.valor_base)}</td></tr><tr><td>${e.personas} × ${money(e.valor_persona)}</td><td></td><td>${money(e.valor_persona * e.personas)}</td></tr><tr><td><b>Total</b></td><td></td><td><b>${money(e.total)}</b></td></tr><tr><td>Abono ${e.abono > 0 ? (e.abono_metodo === "transferencia" ? "📲" : "💵") : ""}${e.abono_referencia ? `<div class=mu>Ref ${esc(e.abono_referencia)}</div>` : ""}</td><td></td><td>${money(e.abono)}${e.tiene_comprobante ? `<br><button class=g onclick="verImg('${e.id}','evento_comprobante')">🧾</button>` : ""}</td></tr></tbody><tfoot><tr><td><b>Saldo por cobrar</b></td><td></td><td><b>${money(e.total - e.abono)}</b></td></tr></tfoot></table>
-<div class=row style="margin-top:6px"><button class=g onclick="evEd('${e.id}')">✏️ Editar</button><button class=g onclick="evDel('${e.id}')">🗑️ Eliminar</button></div>`
+    ? `<table class=vt style="margin-top:6px"><tbody><tr><td>Alquiler</td><td></td><td>${money(e.valor_base)}</td></tr><tr><td>${e.personas} × ${money(e.valor_persona)}</td><td></td><td>${money(e.valor_persona * e.personas)}</td></tr><tr><td><b>Total</b></td><td></td><td><b>${money(e.total)}</b></td></tr><tr><td>Abono ${e.abono > 0 ? (e.abono_metodo === "transferencia" ? "<svg class=ico role=img aria-label=Transferencia><use href=#i-transfer></use></svg>" : "<svg class=ico role=img aria-label=Efectivo><use href=#i-cash></use></svg>") : ""}${e.abono_referencia ? `<div class=mu>Ref ${esc(e.abono_referencia)}</div>` : ""}</td><td></td><td>${money(e.abono)}${e.tiene_comprobante ? `<br><button class=g onclick="verImg('${e.id}','evento_comprobante')" aria-label=Comprobante><svg class=ico aria-hidden=true><use href=#i-receipt></use></svg></button>` : ""}</td></tr></tbody><tfoot><tr><td><b>Saldo por cobrar</b></td><td></td><td><b>${money(e.total - e.abono)}</b></td></tr></tfoot></table>
+<div class=row style="margin-top:6px"><button class=g onclick="evEd('${e.id}')"><svg class=ico aria-hidden=true><use href=#i-pencil></use></svg> Editar</button><button class=g onclick="evDel('${e.id}')"><svg class=ico aria-hidden=true><use href=#i-trash></use></svg> Eliminar</button></div>`
     : ""
 }</div>`,
   ).join("") ||
@@ -3069,10 +3131,10 @@ ${
             b = +$("#eb").value || 0,
             v = +$("#evp").value || 0,
             a = +$("#ea").value || 0;
-          $("#efin").textContent = f
+          $("#efin").innerHTML = f
             ? esFinde(f)
-              ? "📅 Fin de semana o festivo: tarifa de fin de semana"
-              : "📅 Entre semana: tarifa de entre semana"
+              ? "<svg class=ico aria-hidden=true><use href=#i-cal></use></svg> Fin de semana o festivo: tarifa de fin de semana"
+              : "<svg class=ico aria-hidden=true><use href=#i-cal></use></svg> Entre semana: tarifa de entre semana"
             : "";
           $("#etot").textContent = money(b + v * p);
           $("#esal").textContent = a
@@ -3162,10 +3224,16 @@ ${
 
       // ================= GASTOS (solo administrador) =================
       const GCAT = {
-        cloro: "🧪 Cloro y químicos",
-        insumos: "🍋 Insumos (soda, hielo, limón…)",
-        licores: "🍺 Compra de licores y cervezas",
-        servicios: "💡 Servicios y otros",
+        cloro: "Cloro y químicos",
+        insumos: "Insumos (soda, hielo, limón…)",
+        licores: "Compra de licores y cervezas",
+        servicios: "Servicios y otros",
+      };
+      const GICO = {
+        cloro: "<svg class=ico aria-hidden=true><use href=#i-flask></use></svg> ",
+        insumos: "<svg class=ico aria-hidden=true><use href=#i-box></use></svg> ",
+        licores: "<svg class=ico aria-hidden=true><use href=#i-beer></use></svg> ",
+        servicios: "<svg class=ico aria-hidden=true><use href=#i-bulb></use></svg> ",
       };
       const dRange = () => {
         const r = range(per);
@@ -3184,11 +3252,11 @@ ${
         try {
           L = await rpc("gastos_listar", { p_token: S.token, ...dRange() });
         } catch (e) {
-          m.innerHTML = `<div class=card><b>💸 Gastos</b><p class=mu>${esc(e.message)}</p><p class=mu>Si es la primera vez, falta ejecutar en Supabase el archivo piscina_migracion_gastos_eventos.sql.</p></div>`;
+          m.innerHTML = `<div class=card><b><svg class=ico aria-hidden=true><use href=#i-expense></use></svg> Gastos</b><p class=mu>${esc(e.message)}</p><p class=mu>Si es la primera vez, falta ejecutar en Supabase el archivo piscina_migracion_gastos_eventos.sql.</p></div>`;
           return;
         }
         const hoy = dv(new Date());
-        m.innerHTML = `<div class=nm style="margin:2px 0 10px">💸 Gastos</div><div class=card><b>➕ Anotar gasto</b><label>Fecha<input id=gf type=date value="${hoy}" max="${hoy}"></label><label>Valor<input id=gv type=number min=0 inputmode=numeric></label><label>Tipo de gasto<select id=gc>${Object.entries(
+        m.innerHTML = `<div class=nm style="margin:2px 0 10px"><svg class=ico aria-hidden=true><use href=#i-expense></use></svg> Gastos</div><div class=card><b><svg class=ico aria-hidden=true><use href=#i-plus></use></svg> Anotar gasto</b><label>Fecha<input id=gf type=date value="${hoy}" max="${hoy}"></label><label>Valor<input id=gv type=number min=0 inputmode=numeric></label><label>Tipo de gasto<select id=gc>${Object.entries(
           GCAT,
         )
           .map(([k, v]) => `<option value=${k}>${v}</option>`)
@@ -3206,7 +3274,7 @@ ${pers()}${
                     "valor",
                   );
                   return t
-                    ? `<tr><td>${v}</td><td></td><td>${money(t)}</td></tr>`
+                    ? `<tr><td>${GICO[k]}${v}</td><td></td><td>${money(t)}</td></tr>`
                     : "";
                 })
                 .join(
@@ -3214,7 +3282,7 @@ ${pers()}${
                 )}</tbody><tfoot><tr><td><b>Total</b></td><td></td><td><b>${money(sum(L, "valor"))}</b></td></tr></tfoot></table></div>`
             : ""
         }
-<div class=card><b>Detalle</b><table class="vt dt"><thead><tr><th>Fecha</th><th>Concepto</th><th></th><th>Valor</th></tr></thead><tbody>${L.map((g) => `<tr><td>${fCorta(g.fecha)}</td><td>${GCAT[g.categoria] || esc(g.categoria)}${g.descripcion ? `<div class=mu>${esc(g.descripcion)}</div>` : ""}</td><td></td><td>${money(g.valor)}<br><button class=g onclick="del('admin_eliminar_gasto','${g.id}')">🗑️</button></td></tr>`).join("") || "<tr><td colspan=4 class=mu>Sin gastos en este periodo</td></tr>"}</tbody></table></div>`;
+<div class=card><b>Detalle</b><table class="vt dt"><thead><tr><th>Fecha</th><th>Concepto</th><th></th><th>Valor</th></tr></thead><tbody>${L.map((g) => `<tr><td>${fCorta(g.fecha)}</td><td>${GICO[g.categoria] || ""}${GCAT[g.categoria] || esc(g.categoria)}${g.descripcion ? `<div class=mu>${esc(g.descripcion)}</div>` : ""}</td><td></td><td>${money(g.valor)}<br><button class=g onclick="del('admin_eliminar_gasto','${g.id}')" aria-label=Eliminar><svg class=ico aria-hidden=true><use href=#i-trash></use></svg></button></td></tr>`).join("") || "<tr><td colspan=4 class=mu>Sin gastos en este periodo</td></tr>"}</tbody></table></div>`;
         $("#gg").onclick = () =>
           run(async () => {
             const v = +$("#gv").value;
@@ -3269,7 +3337,7 @@ ${pers()}${
               const g =
                 man[i.manilla] ||
                 (man[i.manilla] = {
-                  n: mdot[i.manilla] + " " + mname(i),
+                  n: mname(i),
                   k: i.manilla,
                   c: 0,
                   t: 0,
@@ -3410,21 +3478,21 @@ ${pers()}${
         INF = I;
         const res = I.tIng - I.tEg,
           catL = [...new Set(I.Lc.map((r) => r.cat))];
-        m.innerHTML = `<div class=nm style="margin:2px 0 10px">📄 Informes</div>
+        m.innerHTML = `<div class=nm style="margin:2px 0 10px"><svg class=ico aria-hidden=true><use href=#i-file></use></svg> Informes</div>
 <div class=seg><button class="${IRM === "dia" ? "on" : ""}" onclick="irSet('m','dia')">Del día</button><button class="${IRM === "mes" ? "on" : ""}" onclick="irSet('m','mes')">Del mes</button></div>
 <label>${IRM === "dia" ? "Día" : "Mes"}<input id=ird type=${IRM === "dia" ? "date" : "month"} value="${IRM === "dia" ? dv(d) : dv(d).slice(0, 7)}" max="${IRM === "dia" ? dv(new Date()) : dv(new Date()).slice(0, 7)}"></label>
 <div class=card style="margin-top:12px"><b>${esc(cap(I.titulo.replace(/^Informe (del día |de )/, "")))}</b><div class=grid3 style="margin-top:10px"><div class=st><div class=lb>Ingresos</div><div class=nm>${money(I.tIng)}</div></div><div class=st><div class=lb>Egresos</div><div class=nm>${money(I.tEg)}</div></div><div class=st><div class=lb>Resultado</div><div class=nm style="color:${res < 0 ? "var(--bad)" : "var(--ok)"}">${money(res)}</div></div></div>
-<button class=xl onclick="pdfInf()">📄 Descargar PDF</button></div>
+<button class=xl onclick="pdfInf()"><svg class=ico aria-hidden=true><use href=#i-file></use></svg> Descargar PDF</button></div>
 <div class=sec>Ingresos</div>
-<div class=card><b>🎟️ Manillas</b>${vtb(
+<div class=card><b><svg class=ico aria-hidden=true><use href=#i-ticket></use></svg> Manillas</b>${vtb(
           ["Manilla", "Cantidad", "Total"],
           I.M.map(
             (r) =>
-              `<tr><td>${esc(r.n)}</td><td>${r.c}</td><td>${money(r.t)}</td></tr>`,
+              `<tr><td>${mdot[r.k] || ""} ${esc(r.n)}</td><td>${r.c}</td><td>${money(r.t)}</td></tr>`,
           ),
           ["Total", sum(I.M, "c"), money(I.tMan)],
         )}</div>
-<div class=card><b>🍺 Licores</b>${
+<div class=card><b><svg class=ico aria-hidden=true><use href=#i-beer></use></svg> Licores</b>${
           catL.length
             ? catL
                 .map(
@@ -3440,9 +3508,9 @@ ${pers()}${
                 .join("")
             : vtb(["Producto", "Cantidad", "Total"], [])
         }${I.Lc.length ? `<div class="row" style="margin-top:8px"><b>Total licores</b><b>${money(I.tLic)}</b></div>` : ""}</div>
-<div class=card><b>💵 Por forma de pago</b>${vtb(["Forma de pago", "", "Total"], [`<tr><td>Efectivo</td><td></td><td>${money(I.ef)}</td></tr>`, `<tr><td>Transferencia</td><td></td><td>${money(I.tr)}</td></tr>`], ["Total ingresos", "", money(I.tIng)])}</div>
+<div class=card><b><svg class=ico aria-hidden=true><use href=#i-cash></use></svg> Por forma de pago</b>${vtb(["Forma de pago", "", "Total"], [`<tr><td>Efectivo</td><td></td><td>${money(I.ef)}</td></tr>`, `<tr><td>Transferencia</td><td></td><td>${money(I.tr)}</td></tr>`], ["Total ingresos", "", money(I.tIng)])}</div>
 <div class=sec>Egresos</div>
-<div class=card><b>👥 Pago a colaboradores</b>${vtb(
+<div class=card><b><svg class=ico aria-hidden=true><use href=#i-users></use></svg> Pago a colaboradores</b>${vtb(
           ["Colaborador", "Horas", "Total"],
           I.C.map(
             (g) =>
@@ -3450,13 +3518,13 @@ ${pers()}${
           ),
           ["Total", fh(sum(I.C, "h")), money(I.tCol)],
         )}</div>
-<div class=card><b>💸 Gastos</b>${
+<div class=card><b><svg class=ico aria-hidden=true><use href=#i-expense></use></svg> Gastos</b>${
           gs
             ? vtb(
                 ["Tipo de gasto", "", "Total"],
                 I.G.map(
                   (g) =>
-                    `<tr><td>${g.n}</td><td></td><td>${money(g.t)}</td></tr>`,
+                    `<tr><td>${GICO[g.k]}${g.n}</td><td></td><td>${money(g.t)}</td></tr>`,
                 ),
                 ["Total", "", money(I.tGas)],
               )
@@ -3767,19 +3835,19 @@ ${
             0,
           );
         const pago = (x) =>
-          `${money(x.total)} ${x.metodo === "efectivo" ? "💵" : "📲"}${x.tiene_comprobante ? ` <button class=g style="padding:0 2px" onclick="verImg('${x.id}')">🧾</button>` : ""}`;
+          `${money(x.total)} ${x.metodo === "efectivo" ? "<svg class=ico role=img aria-label=Efectivo><use href=#i-cash></use></svg>" : "<svg class=ico role=img aria-label=Transferencia><use href=#i-transfer></use></svg>"}${x.tiene_comprobante ? ` <button class=g style="padding:0 2px" onclick="verImg('${x.id}')" aria-label=Comprobante><svg class=ico aria-hidden=true><use href=#i-receipt></use></svg></button>` : ""}`;
         const T = (t, cab, filas, pie) =>
           filas.length
             ? `<div class=card><b>${t}</b><table class="vt dt ad"><thead><tr>${cab.map((c) => `<th>${c}</th>`).join("")}</tr></thead><tbody>${filas.join("")}</tbody>${pie ? `<tfoot><tr>${pie.map((c) => `<td><b>${c}</b></td>`).join("")}</tr></tfoot>` : ""}</table></div>`
             : "";
         const nada = !vs.length && !hs.length && !mt.length && !cu.length;
-        m.innerHTML = `<div class=row style="margin:2px 0 6px"><div class=nm style="margin:0">📋 Actividad del día</div><button class=g onclick="render()">↻</button></div>
+        m.innerHTML = `<div class=row style="margin:2px 0 6px"><div class=nm style="margin:0"><svg class=ico aria-hidden=true><use href=#i-clipboard></use></svg> Actividad del día</div><button class=g onclick="render()" aria-label=Actualizar><svg class=ico aria-hidden=true><use href=#i-refresh></use></svg></button></div>
 <label>Día<input type=date value="${dk}" max="${hoy}" onchange="vSet('d',this.value)"></label>
 <div class=mu style="margin:2px 0 10px">${dk === hoy ? "Se actualiza sola cada 30 segundos" : "Mostrando otro día"} · ${new Date().toLocaleTimeString("es-CO", { hour: "numeric", minute: "2-digit" })}</div>
 <div class=grid3><div class=st><div class=lb>Ventas</div><div class=nm>${money(tot)}</div></div><div class=st><div class=lb>Efectivo</div><div class=nm>${money(ef)}</div></div><div class=st><div class=lb>Transfer.</div><div class=nm>${money(tot - ef)}</div></div></div>
 ${per0.length > 1 ? `<div class=chips style="margin:12px 0 2px"><button type=button class="opt ${VTR ? "" : "on"}" onclick="VTR='';render()">Todos</button>${per0.map((n) => `<button type=button class="opt ${VTR === n ? "on" : ""}" onclick="vSet('w',this.dataset.n)" data-n="${esc(n)}">${esc(n)}</button>`).join("")}</div>` : ""}
 ${T(
-  "👥 Turnos",
+  "<svg class=ico aria-hidden=true><use href=#i-users></use></svg> Turnos",
   ["Colaborador", "Entrada", "Salida", "Horas"],
   hs.map(
     (x) =>
@@ -3787,19 +3855,19 @@ ${T(
   ),
 )}
 ${T(
-  `🎟️ Manillas · ${nm}`,
+  `<svg class=ico aria-hidden=true><use href=#i-ticket></use></svg> Manillas · ${nm}`,
   ["Hora", "Quién", "Manillas", "Total"],
   man.map(
     (x) =>
       `<tr><td>${hm(x.creada_en)}</td><td>${esc(x.trabajador)}</td><td>${x.items
         .filter((i) => i.manilla)
-        .map((i) => `${mdot[i.manilla]}${i.cantidad}`)
-        .join(" ")}</td><td>${pago(x)}</td></tr>`,
+        .map((i) => `<span style="white-space:nowrap">${mdot[i.manilla]} ${i.cantidad}</span>`)
+        .join(" &nbsp;")}</td><td>${pago(x)}</td></tr>`,
   ),
   ["", "", "Total", money(sum(man, "total"))],
 )}
 ${T(
-  "🍺 Licores",
+  "<svg class=ico aria-hidden=true><use href=#i-beer></use></svg> Licores",
   ["Hora", "Quién", "Productos", "Total"],
   lic.map(
     (x) =>
@@ -3808,7 +3876,7 @@ ${T(
   ["", "", "Total", money(sum(lic, "total"))],
 )}
 ${T(
-  "🧾 Cuentas abiertas",
+  "<svg class=ico aria-hidden=true><use href=#i-receipt></use></svg> Cuentas abiertas",
   ["Cuenta", "Abrió", "Productos", "Debe"],
   cu.map(
     (c) =>
@@ -3817,7 +3885,7 @@ ${T(
   cu.length > 1 ? ["", "", "Total", money(sum(cu, "total"))] : null,
 )}
 ${T(
-  "🧪 Mantenimiento",
+  "<svg class=ico aria-hidden=true><use href=#i-flask></use></svg> Mantenimiento",
   ["Hora", "Quién", "Tarea", "Lectura"],
   mt.map(
     (x) =>
@@ -3825,7 +3893,7 @@ ${T(
   ),
 )}
 ${nada ? `<p class=mu style="margin-top:14px">${VTR ? esc(VTR) + " no tiene registros este día." : "Todavía no hay registros este día."}</p>` : ""}
-<p class=mu style="font-size:12px">💵 efectivo · 📲 transferencia · 🧾 ver comprobante. Lo registrado sin internet aparece con su hora real cuando el celular vuelve a tener conexión.</p>`;
+<p class=mu style="font-size:12px"><svg class=ico aria-hidden=true><use href=#i-cash></use></svg> efectivo · <svg class=ico aria-hidden=true><use href=#i-transfer></use></svg> transferencia · <svg class=ico aria-hidden=true><use href=#i-receipt></use></svg> ver comprobante · <svg class=ico aria-hidden=true><use href=#i-adult></use></svg> adulto · <svg class=ico aria-hidden=true><use href=#i-child></use></svg> niño · <svg class=ico aria-hidden=true><use href=#i-baby></use></svg> bebé · <svg class=ico aria-hidden=true><use href=#i-companion></use></svg> acompañante. Lo registrado sin internet aparece con su hora real cuando el celular vuelve a tener conexión.</p>`;
         if (dk === hoy)
           tick = setInterval(() => {
             if (tab === "vivo" && !document.hidden) show();
@@ -3836,8 +3904,8 @@ ${nada ? `<p class=mu style="margin-top:14px">${VTR ? esc(VTR) + " no tiene regi
         const adm = S.rol === "admin",
           X = (f, i, t, d) =>
             `<button class="xl nv" onclick="${f}"><span class=ic>${i}</span><span class=t>${t}<small>${d}</small></span><span class=ar>›</span></button>`;
-        m.innerHTML = `<div class=nm style="margin:2px 0 6px">💰 Ventas</div>${X("irV('manillas')", "🎟️", "Ingresos", "Manillas")}${X("irV('bebidas')", "🍺", "Licores", "Cervezas, licores y micheladas")}${X("go('cuentas')", "🧾", "Cuentas abiertas", "Mesas y clientes que pagan al final")}
-${adm ? `<div class=nm style="margin:26px 0 6px">🗂️ Administración</div>${X("go('vivo')", "📋", "Actividad del día", "Lo que registran los colaboradores, al momento")}${X("go('gastos')", "💸", "Gastos", "Cloro, insumos, compras y servicios")}${X("go('informes')", "📄", "Informes", "Del día o del mes, con PDF")}` : ""}`;
+        m.innerHTML = `<div class=nm style="margin:2px 0 6px"><svg class=ico aria-hidden=true><use href=#i-cart></use></svg> Ventas</div>${X("irV('manillas')", "<svg class=ico aria-hidden=true><use href=#i-ticket></use></svg>", "Ingresos", "Manillas")}${X("irV('bebidas')", "<svg class=ico aria-hidden=true><use href=#i-beer></use></svg>", "Licores", "Cervezas, licores y micheladas")}${X("go('cuentas')", "<svg class=ico aria-hidden=true><use href=#i-receipt></use></svg>", "Cuentas abiertas", "Mesas y clientes que pagan al final")}
+${adm ? `<div class=nm style="margin:26px 0 6px"><svg class=ico aria-hidden=true><use href=#i-folder></use></svg> Administración</div>${X("go('vivo')", "<svg class=ico aria-hidden=true><use href=#i-clipboard></use></svg>", "Actividad del día", "Lo que registran los colaboradores, al momento")}${X("go('gastos')", "<svg class=ico aria-hidden=true><use href=#i-expense></use></svg>", "Gastos", "Cloro, insumos, compras y servicios")}${X("go('informes')", "<svg class=ico aria-hidden=true><use href=#i-file></use></svg>", "Informes", "Del día o del mes, con PDF")}` : ""}`;
       }
       // ---- Cuentas abiertas: mesas o clientes que pagan al final ----
       const cname = (i) => {
@@ -3845,7 +3913,7 @@ ${adm ? `<div class=nm style="margin:26px 0 6px">🗂️ Administración</div>${
         return p && p.manilla
           ? mdot[p.manilla] + " " + esc(mname(p))
           : !p && /^beb[eé]/i.test(i.nombre || "")
-            ? "👶 Bebé"
+            ? "<svg class=ico aria-hidden=true><use href=#i-baby></use></svg> Bebé"
             : esc(i.nombre + (p && p.variante ? " · " + p.variante : ""));
       };
       const selCu = (id) => {
@@ -3885,7 +3953,7 @@ ${adm ? `<div class=nm style="margin:26px 0 6px">🗂️ Administración</div>${
             PR.length ? PR : rpc("productos_listar", { p_token: S.token }),
           ]);
         } catch (e) {
-          m.innerHTML = `<div class=card><b>🧾 Cuentas abiertas</b><p class=mu>${esc(e.message)}</p><p class=mu>Si es la primera vez, falta ejecutar en Supabase el archivo piscina_migracion_cuentas.sql.</p></div>`;
+          m.innerHTML = `<div class=card><b><svg class=ico aria-hidden=true><use href=#i-receipt></use></svg> Cuentas abiertas</b><p class=mu>${esc(e.message)}</p><p class=mu>Si es la primera vez, falta ejecutar en Supabase el archivo piscina_migracion_cuentas.sql.</p></div>`;
           return;
         }
         const c = SC && L.find((x) => x.id === SC);
@@ -3899,10 +3967,10 @@ ${adm ? `<div class=nm style="margin:26px 0 6px">🗂️ Administración</div>${
             tot = +c.total;
           MET = "efectivo";
           PHOTO = null;
-          m.innerHTML = `<div class=nm style="margin:4px 0 2px">🧾 ${esc(c.nombre)}</div><div class=mu style="margin-bottom:10px">Abierta ${fd(c.abierta_en)}${c.abierta_por ? " por " + esc(c.abierta_por) : ""}</div>
-<div class=card><b>Consumo</b><table class="vt dt"><thead><tr><th>Hora</th><th>Producto</th><th>Cant.</th><th>Valor</th></tr></thead><tbody>${it.map((i) => `<tr><td>${hm(i.agregado_en)}</td><td>${cname(i)}${adm && i.agregado_por ? `<div class=mu>${esc(i.agregado_por)}</div>` : ""}</td><td>${i.cantidad}</td><td>${money(i.precio * i.cantidad)}<br><button class=g onclick="cuQ('${i.id}')">🗑️</button></td></tr>`).join("") || "<tr><td colspan=4 class=mu>Aún no tiene productos</td></tr>"}</tbody>${it.length ? `<tfoot><tr><td colspan=3><b>Total</b></td><td><b>${money(tot)}</b></td></tr></tfoot>` : ""}</table>
-<div class=grid style="margin-top:12px"><button class=tile onclick="cuAdd('${c.id}','manillas')"><b>➕ Ingresos</b><span class=mu>Manillas</span></button><button class=tile onclick="cuAdd('${c.id}','bebidas')"><b>➕ Licores</b><span class=mu>Bebidas</span></button></div></div>
-${it.length ? `<div class=card><b>Cobrar la cuenta</b><div class=chips style="margin-top:8px"><button type=button class="opt on" data-k=efectivo onclick="setM('efectivo')">💵 Efectivo</button><button type=button class=opt data-k=transferencia onclick="setM('transferencia')">📲 Transferencia</button></div><div id=vtr style="display:none"><label>Referencia o número de la transferencia<input id=vr></label><div class=mu style="margin-top:8px">Foto del comprobante</div><div class=grid style="margin-top:6px"><label class=fbt>📷 Tomar foto<input id=vf type=file accept="image/*" capture=environment hidden></label><label class=fbt>🖼️ Galería<input id=vf2 type=file accept="image/*" hidden></label></div><div id=vp></div></div><div class=row style="margin-top:12px"><b>Total a cobrar</b><b class=nm>${money(tot)}</b></div><button class=xl id=cc>Cobrar ${money(tot)}</button></div>` : ""}
+          m.innerHTML = `<div class=nm style="margin:4px 0 2px"><svg class=ico aria-hidden=true><use href=#i-receipt></use></svg> ${esc(c.nombre)}</div><div class=mu style="margin-bottom:10px">Abierta ${fd(c.abierta_en)}${c.abierta_por ? " por " + esc(c.abierta_por) : ""}</div>
+<div class=card><b>Consumo</b><table class="vt dt"><thead><tr><th>Hora</th><th>Producto</th><th>Cant.</th><th>Valor</th></tr></thead><tbody>${it.map((i) => `<tr><td>${hm(i.agregado_en)}</td><td>${cname(i)}${adm && i.agregado_por ? `<div class=mu>${esc(i.agregado_por)}</div>` : ""}</td><td>${i.cantidad}</td><td>${money(i.precio * i.cantidad)}<br><button class=g onclick="cuQ('${i.id}')" aria-label=Eliminar><svg class=ico aria-hidden=true><use href=#i-trash></use></svg></button></td></tr>`).join("") || "<tr><td colspan=4 class=mu>Aún no tiene productos</td></tr>"}</tbody>${it.length ? `<tfoot><tr><td colspan=3><b>Total</b></td><td><b>${money(tot)}</b></td></tr></tfoot>` : ""}</table>
+<div class=grid style="margin-top:12px"><button class=tile onclick="cuAdd('${c.id}','manillas')"><b><svg class=ico aria-hidden=true><use href=#i-plus></use></svg> Ingresos</b><span class=mu>Manillas</span></button><button class=tile onclick="cuAdd('${c.id}','bebidas')"><b><svg class=ico aria-hidden=true><use href=#i-plus></use></svg> Licores</b><span class=mu>Bebidas</span></button></div></div>
+${it.length ? `<div class=card><b>Cobrar la cuenta</b><div class=chips style="margin-top:8px"><button type=button class="opt on" data-k=efectivo onclick="setM('efectivo')"><svg class=ico aria-hidden=true><use href=#i-cash></use></svg> Efectivo</button><button type=button class=opt data-k=transferencia onclick="setM('transferencia')"><svg class=ico aria-hidden=true><use href=#i-transfer></use></svg> Transferencia</button></div><div id=vtr style="display:none"><label>Referencia o número de la transferencia<input id=vr></label><div class=mu style="margin-top:8px">Foto del comprobante</div><div class=grid style="margin-top:6px"><label class=fbt><svg class=ico aria-hidden=true><use href=#i-camera></use></svg> Tomar foto<input id=vf type=file accept="image/*" capture=environment hidden></label><label class=fbt><svg class=ico aria-hidden=true><use href=#i-image></use></svg> Galería<input id=vf2 type=file accept="image/*" hidden></label></div><div id=vp></div></div><div class=row style="margin-top:12px"><b>Total a cobrar</b><b class=nm>${money(tot)}</b></div><button class=xl id=cc>Cobrar ${money(tot)}</button></div>` : ""}
 <button class="g wide" onclick="cuDel('${c.id}')">Eliminar cuenta</button>`;
           if (!it.length) return;
           fotoIn(async (e) => {
@@ -3968,7 +4036,7 @@ ${it.length ? `<div class=card><b>Cobrar la cuenta</b><div class=chips style="ma
             });
           return;
         }
-        m.innerHTML = `<div class=card><b>➕ Nueva cuenta</b><label>Mesa o nombre del cliente<input id=cn maxlength=60 placeholder="Mesa 3, Don Carlos, gorra roja…"></label><button class=xl id=cb>Abrir cuenta</button></div>
+        m.innerHTML = `<div class=card><b><svg class=ico aria-hidden=true><use href=#i-plus></use></svg> Nueva cuenta</b><label>Mesa o nombre del cliente<input id=cn maxlength=60 placeholder="Mesa 3, Don Carlos, gorra roja…"></label><button class=xl id=cb>Abrir cuenta</button></div>
 <div class=sec>Cuentas abiertas (${L.length})</div>${L.map((c) => `<button class="tile wide" onclick="selCu('${c.id}')"><div class=row><b>${esc(c.nombre)}</b><b>${money(c.total)}</b></div><span class=mu>${c.items.reduce((s, i) => s + i.cantidad, 0)} productos · desde ${hm(c.abierta_en)}</span></button>`).join("") || '<p class=mu style="margin-top:10px">No hay cuentas abiertas.</p>'}
 ${L.length ? `<div class="card row" style="margin-top:12px"><b>Total por cobrar</b><b class=nm style="margin:0">${money(sum(L, "total"))}</b></div>` : ""}`;
         $("#cb").onclick = () =>
@@ -4015,7 +4083,7 @@ ${L.length ? `<div class="card row" style="margin-top:12px"><b>Total por cobrar<
               if (i.manilla) mn[i.manilla] = (mn[i.manilla] || 0) + i.cantidad;
             }),
           );
-        m.innerHTML = `<div class=seg><button class="${man ? "on" : ""}" onclick="setVT('manillas')">🎟️ Ingresos</button><button class="${man ? "" : "on"}" onclick="setVT('bebidas')">🍺 Licores</button></div>
+        m.innerHTML = `<div class=seg><button class="${man ? "on" : ""}" onclick="setVT('manillas')"><svg class=ico aria-hidden=true><use href=#i-ticket></use></svg> Ingresos</button><button class="${man ? "" : "on"}" onclick="setVT('bebidas')"><svg class=ico aria-hidden=true><use href=#i-beer></use></svg> Licores</button></div>
 ${
   man
     ? `<div class=card><b>Manillas</b><div style="margin-top:10px">${[
@@ -4025,11 +4093,11 @@ ${
         .sort((a, b) => (MO[a.manilla] ?? 9) - (MO[b.manilla] ?? 9))
         .map(manBtn)
         .join("")}</div></div>`
-    : `${bebidas() || "<p class=mu>Aún no hay productos. Agrégalos en el menú ☰ › Productos y precios.</p>"}`
+    : `${bebidas() || "<p class=mu>Aún no hay productos. Agrégalos en el menú <svg class=ico aria-hidden=true><use href=#i-menu></use></svg> › Productos y precios.</p>"}`
 }
 ${pay()}${pers()}<div class=grid3><div class=st><div class=lb>Total</div><div class=nm>${money(tot)}</div></div><div class=st><div class=lb>Efectivo</div><div class=nm>${money(ef)}</div></div><div class=st><div class=lb>Transfer.</div><div class=nm>${money(tot - ef)}</div></div></div>
 ${vtab(v, man)}
-${v.length ? `<details class=card><summary>🧾 Detalle de ventas (${v.length})</summary><table class="vt dt"><thead><tr><th>Hora</th><th>Productos</th><th>Pago</th><th>Total</th></tr></thead><tbody>${v.map((x) => `<tr><td>${per === "hoy" ? "" : new Date(x.creada_en).toLocaleDateString("es-CO", { day: "numeric", month: "short" }) + "<br>"}${hm(x.creada_en)}</td><td>${x.items.map((i) => `${i.manilla ? mdot[i.manilla] + " " + esc(mname(i)) : esc(i.nombre)} ×${i.cantidad}`).join("<br>")}${adm || x.referencia ? `<div class=mu>${adm ? esc(x.trabajador) : ""}${adm && x.referencia ? " · " : ""}${x.referencia ? "Ref " + esc(x.referencia) : ""}</div>` : ""}</td><td>${x.metodo === "efectivo" ? "💵" : "📲"}${x.tiene_comprobante ? `<br><button class=g onclick="verImg('${x.id}')">🧾</button>` : ""}</td><td><b>${money(x.total)}</b>${adm ? `<br><button class=g onclick="del('admin_anular_venta','${x.id}')">🗑️</button>` : ""}</td></tr>`).join("")}</tbody></table></details>` : ""}`;
+${v.length ? `<details class=card><summary><svg class=ico aria-hidden=true><use href=#i-receipt></use></svg> Detalle de ventas (${v.length})</summary><table class="vt dt"><thead><tr><th>Hora</th><th>Productos</th><th>Pago</th><th>Total</th></tr></thead><tbody>${v.map((x) => `<tr><td>${per === "hoy" ? "" : new Date(x.creada_en).toLocaleDateString("es-CO", { day: "numeric", month: "short" }) + "<br>"}${hm(x.creada_en)}</td><td>${x.items.map((i) => `${i.manilla ? mdot[i.manilla] + " " + esc(mname(i)) : esc(i.nombre)} ×${i.cantidad}`).join("<br>")}${adm || x.referencia ? `<div class=mu>${adm ? esc(x.trabajador) : ""}${adm && x.referencia ? " · " : ""}${x.referencia ? "Ref " + esc(x.referencia) : ""}</div>` : ""}</td><td>${x.metodo === "efectivo" ? "<svg class=ico role=img aria-label=Efectivo><use href=#i-cash></use></svg>" : "<svg class=ico role=img aria-label=Transferencia><use href=#i-transfer></use></svg>"}${x.tiene_comprobante ? `<br><button class=g onclick="verImg('${x.id}')" aria-label=Comprobante><svg class=ico aria-hidden=true><use href=#i-receipt></use></svg></button>` : ""}</td><td><b>${money(x.total)}</b>${adm ? `<br><button class=g onclick="del('admin_anular_venta','${x.id}')" aria-label=Eliminar><svg class=ico aria-hidden=true><use href=#i-trash></use></svg></button>` : ""}</td></tr>`).join("")}</tbody></table></details>` : ""}`;
         vdraw();
         setM(MET);
         if (PHOTO)
@@ -4210,8 +4278,8 @@ ${v.length ? `<details class=card><summary>🧾 Detalle de ventas (${v.length})<
               );
         const LP = lpend(pr),
           np = LP.nuevos.length + LP.precios.length;
-        m.innerHTML = `<div class=nm style="margin:2px 0 10px">Productos y precios</div>${np ? `<div class=card><b>📋 Lista de Pool Bahía</b><p class=mu style="margin:6px 0 0">${LP.nuevos.length ? LP.nuevos.length + " productos por agregar" : ""}${LP.nuevos.length && LP.precios.length ? " y " : ""}${LP.precios.length ? LP.precios.length + " precios por ajustar" : ""}: cervezas, aguardientes, ron, micheladas y manillas.</p><button class=xl onclick="cargarLista()">Cargar lista</button></div>` : ""}
-<details class=card open><summary>➕ Agregar producto</summary><label>Tipo<select id=nc><option value=cerveza>Cerveza</option><option value=licor>Licor</option><option value=michelada>Michelada</option><option value=otro>Otro producto (bloqueador, vestido de baño…)</option></select></label><label id=ngl>Clase de licor (aguardiente, ron, vodka…)<input id=ng list=gl></label><datalist id=gl><option>Aguardiente<option>Ron<option>Vodka<option>Whisky<option>Tequila<option>Brandy</datalist><label>Marca o nombre<input id=nn></label><label>Tamaño (opcional: media, botella, lata…)<input id=nv></label><label>Precio<input id=npp type=number min=0 inputmode=decimal></label><button id=pva>Guardar producto</button></details>
+        m.innerHTML = `<div class=nm style="margin:2px 0 10px">Productos y precios</div>${np ? `<div class=card><b><svg class=ico aria-hidden=true><use href=#i-clipboard></use></svg> Lista de Pool Bahía</b><p class=mu style="margin:6px 0 0">${LP.nuevos.length ? LP.nuevos.length + " productos por agregar" : ""}${LP.nuevos.length && LP.precios.length ? " y " : ""}${LP.precios.length ? LP.precios.length + " precios por ajustar" : ""}: cervezas, aguardientes, ron, micheladas y manillas.</p><button class=xl onclick="cargarLista()">Cargar lista</button></div>` : ""}
+<details class=card open><summary><svg class=ico aria-hidden=true><use href=#i-plus></use></svg> Agregar producto</summary><label>Tipo<select id=nc><option value=cerveza>Cerveza</option><option value=licor>Licor</option><option value=michelada>Michelada</option><option value=otro>Otro producto (bloqueador, vestido de baño…)</option></select></label><label id=ngl>Clase de licor (aguardiente, ron, vodka…)<input id=ng list=gl></label><datalist id=gl><option>Aguardiente<option>Ron<option>Vodka<option>Whisky<option>Tequila<option>Brandy</datalist><label>Marca o nombre<input id=nn></label><label>Tamaño (opcional: media, botella, lata…)<input id=nv></label><label>Precio<input id=npp type=number min=0 inputmode=decimal></label><button id=pva>Guardar producto</button></details>
 ${["entrada", "cerveza", "licor", "michelada", "otro"]
   .map((c) =>
     by(c).length
@@ -4257,9 +4325,9 @@ ${["entrada", "cerveza", "licor", "michelada", "otro"]
       }
       async function costos(m) {
         const pr = await rpc("precios_obtener", { p_token: S.token });
-        m.innerHTML = `<div class=nm style="margin:2px 0 10px">💲 Tarifa de horas y servicios</div>
-<div class=card><b>⏱️ Tarifa por hora</b><label>Hora ordinaria, lunes a sábado (COP)<input id=pp type=number min=0 step=any inputmode=decimal value="${pr.precio_hora}"></label><label>Hora en domingos y festivos (COP)<input id=pf type=number min=0 step=any inputmode=decimal value="${pr.precio_hora_festivo}"></label><div style="margin-top:14px"><b>🧪 Tarifa por servicio de mantenimiento</b></div>${pr.tareas.map((x) => `<label>${esc(x.nombre)}<input data-t="${x.id}" type=number min=0 step=any inputmode=decimal value="${x.precio}"></label>`).join("")}<button id=pgd class=xl>Guardar tarifas</button><p class=mu>Los cambios aplican a lo que registres desde ahora; lo anterior conserva el precio que tenía. Si dejas el precio festivo en 0, se cobra como hora ordinaria.</p></div>
-<div class=card><b>Festivos</b><p class=mu>Los domingos ya cuentan como festivo. Agrega aquí los festivos entre semana.</p>${pr.festivos.map((f) => `<div class=row><span>${new Date(f.fecha + "T12:00").toLocaleDateString("es-CO", { weekday: "short", day: "numeric", month: "short", year: "numeric" })} · ${esc(f.nombre)}</span><button class=g onclick="delFest('${f.fecha}')">🗑️</button></div>`).join("")}<label>Fecha<input id=ff type=date value="${dv(new Date())}"></label><label>Nombre<input id=fn></label><button id=fg>Agregar festivo</button></div>`;
+        m.innerHTML = `<div class=nm style="margin:2px 0 10px"><svg class=ico aria-hidden=true><use href=#i-dollar></use></svg> Tarifa de horas y servicios</div>
+<div class=card><b><svg class=ico aria-hidden=true><use href=#i-clock></use></svg> Tarifa por hora</b><label>Hora ordinaria, lunes a sábado (COP)<input id=pp type=number min=0 step=any inputmode=decimal value="${pr.precio_hora}"></label><label>Hora en domingos y festivos (COP)<input id=pf type=number min=0 step=any inputmode=decimal value="${pr.precio_hora_festivo}"></label><div style="margin-top:14px"><b><svg class=ico aria-hidden=true><use href=#i-flask></use></svg> Tarifa por servicio de mantenimiento</b></div>${pr.tareas.map((x) => `<label>${esc(x.nombre)}<input data-t="${x.id}" type=number min=0 step=any inputmode=decimal value="${x.precio}"></label>`).join("")}<button id=pgd class=xl>Guardar tarifas</button><p class=mu>Los cambios aplican a lo que registres desde ahora; lo anterior conserva el precio que tenía. Si dejas el precio festivo en 0, se cobra como hora ordinaria.</p></div>
+<div class=card><b>Festivos</b><p class=mu>Los domingos ya cuentan como festivo. Agrega aquí los festivos entre semana.</p>${pr.festivos.map((f) => `<div class=row><span>${new Date(f.fecha + "T12:00").toLocaleDateString("es-CO", { weekday: "short", day: "numeric", month: "short", year: "numeric" })} · ${esc(f.nombre)}</span><button class=g onclick="delFest('${f.fecha}')" aria-label=Eliminar><svg class=ico aria-hidden=true><use href=#i-trash></use></svg></button></div>`).join("")}<label>Fecha<input id=ff type=date value="${dv(new Date())}"></label><label>Nombre<input id=fn></label><button id=fg>Agregar festivo</button></div>`;
         $("#fg").onclick = () =>
           run(async () => {
             await rpc("admin_agregar_festivo", {
@@ -4293,8 +4361,8 @@ ${["entrada", "cerveza", "licor", "michelada", "otro"]
         });
       async function equipo(m) {
         const p = await rpc("admin_trabajadores", { p_token: S.token });
-        m.innerHTML = `<div class=nm style="margin:2px 0 10px">Colaboradores</div><div class=card>${p.map((x) => `<div class=row style="padding:6px 0"><span>${esc(x.nombre)}${x.rol === "admin" ? " <span class=mu>· administrador</span>" : ""}${x.activo ? "" : " <span class=mu>· inactivo</span>"}</span><span><button class=g onclick="pin('${x.id}')">PIN</button>${x.id === S.id ? "" : `<button class=g onclick="act('${x.id}',${!x.activo})">${x.activo ? "Desactivar" : "Activar"}</button><button class=g onclick="delPers('${x.id}')">🗑️</button>`}</span></div>`).join("")}</div>
-<details class=card><summary>➕ Nuevo colaborador</summary><label>Nombre<input id=an></label><label>PIN (4 números)<input id=ap inputmode=numeric maxlength=4></label><label><input type=checkbox id=ar>Es administrador</label><button id=ag>Crear</button></details>`;
+        m.innerHTML = `<div class=nm style="margin:2px 0 10px">Colaboradores</div><div class=card>${p.map((x) => `<div class=row style="padding:6px 0"><span>${esc(x.nombre)}${x.rol === "admin" ? " <span class=mu>· administrador</span>" : ""}${x.activo ? "" : " <span class=mu>· inactivo</span>"}</span><span><button class=g onclick="pin('${x.id}')">PIN</button>${x.id === S.id ? "" : `<button class=g onclick="act('${x.id}',${!x.activo})">${x.activo ? "Desactivar" : "Activar"}</button><button class=g onclick="delPers('${x.id}')" aria-label=Eliminar><svg class=ico aria-hidden=true><use href=#i-trash></use></svg></button>`}</span></div>`).join("")}</div>
+<details class=card><summary><svg class=ico aria-hidden=true><use href=#i-plus></use></svg> Nuevo colaborador</summary><label>Nombre<input id=an></label><label>PIN (4 números)<input id=ap inputmode=numeric maxlength=4></label><label><input type=checkbox id=ar>Es administrador</label><button id=ag>Crear</button></details>`;
         $("#ag").onclick = () =>
           run(async () => {
             await rpc("admin_crear_trabajador", {
