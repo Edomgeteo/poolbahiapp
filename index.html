@@ -1545,58 +1545,231 @@
           transform: translateX(104%);
         }
       }
-    .ico{width:1.2em;height:1.2em;flex:none;display:inline-block;vertical-align:-.24em;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
-</style>
+      .ico {
+        width: 1.2em;
+        height: 1.2em;
+        flex: none;
+        display: inline-block;
+        vertical-align: -0.24em;
+        fill: none;
+        stroke: currentColor;
+        stroke-width: 1.75;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+    </style>
   </head>
   <body>
-<!-- Íconos vectoriales: un solo trazo, toman el color del texto -->
-<svg style="display:none" aria-hidden="true">
-<symbol id="i-offline" viewBox="0 0 24 24"><path d="M12 20h.01M8.5 16.4a5 5 0 0 1 7 0M5 12.9a10 10 0 0 1 5.2-2.7M19 12.9a10 10 0 0 0-2-1.5M2 8.8a15 15 0 0 1 4.2-2.6M22 8.8a15 15 0 0 0-11.3-3.8M2 2l20 20"/></symbol>
-<symbol id="i-hourglass" viewBox="0 0 24 24"><path d="M5 22h14M5 2h14M17 22v-4.2a2 2 0 0 0-.6-1.4L12 12l-4.4 4.4a2 2 0 0 0-.6 1.4V22M7 2v4.2a2 2 0 0 0 .6 1.4L12 12l4.4-4.4a2 2 0 0 0 .6-1.4V2"/></symbol>
-<symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m8.5 12 2.5 2.5 5-5"/></symbol>
-<symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><path d="M9 21v-7h6v7"/></symbol>
-<symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
-<symbol id="i-expense" viewBox="0 0 24 24"><path d="M22 17 13.5 8.5l-5 5L2 7"/><path d="M16 17h6v-6"/></symbol>
-<symbol id="i-file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h8"/></symbol>
-<symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
-<symbol id="i-dollar" viewBox="0 0 24 24"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></symbol>
-<symbol id="i-tag" viewBox="0 0 24 24"><path d="M12.6 2.6A2 2 0 0 0 11.2 2H4a2 2 0 0 0-2 2v7.2a2 2 0 0 0 .6 1.4l8.7 8.7a2.4 2.4 0 0 0 3.4 0l6.6-6.6a2.4 2.4 0 0 0 0-3.4z"/><circle cx="7.5" cy="7.5" r="1"/></symbol>
-<symbol id="i-key" viewBox="0 0 24 24"><circle cx="7.5" cy="15.5" r="5.5"/><path d="m11.4 11.6 9.6-9.6M15.5 7.5l3 3L22 7l-3-3"/></symbol>
-<symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
-<symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M6.3 17.7l-1.4 1.4M19.1 4.9l-1.4 1.4"/></symbol>
-<symbol id="i-flask" viewBox="0 0 24 24"><path d="M9 2h6M10 2v7.5L4.7 19a2 2 0 0 0 1.8 3h11a2 2 0 0 0 1.8-3L14 9.5V2M7 15h10"/></symbol>
-<symbol id="i-cart" viewBox="0 0 24 24"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2 2h2l2.7 12.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L22 7H5.1"/></symbol>
-<symbol id="i-ticket" viewBox="0 0 24 24"><path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2z"/><path d="M13 5v2M13 11v2M13 17v2"/></symbol>
-<symbol id="i-beer" viewBox="0 0 24 24"><path d="M5 8h12v12a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2z"/><path d="M17 11h1a3 3 0 0 1 3 3v1a3 3 0 0 1-3 3h-1M9 12v6M13 12v6"/><path d="M5 8a3 3 0 0 1 1.5-5.6A4 4 0 0 1 13 3.2 2.7 2.7 0 0 1 17 8"/></symbol>
-<symbol id="i-receipt" viewBox="0 0 24 24"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1z"/><path d="M8 8h8M8 12h8M8 16h5"/></symbol>
-<symbol id="i-event" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/><path d="m9 16 2 2 4-4"/></symbol>
-<symbol id="i-clipboard" viewBox="0 0 24 24"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2M8 11h8M8 16h8"/></symbol>
-<symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v16a2 2 0 0 0 2 2h16M8 17v-4M13 17V6M18 17V10"/></symbol>
-<symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
-<symbol id="i-trash" viewBox="0 0 24 24"><path d="M3 6h18M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M10 11v6M14 11v6"/></symbol>
-<symbol id="i-adult" viewBox="0 0 24 24"><circle cx="12" cy="7" r="4"/><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/></symbol>
-<symbol id="i-companion" viewBox="0 0 24 24"><circle cx="9" cy="7" r="4"/><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M19 8v6M22 11h-6"/></symbol>
-<symbol id="i-child" viewBox="0 0 24 24"><circle cx="12" cy="5" r="3"/><path d="M5 10.5c4 2 10 2 14 0M9 12v9M15 12v9M9 16.5h6"/></symbol>
-<symbol id="i-baby" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 11h.01M15 11h.01M9.5 15.5c1.5 1 3.5 1 5 0M12 3c-1.5 1.5-.5 3.5 1.2 3"/></symbol>
-<symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
-<symbol id="i-backspace" viewBox="0 0 24 24"><path d="M10 5a2 2 0 0 0-1.4.6L2 12l6.6 6.4A2 2 0 0 0 10 19h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zM12 9l6 6M18 9l-6 6"/></symbol>
-<symbol id="i-glass" viewBox="0 0 24 24"><path d="M5 3h14l-1.7 16.2a2 2 0 0 1-2 1.8H8.7a2 2 0 0 1-2-1.8zM6 12h12"/></symbol>
-<symbol id="i-cocktail" viewBox="0 0 24 24"><path d="M8 22h8M12 11v11M19 3l-7 8-7-8zM7.6 6h8.8"/></symbol>
-<symbol id="i-bag" viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4zM3 6h18M16 10a4 4 0 0 1-8 0"/></symbol>
-<symbol id="i-cash" viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M6 12h.01M18 12h.01"/></symbol>
-<symbol id="i-transfer" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M9 12h6M12.5 9.5 15 12l-2.5 2.5M11 18.5h2"/></symbol>
-<symbol id="i-camera" viewBox="0 0 24 24"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3z"/><circle cx="12" cy="13" r="3"/></symbol>
-<symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.1-3.1a2 2 0 0 0-2.8 0L6 21"/></symbol>
-<symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/><path d="M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01"/></symbol>
-<symbol id="i-busy" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6M9 9l6 6"/></symbol>
-<symbol id="i-pencil" viewBox="0 0 24 24"><path d="M17 3a2.85 2.85 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5zM15 5l4 4"/></symbol>
-<symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.8 12.8 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.8 12.8 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
-<symbol id="i-note" viewBox="0 0 24 24"><path d="M16 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V8zM15 3v6h6M7 13h8M7 17h5"/></symbol>
-<symbol id="i-box" viewBox="0 0 24 24"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16zM3.3 7l8.7 5 8.7-5M12 22V12"/></symbol>
-<symbol id="i-bulb" viewBox="0 0 24 24"><path d="M15 14c.2-1 .7-1.7 1.5-2.5A6 6 0 1 0 6 8c0 1.3.5 2.6 1.5 3.5.8.8 1.3 1.5 1.5 2.5M9 18h6M10 22h4"/></symbol>
-<symbol id="i-refresh" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8M21 3v5h-5"/></symbol>
-<symbol id="i-folder" viewBox="0 0 24 24"><path d="M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-8l-2-3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2z"/></symbol>
-</svg>
+    <!-- Íconos vectoriales: un solo trazo, toman el color del texto -->
+    <svg style="display: none" aria-hidden="true">
+      <symbol id="i-offline" viewBox="0 0 24 24">
+        <path
+          d="M12 20h.01M8.5 16.4a5 5 0 0 1 7 0M5 12.9a10 10 0 0 1 5.2-2.7M19 12.9a10 10 0 0 0-2-1.5M2 8.8a15 15 0 0 1 4.2-2.6M22 8.8a15 15 0 0 0-11.3-3.8M2 2l20 20"
+        />
+      </symbol>
+      <symbol id="i-hourglass" viewBox="0 0 24 24">
+        <path
+          d="M5 22h14M5 2h14M17 22v-4.2a2 2 0 0 0-.6-1.4L12 12l-4.4 4.4a2 2 0 0 0-.6 1.4V22M7 2v4.2a2 2 0 0 0 .6 1.4L12 12l4.4-4.4a2 2 0 0 0 .6-1.4V2"
+        />
+      </symbol>
+      <symbol id="i-check" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="10" />
+        <path d="m8.5 12 2.5 2.5 5-5" />
+      </symbol>
+      <symbol id="i-home" viewBox="0 0 24 24">
+        <path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z" />
+        <path d="M9 21v-7h6v7" />
+      </symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24">
+        <path d="M4 6h16M4 12h16M4 18h16" />
+      </symbol>
+      <symbol id="i-expense" viewBox="0 0 24 24">
+        <path d="M22 17 13.5 8.5l-5 5L2 7" />
+        <path d="M16 17h6v-6" />
+      </symbol>
+      <symbol id="i-file" viewBox="0 0 24 24">
+        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+        <path d="M14 2v6h6M8 13h8M8 17h8" />
+      </symbol>
+      <symbol id="i-users" viewBox="0 0 24 24">
+        <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+        <circle cx="9" cy="7" r="4" />
+        <path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75" />
+      </symbol>
+      <symbol id="i-dollar" viewBox="0 0 24 24">
+        <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
+      </symbol>
+      <symbol id="i-tag" viewBox="0 0 24 24">
+        <path
+          d="M12.6 2.6A2 2 0 0 0 11.2 2H4a2 2 0 0 0-2 2v7.2a2 2 0 0 0 .6 1.4l8.7 8.7a2.4 2.4 0 0 0 3.4 0l6.6-6.6a2.4 2.4 0 0 0 0-3.4z"
+        />
+        <circle cx="7.5" cy="7.5" r="1" />
+      </symbol>
+      <symbol id="i-key" viewBox="0 0 24 24">
+        <circle cx="7.5" cy="15.5" r="5.5" />
+        <path d="m11.4 11.6 9.6-9.6M15.5 7.5l3 3L22 7l-3-3" />
+      </symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="10" />
+        <path d="M12 6v6l4 2" />
+      </symbol>
+      <symbol id="i-sun" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="4" />
+        <path
+          d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M6.3 17.7l-1.4 1.4M19.1 4.9l-1.4 1.4"
+        />
+      </symbol>
+      <symbol id="i-flask" viewBox="0 0 24 24">
+        <path
+          d="M9 2h6M10 2v7.5L4.7 19a2 2 0 0 0 1.8 3h11a2 2 0 0 0 1.8-3L14 9.5V2M7 15h10"
+        />
+      </symbol>
+      <symbol id="i-cart" viewBox="0 0 24 24">
+        <circle cx="8" cy="21" r="1" />
+        <circle cx="19" cy="21" r="1" />
+        <path
+          d="M2 2h2l2.7 12.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L22 7H5.1"
+        />
+      </symbol>
+      <symbol id="i-ticket" viewBox="0 0 24 24">
+        <path
+          d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2z"
+        />
+        <path d="M13 5v2M13 11v2M13 17v2" />
+      </symbol>
+      <symbol id="i-beer" viewBox="0 0 24 24">
+        <path d="M5 8h12v12a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2z" />
+        <path d="M17 11h1a3 3 0 0 1 3 3v1a3 3 0 0 1-3 3h-1M9 12v6M13 12v6" />
+        <path d="M5 8a3 3 0 0 1 1.5-5.6A4 4 0 0 1 13 3.2 2.7 2.7 0 0 1 17 8" />
+      </symbol>
+      <symbol id="i-receipt" viewBox="0 0 24 24">
+        <path
+          d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1z"
+        />
+        <path d="M8 8h8M8 12h8M8 16h5" />
+      </symbol>
+      <symbol id="i-event" viewBox="0 0 24 24">
+        <rect x="3" y="4" width="18" height="18" rx="2" />
+        <path d="M16 2v4M8 2v4M3 10h18" />
+        <path d="m9 16 2 2 4-4" />
+      </symbol>
+      <symbol id="i-clipboard" viewBox="0 0 24 24">
+        <rect x="8" y="2" width="8" height="4" rx="1" />
+        <path
+          d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2M8 11h8M8 16h8"
+        />
+      </symbol>
+      <symbol id="i-chart" viewBox="0 0 24 24">
+        <path d="M3 3v16a2 2 0 0 0 2 2h16M8 17v-4M13 17V6M18 17V10" />
+      </symbol>
+      <symbol id="i-plus" viewBox="0 0 24 24">
+        <path d="M12 5v14M5 12h14" />
+      </symbol>
+      <symbol id="i-trash" viewBox="0 0 24 24">
+        <path
+          d="M3 6h18M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M10 11v6M14 11v6"
+        />
+      </symbol>
+      <symbol id="i-adult" viewBox="0 0 24 24">
+        <circle cx="12" cy="7" r="4" />
+        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+      </symbol>
+      <symbol id="i-companion" viewBox="0 0 24 24">
+        <circle cx="9" cy="7" r="4" />
+        <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M19 8v6M22 11h-6" />
+      </symbol>
+      <symbol id="i-child" viewBox="0 0 24 24">
+        <circle cx="12" cy="5" r="3" />
+        <path d="M5 10.5c4 2 10 2 14 0M9 12v9M15 12v9M9 16.5h6" />
+      </symbol>
+      <symbol id="i-baby" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9" />
+        <path
+          d="M9 11h.01M15 11h.01M9.5 15.5c1.5 1 3.5 1 5 0M12 3c-1.5 1.5-.5 3.5 1.2 3"
+        />
+      </symbol>
+      <symbol id="i-x" viewBox="0 0 24 24">
+        <path d="M18 6 6 18M6 6l12 12" />
+      </symbol>
+      <symbol id="i-backspace" viewBox="0 0 24 24">
+        <path
+          d="M10 5a2 2 0 0 0-1.4.6L2 12l6.6 6.4A2 2 0 0 0 10 19h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zM12 9l6 6M18 9l-6 6"
+        />
+      </symbol>
+      <symbol id="i-glass" viewBox="0 0 24 24">
+        <path
+          d="M5 3h14l-1.7 16.2a2 2 0 0 1-2 1.8H8.7a2 2 0 0 1-2-1.8zM6 12h12"
+        />
+      </symbol>
+      <symbol id="i-cocktail" viewBox="0 0 24 24">
+        <path d="M8 22h8M12 11v11M19 3l-7 8-7-8zM7.6 6h8.8" />
+      </symbol>
+      <symbol id="i-bag" viewBox="0 0 24 24">
+        <path
+          d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4zM3 6h18M16 10a4 4 0 0 1-8 0"
+        />
+      </symbol>
+      <symbol id="i-cash" viewBox="0 0 24 24">
+        <rect x="2" y="6" width="20" height="12" rx="2" />
+        <circle cx="12" cy="12" r="2.5" />
+        <path d="M6 12h.01M18 12h.01" />
+      </symbol>
+      <symbol id="i-transfer" viewBox="0 0 24 24">
+        <rect x="5" y="2" width="14" height="20" rx="2" />
+        <path d="M9 12h6M12.5 9.5 15 12l-2.5 2.5M11 18.5h2" />
+      </symbol>
+      <symbol id="i-camera" viewBox="0 0 24 24">
+        <path
+          d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3z"
+        />
+        <circle cx="12" cy="13" r="3" />
+      </symbol>
+      <symbol id="i-image" viewBox="0 0 24 24">
+        <rect x="3" y="3" width="18" height="18" rx="2" />
+        <circle cx="9" cy="9" r="2" />
+        <path d="m21 15-3.1-3.1a2 2 0 0 0-2.8 0L6 21" />
+      </symbol>
+      <symbol id="i-cal" viewBox="0 0 24 24">
+        <rect x="3" y="4" width="18" height="18" rx="2" />
+        <path d="M16 2v4M8 2v4M3 10h18" />
+        <path d="M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01" />
+      </symbol>
+      <symbol id="i-busy" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="10" />
+        <path d="m15 9-6 6M9 9l6 6" />
+      </symbol>
+      <symbol id="i-pencil" viewBox="0 0 24 24">
+        <path d="M17 3a2.85 2.85 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5zM15 5l4 4" />
+      </symbol>
+      <symbol id="i-phone" viewBox="0 0 24 24">
+        <path
+          d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.8 12.8 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.8 12.8 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+        />
+      </symbol>
+      <symbol id="i-note" viewBox="0 0 24 24">
+        <path
+          d="M16 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V8zM15 3v6h6M7 13h8M7 17h5"
+        />
+      </symbol>
+      <symbol id="i-box" viewBox="0 0 24 24">
+        <path
+          d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16zM3.3 7l8.7 5 8.7-5M12 22V12"
+        />
+      </symbol>
+      <symbol id="i-bulb" viewBox="0 0 24 24">
+        <path
+          d="M15 14c.2-1 .7-1.7 1.5-2.5A6 6 0 1 0 6 8c0 1.3.5 2.6 1.5 3.5.8.8 1.3 1.5 1.5 2.5M9 18h6M10 22h4"
+        />
+      </symbol>
+      <symbol id="i-refresh" viewBox="0 0 24 24">
+        <path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8M21 3v5h-5" />
+      </symbol>
+      <symbol id="i-folder" viewBox="0 0 24 24">
+        <path
+          d="M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-8l-2-3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2z"
+        />
+      </symbol>
+    </svg>
     <div id="app"></div>
     <div id="toast"></div>
     <script>
@@ -1971,7 +2144,8 @@
               `Se enviaron los registros guardados; ${bad} no se aceptaron (revisa los datos)`,
               1,
             );
-          else toast(
+          else
+            toast(
               "Todo lo registrado sin conexión ya quedó guardado",
               0,
               "<svg class=ico aria-hidden=true><use href=#i-check></use></svg>",
@@ -2034,7 +2208,13 @@
           .join(
             "",
           )}</div><div class=mu style="margin:-4px 0 10px">${rl()}</div>`;
-      const tabs = () => [["inicio", "<svg class=ico aria-hidden=true><use href=#i-home></use></svg>", "Inicio"]];
+      const tabs = () => [
+        [
+          "inicio",
+          "<svg class=ico aria-hidden=true><use href=#i-home></use></svg>",
+          "Inicio",
+        ],
+      ];
 
       function shell() {
         const T = tabs();
@@ -2491,15 +2671,87 @@ ${adm ? `<div class=sbl>Administración</div>${sbI("gastos", "<svg class=ico ari
             toast("PIN cambiado");
           });
       }
+      // ---- Tarjetas del resumen: horas, mantenimientos y ventas ----
+      const rHoras = (h, t) => {
+        const ab = h.filter((x) => !x.salida).length;
+        return `<div class=st><div class=lb>${t}</div><div class=nm>${fh(sum(h))}</div>${ab ? `<div class=mu>${ab === 1 ? "1 turno en curso: se suma" : ab + " turnos en curso: se suman"} al terminar la jornada</div>` : ""}</div>`;
+      };
+      // Las tareas se agrupan por su nombre. Las mediciones (pH, ppm de cloro) no cuentan como aplicación de químicos.
+      const mtipo = (x) => {
+        const n = nk(x.tarea);
+        if (/aspir/.test(n)) return "asp";
+        return /quimic|clor|algui|algic|clarific|flocul|sulfat|acido|soda|bicarbon/.test(
+          n,
+        ) &&
+          !/medi[rc]|nivel|lectura|prueba|test/.test(n) &&
+          !/ppm|mg/i.test(x.unidad || "")
+          ? "qui"
+          : "otr";
+      };
+      const rMant = (r, adm) => {
+        const fila = (k, t) => {
+          const l = r.filter((x) => mtipo(x) === k),
+            N = {};
+          if (k === "otr" && !l.length) return "";
+          l.forEach((x) => (N[x.tarea] = (N[x.tarea] || 0) + 1));
+          const u = l.reduce(
+              (a, x) =>
+                !a || new Date(x.realizado_en) > new Date(a.realizado_en)
+                  ? x
+                  : a,
+              null,
+            ),
+            K = Object.keys(N);
+          return `<tr><td>${t}${K.length && !(K.length === 1 && nk(K[0]) === nk(t)) ? `<div class=mu>${K.map((n) => esc(n) + (K.length > 1 ? " ×" + N[n] : "")).join("<br>")}</div>` : ""}</td><td>${l.length}</td><td>${u ? `${new Date(u.realizado_en).toLocaleDateString("es-CO", { day: "numeric", month: "short" })}<div class=mu style="white-space:nowrap">${hm(u.realizado_en)}</div>` + (adm ? `<div class=mu>${esc(u.trabajador)}</div>` : "") : "—"}</td></tr>`;
+        };
+        return `<div class=card><b><svg class=ico aria-hidden=true><use href=#i-flask></use></svg> Mantenimientos</b><table class=vt><thead><tr><th>Tarea</th><th>Veces</th><th>Última</th></tr></thead><tbody>${fila("asp", "Aspirada")}${fila("qui", "Aplicación de químicos")}${fila("otr", "Otras tareas")}</tbody></table></div>`;
+      };
+      const rVentas = (v, cu, adm) => {
+        const tit = `<b><svg class=ico aria-hidden=true><use href=#i-cart></use></svg> ${adm ? "Ventas" : "Mis ventas"}</b>`;
+        if (!v)
+          return `<div class=card>${tit}<p class=mu style="margin:6px 0 0">No se pudieron cargar las ventas. Revisa la conexión a internet.</p></div>`;
+        const H = range("hoy"),
+          esM = (i) => i.manilla || /^beb[eé]/i.test(i.nombre || ""),
+          hoy = v.filter(
+            (x) =>
+              new Date(x.creada_en) >= new Date(H.p_desde) &&
+              new Date(x.creada_en) < new Date(H.p_hasta),
+          ),
+          C = [["Hoy", hoy]];
+        if (per !== "hoy")
+          C.push([
+            { semana: "Semana", quincena: "Quincena", mes: "Mes" }[per],
+            v,
+          ]);
+        const fila = (t, man) =>
+          `<tr><td>${t}</td>${C.map(([, l]) => {
+            const s = l.filter((x) => x.items.some(esM) === man),
+              n = s.reduce(
+                (a, x) =>
+                  a +
+                  x.items.reduce(
+                    (b, i) => b + (!man || esM(i) ? +i.cantidad || 0 : 0),
+                    0,
+                  ),
+                0,
+              );
+            return `<td>${money(sum(s, "total"))}<div class=mu>${n} ${man ? (n === 1 ? "manilla" : "manillas") : n === 1 ? "producto" : "productos"}</div></td>`;
+          }).join("")}</tr>`;
+        return `<div class=card>${tit}<table class=vt><thead><tr><th></th>${C.map(([t]) => `<th>${t}</th>`).join("")}</tr></thead><tbody>${fila("Ingresos", true)}${fila("Licores", false)}</tbody><tfoot><tr><td><b>Total</b></td>${C.map(([, l]) => `<td><b>${money(sum(l, "total"))}</b></td>`).join("")}</tr></tfoot></table>${cu && cu.length ? `<p class=mu style="margin:8px 0 0">Por cobrar en cuentas abiertas: ${money(sum(cu, "total"))}. Se suma a las ventas cuando se cobra.</p>` : ""}</div>`;
+      };
       async function resumen(m) {
         const adm = S.rol === "admin",
-          [h, r, L] = await Promise.all([
+          [h, r, L, vs, cu] = await Promise.all([
             rpc("horas_listar", { p_token: S.token, ...range(per) }),
             rpc("mantenimiento_listar", { p_token: S.token, ...range(per) }),
             adm ? rpc("admin_trabajadores", { p_token: S.token }) : [],
+            rpc("ventas_listar", { p_token: S.token, ...range(per) }).catch(
+              () => null,
+            ),
+            rpc("cuentas_listar", { p_token: S.token }).catch(() => null),
           ]);
         if (!adm) {
-          m.innerHTML = `${pers()}<div class=st><div class=lb>Mis horas</div><div class=nm>${fh(sum(h))}</div></div>${dia(h, r, false)}`;
+          m.innerHTML = `${pers()}${rHoras(h, "Mis horas laboradas")}${rVentas(vs, cu, false)}${rMant(r, false)}<div class=sec>Día por día</div>${dia(h, r, false)}`;
           return;
         }
         const P = {},
@@ -2553,7 +2805,7 @@ ${adm ? `<div class=sbl>Administración</div>${sbI("gastos", "<svg class=ico ari
           return;
         }
         const T = Object.entries(P);
-        m.innerHTML = `<div class=grid style="margin-bottom:10px"><button class=tile onclick="go('horas')"><b><svg class=ico aria-hidden=true><use href=#i-clock></use></svg> Horas del equipo</b><span class=mu>Turnos de cada colaborador</span></button><button class=tile onclick="go('mant')"><b><svg class=ico aria-hidden=true><use href=#i-flask></use></svg> Mantenimiento</b><span class=mu>Tareas y lecturas</span></button></div>${pers()}${T.map(([id, o]) => `<button class=tile style="width:100%;margin-bottom:10px" onclick="selC('${id}')"><div class=row><b>${esc(o.n)}</b><b>${money(o.c)}</b></div><span class=mu>${fh(o.h)}</span></button>`).join("") || "<p class=mu>Aún no hay colaboradores.</p>"}`;
+        m.innerHTML = `<div class=grid style="margin-bottom:10px"><button class=tile onclick="go('horas')"><b><svg class=ico aria-hidden=true><use href=#i-clock></use></svg> Horas del equipo</b><span class=mu>Turnos de cada colaborador</span></button><button class=tile onclick="go('mant')"><b><svg class=ico aria-hidden=true><use href=#i-flask></use></svg> Mantenimiento</b><span class=mu>Tareas y lecturas</span></button></div>${pers()}${rHoras(h, "Horas laboradas")}${rVentas(vs, cu, true)}${rMant(r, true)}<div class=sec style="margin-bottom:8px">Por colaborador</div>${T.map(([id, o]) => `<button class=tile style="width:100%;margin-bottom:10px" onclick="selC('${id}')"><div class=row><b>${esc(o.n)}</b><b>${money(o.c)}</b></div><span class=mu>${fh(o.h)}</span></button>`).join("") || "<p class=mu>Aún no hay colaboradores.</p>"}`;
       }
       async function horas(m) {
         const adm = S.rol === "admin",
@@ -2628,11 +2880,13 @@ ${pers()}${r.map((x) => `<div class=card><div class=row><b>${esc(x.tarea)}${x.le
         VT = "manillas",
         CUL = null,
         CUS = null,
+        VCN = "",
         CUBACK = false;
       const mdot = {
           azul: "<svg class=ico role=img aria-label=Adulto><use href=#i-adult></use></svg>",
           rojo: "<svg class=ico role=img aria-label=Acompañante><use href=#i-companion></use></svg>",
-          verde: "<svg class=ico role=img aria-label=Niño><use href=#i-child></use></svg>",
+          verde:
+            "<svg class=ico role=img aria-label=Niño><use href=#i-child></use></svg>",
           bebe: "<svg class=ico role=img aria-label=Bebé><use href=#i-baby></use></svg>",
         },
         MN = {
@@ -2658,7 +2912,48 @@ ${pers()}${r.map((x) => `<div class=card><div class=row><b>${esc(x.tarea)}${x.le
         PR.reduce((s, p) => s + p.precio * (CART[p.id] || 0), 0) +
         (CART[0] || 0) * BEBE +
         EXTRA.reduce((s, x) => s + x.precio * x.cantidad, 0);
+      // Lo elegido en Ingresos y en Licores, para verlo junto antes de anotarlo en la cuenta
+      const vlist = () => {
+        const e = $("#vl");
+        if (!e) return;
+        const L = [...PR, BB].filter((p) => CART[p.id] > 0),
+          g = (t, l) =>
+            l.length
+              ? `<div class=row style="margin-top:8px;align-items:flex-start"><span><b>${t}</b><div class=mu>${l.map((p) => `${p.manilla ? esc(mname(p)) : esc(p.nombre + (p.variante ? " · " + p.variante : ""))} ×${CART[p.id]}`).join("<br>")}</div></span><b>${money(l.reduce((s, p) => s + p.precio * CART[p.id], 0))}</b></div>`
+              : "";
+        e.innerHTML =
+          MET === "cuenta" || L.some((p) => !!p.manilla !== (VT === "manillas"))
+            ? g(
+                "Ingresos",
+                L.filter((p) => p.manilla),
+              ) +
+              g(
+                "Licores",
+                L.filter((p) => !p.manilla),
+              )
+            : "";
+      };
+      // Los ingresos y los licores se guardan como dos ventas, para que cada informe los separe.
+      // Si la segunda falla, el error avisa (ing) que los ingresos ya quedaron registrados.
+      const vender = async (A, B, pago) => {
+        let ing = false;
+        try {
+          for (const items of [A, B])
+            if (items.length) {
+              await rpc("registrar_venta", {
+                p_token: S.token,
+                p_items: items,
+                ...pago,
+              });
+              if (items === A) ing = true;
+            }
+        } catch (e) {
+          e.ing = ing;
+          throw e;
+        }
+      };
       const vdraw = () => {
+        vlist();
         [...PR, BB].forEach((p) => {
           const q = CART[p.id] || 0,
             e = $("#q_" + p.id),
@@ -2760,11 +3055,16 @@ ${pers()}${r.map((x) => `<div class=card><div class=row><b>${esc(x.tarea)}${x.le
         if (g)
           g.textContent =
             k === "cuenta" ? "Anotar en la cuenta" : "Registrar venta";
+        vlist();
       };
       const setVT = (k) => {
         VT = k;
-        CART = {};
-        EXTRA = [];
+        // Si es "a cuenta", lo elegido se conserva: ingresos y licores van a la misma mesa
+        if (MET === "cuenta") VCN = $("#vcn") ? $("#vcn").value : VCN;
+        else {
+          CART = {};
+          EXTRA = [];
+        }
         PHOTO = null;
         render();
       };
@@ -2774,6 +3074,7 @@ ${pers()}${r.map((x) => `<div class=card><div class=row><b>${esc(x.tarea)}${x.le
         EXTRA = [];
         PHOTO = null;
         CUBACK = false;
+        VCN = "";
         MET = "efectivo";
         go("ventas");
       };
@@ -2847,21 +3148,31 @@ ${pers()}${r.map((x) => `<div class=card><div class=row><b>${esc(x.tarea)}${x.le
             ),
           lic = g("licor");
         return (
-          grp("<svg class=ico aria-hidden=true><use href=#i-beer></use></svg> Cervezas", g("cerveza")) +
+          grp(
+            "<svg class=ico aria-hidden=true><use href=#i-beer></use></svg> Cervezas",
+            g("cerveza"),
+          ) +
           [...new Set(lic.map((p) => p.grupo || "Otros"))]
             .map((t) =>
               grp(
-                "<svg class=ico aria-hidden=true><use href=#i-glass></use></svg> " + esc(t),
+                "<svg class=ico aria-hidden=true><use href=#i-glass></use></svg> " +
+                  esc(t),
                 lic.filter((p) => (p.grupo || "Otros") === t),
               ),
             )
             .join("") +
-          grp("<svg class=ico aria-hidden=true><use href=#i-cocktail></use></svg> Micheladas", g("michelada")) +
-          grp("<svg class=ico aria-hidden=true><use href=#i-bag></use></svg> Otros productos", g("otro"))
+          grp(
+            "<svg class=ico aria-hidden=true><use href=#i-cocktail></use></svg> Micheladas",
+            g("michelada"),
+          ) +
+          grp(
+            "<svg class=ico aria-hidden=true><use href=#i-bag></use></svg> Otros productos",
+            g("otro"),
+          )
         );
       };
       const pay = () =>
-        `<div class=card><b>Pago</b><div class=chips style="margin-top:8px"><button type=button class="opt on" data-k=efectivo onclick="setM('efectivo')"><svg class=ico aria-hidden=true><use href=#i-cash></use></svg> Efectivo</button><button type=button class=opt data-k=transferencia onclick="setM('transferencia')"><svg class=ico aria-hidden=true><use href=#i-transfer></use></svg> Transferencia</button>${CUL ? `<button type=button class=opt data-k=cuenta onclick="setM('cuenta')"><svg class=ico aria-hidden=true><use href=#i-receipt></use></svg> A cuenta</button>` : ""}</div><div id=vtr style="display:none"><label>Referencia o número de la transferencia<input id=vr></label><div class=mu style="margin-top:8px">Foto del comprobante</div><div class=grid style="margin-top:6px"><label class=fbt><svg class=ico aria-hidden=true><use href=#i-camera></use></svg> Tomar foto<input id=vf type=file accept="image/*" capture=environment hidden></label><label class=fbt><svg class=ico aria-hidden=true><use href=#i-image></use></svg> Galería<input id=vf2 type=file accept="image/*" hidden></label></div><div id=vp></div></div>${CUL ? `<div id=vcu style="display:none"><label>Anotar en la cuenta<select id=vcs onchange="CUS=this.value;$('#vcnw').style.display=this.value==='nueva'?'':'none'">${CUL.map((c) => `<option value="${c.id}"${c.id === CUS ? " selected" : ""}>${esc(c.nombre)} · ${money(c.total)}</option>`).join("")}<option value=nueva${CUL.some((c) => c.id === CUS) ? "" : " selected"}>+ Nueva cuenta…</option></select></label><label id=vcnw style="display:${CUL.some((c) => c.id === CUS) ? "none" : ""}">Mesa o nombre del cliente<input id=vcn maxlength=60 placeholder="Mesa 3, Don Carlos, gorra roja…"></label></div>` : ""}<div class=row style="margin-top:12px"><b>Total</b><b id=vt class=nm>$ 0</b></div><button class=xl id=vg>Registrar venta</button></div>`;
+        `<div class=card><b>Pago</b><div class=chips style="margin-top:8px"><button type=button class="opt on" data-k=efectivo onclick="setM('efectivo')"><svg class=ico aria-hidden=true><use href=#i-cash></use></svg> Efectivo</button><button type=button class=opt data-k=transferencia onclick="setM('transferencia')"><svg class=ico aria-hidden=true><use href=#i-transfer></use></svg> Transferencia</button>${CUL ? `<button type=button class=opt data-k=cuenta onclick="setM('cuenta')"><svg class=ico aria-hidden=true><use href=#i-receipt></use></svg> A cuenta</button>` : ""}</div><div id=vtr style="display:none"><label>Referencia o número de la transferencia<input id=vr></label><div class=mu style="margin-top:8px">Foto del comprobante</div><div class=grid style="margin-top:6px"><label class=fbt><svg class=ico aria-hidden=true><use href=#i-camera></use></svg> Tomar foto<input id=vf type=file accept="image/*" capture=environment hidden></label><label class=fbt><svg class=ico aria-hidden=true><use href=#i-image></use></svg> Galería<input id=vf2 type=file accept="image/*" hidden></label></div><div id=vp></div></div>${CUL ? `<div id=vcu style="display:none"><label>Anotar en la cuenta<select id=vcs onchange="CUS=this.value;$('#vcnw').style.display=this.value==='nueva'?'':'none'">${CUL.map((c) => `<option value="${c.id}"${c.id === CUS ? " selected" : ""}>${esc(c.nombre)} · ${money(c.total)}</option>`).join("")}<option value=nueva${CUL.some((c) => c.id === CUS) ? "" : " selected"}>+ Nueva cuenta…</option></select></label><label id=vcnw style="display:${CUL.some((c) => c.id === CUS) ? "none" : ""}">Mesa o nombre del cliente<input id=vcn maxlength=60 placeholder="Mesa 3, Don Carlos, gorra roja…" value="${esc(VCN)}"></label><p class=mu style="margin:6px 0 0">Puedes pasar de Ingresos a Licores sin perder lo elegido: todo queda en la misma cuenta.</p></div>` : ""}<div id=vl></div><div class=row style="margin-top:12px"><b>Total</b><b id=vt class=nm>$ 0</b></div><button class=xl id=vg>Registrar venta</button></div>`;
       // Valor de un ítem vendido: usa el que trae la venta; si no viene, lo calcula
       const isub = (x, i) =>
         i.subtotal != null
@@ -2943,6 +3254,11 @@ ${pers()}${r.map((x) => `<div class=card><div class=row><b>${esc(x.tarea)}${x.le
           minute: "2-digit",
         });
       };
+      // " · 2:00 p. m. a 6:00 p. m." (o solo la hora de inicio en eventos viejos)
+      const evH = (e) =>
+        e.hora
+          ? " · " + h12(e.hora) + (e.hora_fin ? " a " + h12(e.hora_fin) : "")
+          : "";
       const evDias = (f) => {
         const n = Math.round(
           (new Date(f + "T12:00") - addD(hoyD(), 0).setHours(12)) / 864e5,
@@ -2958,7 +3274,7 @@ ${pers()}${r.map((x) => `<div class=card><div class=row><b>${esc(x.tarea)}${x.le
                 : "Hace " + -n + " días";
       };
       const evLinea = (e) =>
-        `${fCorta(e.fecha)}${e.hora ? " · " + h12(e.hora) : ""} · ${esc(e.tipo)} · ${esc(e.cliente)}${e.personas ? ` (${e.personas} pers.)` : ""}`;
+        `${fCorta(e.fecha)}${evH(e)} · ${esc(e.tipo)} · ${esc(e.cliente)}${e.personas ? ` (${e.personas} pers.)` : ""}`;
       // Aviso de los eventos de los próximos 7 días (en el inicio)
       const evCuenta = async () => {
         try {
@@ -3025,7 +3341,7 @@ ${pers()}${r.map((x) => `<div class=card><div class=row><b>${esc(x.tarea)}${x.le
         const sd = (EVD && by[EVD]) || [];
         return `<div class=card><div class=row><button class=g style="font-size:26px;padding:2px 14px" onclick="evMes(-1)">‹</button><b style="font-size:18px">${cap(ms.toLocaleDateString("es-CO", { month: "long", year: "numeric" }))}</b><button class=g style="font-size:26px;padding:2px 14px" onclick="evMes(1)">›</button></div>
 <div class=cal>${["L", "M", "M", "J", "V", "S", "D"].map((x) => `<em>${x}</em>`).join("")}${c}</div><div class=leg><span class="cd res"></span>Reservado <span class="cd lib" style="margin-left:8px"></span>Disponible <span class="cd pas" style="margin-left:8px;border-color:var(--bd)"></span>Ya pasó</div>
-${EVD ? `<div style="margin-top:12px;padding-top:10px;border-top:1px solid var(--bd)"><b>${cap(fLarga(EVD))}</b>${sd.length ? sd.map((e) => `<div class=mu style="margin-top:6px"><svg class=ico aria-hidden=true><use href=#i-busy></use></svg> <b style="color:var(--tx)">Reservado</b>${e.hora ? " · " + h12(e.hora) : ""} · ${esc(e.tipo)} · ${esc(e.cliente)}${e.personas ? ` (${e.personas} pers.)` : ""}</div>`).join("") : `<div class=mu style="margin-top:6px"><svg class=ico aria-hidden=true><use href=#i-check></use></svg> <b style="color:#86efac">Disponible:</b> no hay eventos ese día.</div>`}${adm && EVD >= hoy ? `<button class=wide style="margin-top:10px" onclick="evNuevo('${EVD}')"><svg class=ico aria-hidden=true><use href=#i-plus></use></svg> Reservar este día</button>` : ""}</div>` : '<p class=mu style="margin:10px 0 0">Toca un día para ver si está reservado.</p>'}</div>`;
+${EVD ? `<div style="margin-top:12px;padding-top:10px;border-top:1px solid var(--bd)"><b>${cap(fLarga(EVD))}</b>${sd.length ? sd.map((e) => `<div class=mu style="margin-top:6px"><svg class=ico aria-hidden=true><use href=#i-busy></use></svg> <b style="color:var(--tx)">Reservado</b>${evH(e)} · ${esc(e.tipo)} · ${esc(e.cliente)}${e.personas ? ` (${e.personas} pers.)` : ""}</div>`).join("") : `<div class=mu style="margin-top:6px"><svg class=ico aria-hidden=true><use href=#i-check></use></svg> <b style="color:#86efac">Disponible:</b> no hay eventos ese día.</div>`}${adm && EVD >= hoy ? `<button class=wide style="margin-top:10px" onclick="evNuevo('${EVD}')"><svg class=ico aria-hidden=true><use href=#i-plus></use></svg> Reservar este día</button>` : ""}</div>` : '<p class=mu style="margin:10px 0 0">Toca un día para ver si está reservado.</p>'}</div>`;
       };
       const evEd = (id) => {
         EVE = EVL.find((e) => e.id === id) || null;
@@ -3077,7 +3393,7 @@ ${EVV === "prox" ? `<div class="card aviso"><b><svg class=ico aria-hidden=true><
 ${
   adm
     ? `<details class=card id=evf ${EVE || EVNF ? "open" : ""}><summary>${EVE ? "<svg class=ico aria-hidden=true><use href=#i-pencil></use></svg> Editar evento" : "<svg class=ico aria-hidden=true><use href=#i-plus></use></svg> Nuevo evento"}</summary>
-<label>Fecha<input id=ef type=date value="${e.fecha || EVNF || dv(new Date())}"></label><label>Hora</label>${pick("eh", e.hora || "14:00")}
+<label>Fecha<input id=ef type=date value="${e.fecha || EVNF || dv(new Date())}"></label><label>Hora de inicio</label>${pick("eh", e.hora || "14:00")}<label>Hora de fin</label>${pick("ehf", e.hora_fin || "18:00")}<div class=mu style="margin-top:4px">En la página pública, el pasadía queda cerrado solo entre estas horas.</div>
 <label>Tipo de evento<select id=et>${ETIPOS.map((t) => `<option${(e.tipo || "Cumpleaños") === t ? " selected" : ""}>${t}</option>`).join("")}</select></label>
 <label>Cliente o nombre del evento<input id=ec maxlength=80 value="${esc(e.cliente || "")}" placeholder="Familia Pérez, Colegio San José…"></label>
 <div class=row><label>Teléfono<input id=etl type=tel maxlength=30 value="${esc(e.telefono || "")}"></label><label>Personas<input id=ep type=number min=0 inputmode=numeric value="${e.personas ?? ""}"></label></div>
@@ -3099,7 +3415,7 @@ ${
     (
       e,
     ) => `<div class=card><div class=row style="align-items:flex-start"><b>${esc(e.tipo)} · ${esc(e.cliente)}</b><span class="pill ${e.finde ? "on" : ""}" style="white-space:nowrap">${e.finde ? "Fin de semana" : "Entre semana"}</span></div>
-<div style="margin-top:4px"><svg class=ico aria-hidden=true><use href=#i-cal></use></svg> ${fLarga(e.fecha)}${e.hora ? " · " + h12(e.hora) : ""} <span class=mu>(${evDias(e.fecha)})</span></div>
+<div style="margin-top:4px"><svg class=ico aria-hidden=true><use href=#i-cal></use></svg> ${fLarga(e.fecha)}${evH(e)} <span class=mu>(${evDias(e.fecha)})</span></div>
 ${e.personas ? `<div class=mu><svg class=ico aria-hidden=true><use href=#i-users></use></svg> ${e.personas} personas</div>` : ""}${e.telefono ? `<div class=mu><svg class=ico aria-hidden=true><use href=#i-phone></use></svg> <a href="tel:${esc(e.telefono)}" style="color:#8fb0ff">${esc(e.telefono)}</a></div>` : ""}${e.notas ? `<div class=mu style="white-space:pre-wrap"><svg class=ico aria-hidden=true><use href=#i-note></use></svg> ${esc(e.notas)}</div>` : ""}
 ${
   adm
@@ -3158,6 +3474,8 @@ ${
             if (!$("#ef").value) return toast("Elige la fecha del evento", 1);
             if (!$("#ec").value.trim())
               return toast("Escribe el cliente o el nombre del evento", 1);
+            if ($("#ehf").value === $("#eh").value)
+              return toast("La hora de fin debe ser distinta a la de inicio", 1);
             const tr = MET === "transferencia",
               ref = tr ? $("#vr").value.trim() : "";
             if (
@@ -3182,13 +3500,25 @@ ${
               p_abono: +$("#ea").value || 0,
               p_notas: $("#en").value,
             };
+            const P = {
+              ...A,
+              p_abono_metodo: MET,
+              p_abono_referencia: ref,
+              p_abono_comprobante: tr ? PHOTO : null,
+            };
+            let msg = "Evento guardado";
             try {
-              await rpc("admin_guardar_evento", {
-                ...A,
-                p_abono_metodo: MET,
-                p_abono_referencia: ref,
-                p_abono_comprobante: tr ? PHOTO : null,
-              });
+              try {
+                await rpc("admin_guardar_evento", {
+                  ...P,
+                  p_hora_fin: $("#ehf").value,
+                });
+              } catch (x) {
+                if (!/Could not find/i.test(x.message)) throw x;
+                await rpc("admin_guardar_evento", P);
+                msg =
+                  "Evento guardado sin hora de fin. Falta ejecutar piscina_migracion_aviso_evento.sql en Supabase";
+              }
             } catch (x) {
               if (!/Could not find/i.test(x.message)) throw x;
               await rpc("admin_guardar_evento", A);
@@ -3204,7 +3534,7 @@ ${
             PHOTO = null;
             MET = "efectivo";
             EVNF = "";
-            toast("Evento guardado");
+            toast(msg, msg !== "Evento guardado");
             EVE = null;
             render();
           });
@@ -3230,10 +3560,14 @@ ${
         servicios: "Servicios y otros",
       };
       const GICO = {
-        cloro: "<svg class=ico aria-hidden=true><use href=#i-flask></use></svg> ",
-        insumos: "<svg class=ico aria-hidden=true><use href=#i-box></use></svg> ",
-        licores: "<svg class=ico aria-hidden=true><use href=#i-beer></use></svg> ",
-        servicios: "<svg class=ico aria-hidden=true><use href=#i-bulb></use></svg> ",
+        cloro:
+          "<svg class=ico aria-hidden=true><use href=#i-flask></use></svg> ",
+        insumos:
+          "<svg class=ico aria-hidden=true><use href=#i-box></use></svg> ",
+        licores:
+          "<svg class=ico aria-hidden=true><use href=#i-beer></use></svg> ",
+        servicios:
+          "<svg class=ico aria-hidden=true><use href=#i-bulb></use></svg> ",
       };
       const dRange = () => {
         const r = range(per);
@@ -3861,7 +4195,10 @@ ${T(
     (x) =>
       `<tr><td>${hm(x.creada_en)}</td><td>${esc(x.trabajador)}</td><td>${x.items
         .filter((i) => i.manilla)
-        .map((i) => `<span style="white-space:nowrap">${mdot[i.manilla]} ${i.cantidad}</span>`)
+        .map(
+          (i) =>
+            `<span style="white-space:nowrap">${mdot[i.manilla]} ${i.cantidad}</span>`,
+        )
         .join(" &nbsp;")}</td><td>${pago(x)}</td></tr>`,
   ),
   ["", "", "Total", money(sum(man, "total"))],
@@ -3916,6 +4253,13 @@ ${adm ? `<div class=nm style="margin:26px 0 6px"><svg class=ico aria-hidden=true
             ? "<svg class=ico aria-hidden=true><use href=#i-baby></use></svg> Bebé"
             : esc(i.nombre + (p && p.variante ? " · " + p.variante : ""));
       };
+      // ¿El producto anotado en la cuenta es un ingreso (manilla)?
+      const cman = (i) => {
+        const p = PR.find((x) => String(x.id) === String(i.producto_id));
+        return p ? !!p.manilla : /^beb[eé]/i.test(i.nombre || "");
+      };
+      const csub = (l) => l.reduce((s, i) => s + i.precio * i.cantidad, 0),
+        ccant = (l) => l.reduce((s, i) => s + i.cantidad, 0);
       const selCu = (id) => {
         D++;
         history.pushState({ tab: "cuentas", sc: id, d: D }, "");
@@ -3928,6 +4272,7 @@ ${adm ? `<div class=nm style="margin:26px 0 6px"><svg class=ico aria-hidden=true
         PHOTO = null;
         MET = "cuenta";
         CUS = id;
+        VCN = "";
         CUBACK = true;
         go("ventas");
       };
@@ -3968,7 +4313,7 @@ ${adm ? `<div class=nm style="margin:26px 0 6px"><svg class=ico aria-hidden=true
           MET = "efectivo";
           PHOTO = null;
           m.innerHTML = `<div class=nm style="margin:4px 0 2px"><svg class=ico aria-hidden=true><use href=#i-receipt></use></svg> ${esc(c.nombre)}</div><div class=mu style="margin-bottom:10px">Abierta ${fd(c.abierta_en)}${c.abierta_por ? " por " + esc(c.abierta_por) : ""}</div>
-<div class=card><b>Consumo</b><table class="vt dt"><thead><tr><th>Hora</th><th>Producto</th><th>Cant.</th><th>Valor</th></tr></thead><tbody>${it.map((i) => `<tr><td>${hm(i.agregado_en)}</td><td>${cname(i)}${adm && i.agregado_por ? `<div class=mu>${esc(i.agregado_por)}</div>` : ""}</td><td>${i.cantidad}</td><td>${money(i.precio * i.cantidad)}<br><button class=g onclick="cuQ('${i.id}')" aria-label=Eliminar><svg class=ico aria-hidden=true><use href=#i-trash></use></svg></button></td></tr>`).join("") || "<tr><td colspan=4 class=mu>Aún no tiene productos</td></tr>"}</tbody>${it.length ? `<tfoot><tr><td colspan=3><b>Total</b></td><td><b>${money(tot)}</b></td></tr></tfoot>` : ""}</table>
+<div class=card><b>Consumo</b><table class="vt dt"><thead><tr><th>Hora</th><th>Producto</th><th>Cant.</th><th>Valor</th></tr></thead><tbody>${it.map((i) => `<tr><td>${hm(i.agregado_en)}</td><td>${cname(i)}${adm && i.agregado_por ? `<div class=mu>${esc(i.agregado_por)}</div>` : ""}</td><td>${i.cantidad}</td><td>${money(i.precio * i.cantidad)}<br><button class=g onclick="cuQ('${i.id}')" aria-label=Eliminar><svg class=ico aria-hidden=true><use href=#i-trash></use></svg></button></td></tr>`).join("") || "<tr><td colspan=4 class=mu>Aún no tiene productos</td></tr>"}</tbody>${it.length ? `<tfoot><tr><td colspan=3>Ingresos</td><td style="text-align:right">${money(csub(it.filter(cman)))}</td></tr><tr><td colspan=3>Licores</td><td style="text-align:right">${money(csub(it.filter((i) => !cman(i))))}</td></tr><tr><td colspan=3><b>Total</b></td><td style="text-align:right"><b>${money(tot)}</b></td></tr></tfoot>` : ""}</table>
 <div class=grid style="margin-top:12px"><button class=tile onclick="cuAdd('${c.id}','manillas')"><b><svg class=ico aria-hidden=true><use href=#i-plus></use></svg> Ingresos</b><span class=mu>Manillas</span></button><button class=tile onclick="cuAdd('${c.id}','bebidas')"><b><svg class=ico aria-hidden=true><use href=#i-plus></use></svg> Licores</b><span class=mu>Bebidas</span></button></div></div>
 ${it.length ? `<div class=card><b>Cobrar la cuenta</b><div class=chips style="margin-top:8px"><button type=button class="opt on" data-k=efectivo onclick="setM('efectivo')"><svg class=ico aria-hidden=true><use href=#i-cash></use></svg> Efectivo</button><button type=button class=opt data-k=transferencia onclick="setM('transferencia')"><svg class=ico aria-hidden=true><use href=#i-transfer></use></svg> Transferencia</button></div><div id=vtr style="display:none"><label>Referencia o número de la transferencia<input id=vr></label><div class=mu style="margin-top:8px">Foto del comprobante</div><div class=grid style="margin-top:6px"><label class=fbt><svg class=ico aria-hidden=true><use href=#i-camera></use></svg> Tomar foto<input id=vf type=file accept="image/*" capture=environment hidden></label><label class=fbt><svg class=ico aria-hidden=true><use href=#i-image></use></svg> Galería<input id=vf2 type=file accept="image/*" hidden></label></div><div id=vp></div></div><div class=row style="margin-top:12px"><b>Total a cobrar</b><b class=nm>${money(tot)}</b></div><button class=xl id=cc>Cobrar ${money(tot)}</button></div>` : ""}
 <button class="g wide" onclick="cuDel('${c.id}')">Eliminar cuenta</button>`;
@@ -4007,27 +4352,39 @@ ${it.length ? `<div class=card><b>Cobrar la cuenta</b><div class=chips style="ma
                         precio: +i.precio,
                         cantidad: i.cantidad,
                       };
-                ((p && p.manilla) || (!p && /^beb[eé]/i.test(i.nombre || ""))
-                  ? A
-                  : Bv
-                ).push(o);
+                (cman(i) ? A : Bv).push(o);
               });
               try {
-                for (const items of [A, Bv])
-                  if (items.length)
-                    await rpc("registrar_venta", {
-                      p_token: S.token,
-                      p_items: items,
-                      p_metodo: MET,
-                      p_referencia: ref,
-                      p_comprobante: t ? PHOTO : null,
-                    });
+                await vender(A, Bv, {
+                  p_metodo: MET,
+                  p_referencia: ref,
+                  p_comprobante: t ? PHOTO : null,
+                });
               } catch (e) {
+                if (!S) throw e;
                 await rpc("cuenta_reabrir", {
                   p_token: S.token,
                   p_cuenta: c.id,
                 }).catch(() => {});
-                throw e;
+                if (!e.ing) throw e;
+                // Los ingresos ya se cobraron: salen de la cuenta para no cobrarlos dos veces
+                let msg =
+                  "Los ingresos ya quedaron cobrados. Falta cobrar los licores: ";
+                try {
+                  const n = (
+                    await rpc("cuentas_listar", { p_token: S.token })
+                  ).find((x) => x.id === c.id);
+                  for (const i of n.items.filter(cman))
+                    await rpc("cuenta_quitar_item", {
+                      p_token: S.token,
+                      p_item: i.id,
+                    });
+                } catch (x) {
+                  msg =
+                    "Los ingresos ya quedaron cobrados: quítalos de la cuenta antes de volver a cobrar. Faltan los licores: ";
+                }
+                render();
+                throw new Error(msg + e.message);
               }
               PHOTO = null;
               MET = "efectivo";
@@ -4037,7 +4394,7 @@ ${it.length ? `<div class=card><b>Cobrar la cuenta</b><div class=chips style="ma
           return;
         }
         m.innerHTML = `<div class=card><b><svg class=ico aria-hidden=true><use href=#i-plus></use></svg> Nueva cuenta</b><label>Mesa o nombre del cliente<input id=cn maxlength=60 placeholder="Mesa 3, Don Carlos, gorra roja…"></label><button class=xl id=cb>Abrir cuenta</button></div>
-<div class=sec>Cuentas abiertas (${L.length})</div>${L.map((c) => `<button class="tile wide" onclick="selCu('${c.id}')"><div class=row><b>${esc(c.nombre)}</b><b>${money(c.total)}</b></div><span class=mu>${c.items.reduce((s, i) => s + i.cantidad, 0)} productos · desde ${hm(c.abierta_en)}</span></button>`).join("") || '<p class=mu style="margin-top:10px">No hay cuentas abiertas.</p>'}
+<div class=sec>Cuentas abiertas (${L.length})</div>${L.map((c) => `<button class="tile wide" onclick="selCu('${c.id}')"><div class=row><b>${esc(c.nombre)}</b><b>${money(c.total)}</b></div><span class=mu>Ingresos: ${ccant(c.items.filter(cman))} · Licores: ${ccant(c.items.filter((i) => !cman(i)))} · desde ${hm(c.abierta_en)}</span></button>`).join("") || '<p class=mu style="margin-top:10px">No hay cuentas abiertas.</p>'}
 ${L.length ? `<div class="card row" style="margin-top:12px"><b>Total por cobrar</b><b class=nm style="margin:0">${money(sum(L, "total"))}</b></div>` : ""}`;
         $("#cb").onclick = () =>
           run(async () => {
@@ -4155,6 +4512,7 @@ ${v.length ? `<details class=card><summary><svg class=ico aria-hidden=true><use 
               CART = {};
               EXTRA = [];
               CUS = id;
+              VCN = "";
               MET = "efectivo";
               toast("Anotado en la cuenta");
               if (CUBACK) {
@@ -4163,24 +4521,36 @@ ${v.length ? `<details class=card><summary><svg class=ico aria-hidden=true><use 
               }
               return render();
             }
-            const items = [
-                ...PR.filter((p) => CART[p.id]).map((p) => ({
+            const pit = (f) =>
+                PR.filter((p) => CART[p.id] && f(p)).map((p) => ({
                   producto_id: p.id,
                   cantidad: CART[p.id],
                 })),
+              A = [
+                ...pit((p) => p.manilla),
                 ...(CART[0]
                   ? [{ nombre: "Bebé", precio: BEBE, cantidad: CART[0] }]
                   : []),
-                ...EXTRA,
               ],
+              Bv = [...pit((p) => !p.manilla), ...EXTRA],
               t = MET === "transferencia";
-            await rpc("registrar_venta", {
-              p_token: S.token,
-              p_items: items,
-              p_metodo: MET,
-              p_referencia: t ? $("#vr").value : null,
-              p_comprobante: t ? PHOTO : null,
-            });
+            if (!A.length && !Bv.length) return toast(ERR.venta_vacia, 1);
+            try {
+              await vender(A, Bv, {
+                p_metodo: MET,
+                p_referencia: t ? $("#vr").value : null,
+                p_comprobante: t ? PHOTO : null,
+              });
+            } catch (e) {
+              if (!e.ing || !S) throw e;
+              PR.forEach((p) => p.manilla && delete CART[p.id]);
+              delete CART[0];
+              vdraw();
+              throw new Error(
+                "Los ingresos ya quedaron registrados. Faltan los licores: " +
+                  e.message,
+              );
+            }
             CART = {};
             EXTRA = [];
             PHOTO = null;
