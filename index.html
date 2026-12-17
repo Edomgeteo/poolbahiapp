@@ -51,6 +51,25 @@
         flex: 1;
         line-height: 1.2;
       }
+      /* Aviso de cuentas abiertas cerca del cierre */
+      #cav {
+        max-width: 616px;
+        margin: 4px auto 6px;
+        width: calc(100% - 24px);
+        padding: 10px 14px;
+        border-radius: 14px;
+        background: rgba(255, 159, 67, 0.16);
+        border: 1px solid rgba(255, 159, 67, 0.55);
+        color: #ffe2c4;
+        font-size: 14px;
+        cursor: pointer;
+      }
+      #cav[hidden] {
+        display: none;
+      }
+      #cav b {
+        color: #ffb870;
+      }
       #net {
         position: sticky;
         top: 0;
@@ -2198,6 +2217,57 @@
       setInterval(() => {
         if (Q.length) flush();
       }, 20000);
+      // ---- Aviso: cuentas abiertas por cobrar cuando se acerca el cierre ----
+      // Hora de cierre de cada día (0 = domingo), en minutos desde medianoche.
+      // Es el mismo horario de la página pública: si cambia allá, cámbialo aquí.
+      const CIERRE = {
+          0: 1350, // domingo 10:30 p. m.
+          1: 1320, // lunes a jueves 10:00 p. m.
+          2: 1320,
+          3: 1320,
+          4: 1320,
+          5: 1380, // viernes y sábado 11:00 p. m.
+          6: 1380,
+        },
+        AVISO_ANTES = 30; // minutos antes del cierre en que empieza el aviso
+      let CAV = { t: 0, L: [] },
+        CAVD = "";
+      const avisoCierre = async () => {
+        const b = $("#cav");
+        if (!S || !b) return;
+        const n = new Date(),
+          min = n.getHours() * 60 + n.getMinutes(),
+          c = CIERRE[n.getDay()],
+          // desde 30 min antes del cierre hasta la madrugada (3 a. m.)
+          en = min >= c - AVISO_ANTES || min < 180;
+        if (!en) return (b.hidden = true);
+        if (Date.now() - CAV.t > 20000) {
+          CAV.t = Date.now();
+          try {
+            CAV.L = (await rpc("cuentas_listar", { p_token: S.token })) || [];
+          } catch (e) {}
+        }
+        const L = CAV.L;
+        if (!L.length) return (b.hidden = true);
+        const ya = min >= c || min < 180,
+          hc = pad(Math.floor(c / 60)) + ":" + pad(c % 60);
+        b.innerHTML = `<b><svg class=ico aria-hidden=true><use href=#i-receipt></use></svg> ${ya ? "Ya es hora del cierre" : "Cerramos a las " + h12(hc)}:</b> ${L.length === 1 ? "hay 1 cuenta abierta" : "hay " + L.length + " cuentas abiertas"} por cobrar o cerrar · ${L.map((x) => esc(x.nombre) + " " + money(+x.total || 0)).join(" · ")} <u>Ver cuentas ›</u>`;
+        b.hidden = false;
+        // Una vez por día: mensaje y vibración para que no pase desapercibido
+        const hoy = n.toDateString();
+        if (CAVD !== hoy) {
+          CAVD = hoy;
+          toast(
+            (L.length === 1 ? "Hay 1 cuenta abierta" : "Hay " + L.length + " cuentas abiertas") +
+              " por cobrar antes del cierre",
+            1,
+          );
+          try {
+            navigator.vibrate && navigator.vibrate([200, 100, 200]);
+          } catch (e) {}
+        }
+      };
+      setInterval(avisoCierre, 60000);
       const toast = (m, bad, ic) => {
         const t = $("#toast");
         t.textContent = m;
@@ -2254,7 +2324,7 @@
       function shell() {
         const T = tabs();
         $("#app").innerHTML =
-          `<div id=net hidden></div><header><button class=g id=bk hidden onclick="history.back()" aria-label="Atrás">‹</button><div class=av>${esc(S.nombre[0])}</div><div>${S.rol === "admin" ? `<b>Administrador</b>${S.nombre && S.nombre !== "Administrador" ? `<div class=mu>${esc(S.nombre)}</div>` : ""}` : `<b>${esc(S.nombre)}</b><div class=mu>Trabajador</div>`}</div><button class=g id=hb onclick="menu()" aria-label="Menú"><svg class=ico aria-hidden=true><use href=#i-menu></use></svg></button></header><main id=m></main><nav style="--n:${T.length};--i:${T.findIndex((x) => x[0] === tab)}"><i></i>${T.map(([k, i, l]) => `<button data-k=${k} class="${tab === k ? "on" : ""}" onclick="go('${k}')">${i}<span>${l}</span></button>`).join("")}</nav><div id=mn hidden onclick="menu()"></div>`;
+          `<div id=net hidden></div><header><button class=g id=bk hidden onclick="history.back()" aria-label="Atrás">‹</button><div class=av>${esc(S.nombre[0])}</div><div>${S.rol === "admin" ? `<b>Administrador</b>${S.nombre && S.nombre !== "Administrador" ? `<div class=mu>${esc(S.nombre)}</div>` : ""}` : `<b>${esc(S.nombre)}</b><div class=mu>Trabajador</div>`}</div><button class=g id=hb onclick="menu()" aria-label="Menú"><svg class=ico aria-hidden=true><use href=#i-menu></use></svg></button></header><div id=cav hidden onclick="go('cuentas')"></div><main id=m></main><nav style="--n:${T.length};--i:${T.findIndex((x) => x[0] === tab)}"><i></i>${T.map(([k, i, l]) => `<button data-k=${k} class="${tab === k ? "on" : ""}" onclick="go('${k}')">${i}<span>${l}</span></button>`).join("")}</nav><div id=mn hidden onclick="menu()"></div>`;
       }
       let NEV = 0;
       // Menú lateral con efecto vidrio: secciones, submenús y la pantalla actual en blanco
@@ -2376,6 +2446,8 @@ ${adm ? `<div class=sbl>Administración</div>${sbI("gastos", "<svg class=ico ari
         if (!S) return login($("#app"));
         if (!$("#m")) shell();
         show();
+        if (tab === "cuentas") CAV.t = 0; // al cobrar o abrir cuentas, se vuelve a revisar
+        avisoCierre();
       }
 
       async function login(a) {
@@ -2650,7 +2722,7 @@ ${adm ? `<div class=sbl>Administración</div>${sbI("gastos", "<svg class=ico ari
         NEV = NE;
         const EB = `<button class="xl nv" onclick="go('eventos')"><span class=ic><svg class=ico aria-hidden=true><use href=#i-event></use></svg></span><span class=t>Eventos</span>${NE ? `<span class=bdg>${NE} esta semana</span>` : ""}<span class=ar>›</span></button>`;
         if (adm) {
-          m.innerHTML = `<div class="card hero"><div class=nm>Hola, ${esc(S.nombre)}</div></div>${B("vivo", "<svg class=ico aria-hidden=true><use href=#i-clipboard></use></svg>", "Actividad del día")}${B("resumen", "<svg class=ico aria-hidden=true><use href=#i-chart></use></svg>", "Resumen")}${B("mant", "<svg class=ico aria-hidden=true><use href=#i-flask></use></svg>", "Mantenimiento")}${B("vmenu", "<svg class=ico aria-hidden=true><use href=#i-cart></use></svg>", "Ventas")}${EB}`;
+          m.innerHTML = `<div class="card hero"><div class=nm>Hola, ${esc(S.nombre)}</div></div>${B("vivo", "<svg class=ico aria-hidden=true><use href=#i-clipboard></use></svg>", "Actividad del día")}${B("resumen", "<svg class=ico aria-hidden=true><use href=#i-chart></use></svg>", "Resumen")}${B("mant", "<svg class=ico aria-hidden=true><use href=#i-flask></use></svg>", "Mantenimiento")}${B("vmenu", "<svg class=ico aria-hidden=true><use href=#i-cart></use></svg>", "Ventas")}${EB}${B("gastos", "<svg class=ico aria-hidden=true><use href=#i-expense></use></svg>", "Gastos")}${B("informes", "<svg class=ico aria-hidden=true><use href=#i-file></use></svg>", "Informes")}`;
           return;
         }
         let e = {};
@@ -4293,13 +4365,12 @@ ${nada ? `<p class=mu style="margin-top:14px">${VTR ? esc(VTR) + " no tiene regi
             if (tab === "vivo" && !document.hidden) show();
           }, 30000);
       }
-      // ---- Menú de Ventas: Ingresos, Licores, Cuentas abiertas y Administración ----
+      // ---- Menú de Ventas: Ingresos, Licores y Cuentas abiertas ----
+      // (Actividad del día, Gastos e Informes están en el inicio y en el menú lateral)
       function vmenu(m) {
-        const adm = S.rol === "admin",
-          X = (f, i, t, d) =>
+        const X = (f, i, t, d) =>
             `<button class="xl nv" onclick="${f}"><span class=ic>${i}</span><span class=t>${t}<small>${d}</small></span><span class=ar>›</span></button>`;
-        m.innerHTML = `<div class=nm style="margin:2px 0 6px"><svg class=ico aria-hidden=true><use href=#i-cart></use></svg> Ventas</div>${X("irV('manillas')", "<svg class=ico aria-hidden=true><use href=#i-ticket></use></svg>", "Ingresos", "Manillas")}${X("irV('bebidas')", "<svg class=ico aria-hidden=true><use href=#i-beer></use></svg>", "Licores", "Cervezas, licores y micheladas")}${X("go('cuentas')", "<svg class=ico aria-hidden=true><use href=#i-receipt></use></svg>", "Cuentas abiertas", "Mesas y clientes que pagan al final")}
-${adm ? `<div class=nm style="margin:26px 0 6px"><svg class=ico aria-hidden=true><use href=#i-folder></use></svg> Administración</div>${X("go('vivo')", "<svg class=ico aria-hidden=true><use href=#i-clipboard></use></svg>", "Actividad del día", "Lo que registran los colaboradores, al momento")}${X("go('gastos')", "<svg class=ico aria-hidden=true><use href=#i-expense></use></svg>", "Gastos", "Cloro, insumos, compras y servicios")}${X("go('informes')", "<svg class=ico aria-hidden=true><use href=#i-file></use></svg>", "Informes", "Del día o del mes, con PDF")}` : ""}`;
+        m.innerHTML = `<div class=nm style="margin:2px 0 6px"><svg class=ico aria-hidden=true><use href=#i-cart></use></svg> Ventas</div>${X("irV('manillas')", "<svg class=ico aria-hidden=true><use href=#i-ticket></use></svg>", "Ingresos", "Manillas")}${X("irV('bebidas')", "<svg class=ico aria-hidden=true><use href=#i-beer></use></svg>", "Licores", "Cervezas, licores y micheladas")}${X("go('cuentas')", "<svg class=ico aria-hidden=true><use href=#i-receipt></use></svg>", "Cuentas abiertas", "Mesas y clientes que pagan al final")}`;
       }
       // ---- Cuentas abiertas: mesas o clientes que pagan al final ----
       const cname = (i) => {
