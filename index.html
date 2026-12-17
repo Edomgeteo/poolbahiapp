@@ -3001,6 +3001,7 @@ ${pers()}${r.map((x) => `<div class=card><div class=row><b>${esc(x.tarea)}${x.le
           if (b) b.classList.toggle("on", q > 0);
         });
         $("#vt").textContent = money(vtot());
+        dev();
         const x = $("#vx");
         if (x)
           x.innerHTML = EXTRA.map(
@@ -3082,9 +3083,11 @@ ${pers()}${r.map((x) => `<div class=card><div class=row><b>${esc(x.tarea)}${x.le
       const setM = (k) => {
         MET = k;
         document
-          .querySelectorAll(".opt")
+          .querySelectorAll(".opt[data-k]")
           .forEach((b) => b.classList.toggle("on", b.dataset.k === k));
         $("#vtr").style.display = k === "transferencia" ? "" : "none";
+        const vef = $("#vef");
+        if (vef) vef.style.display = k === "efectivo" ? "" : "none";
         const cu = $("#vcu"),
           g = $("#vg");
         if (cu) cu.style.display = k === "cuenta" ? "" : "none";
@@ -3207,8 +3210,26 @@ ${pers()}${r.map((x) => `<div class=card><div class=row><b>${esc(x.tarea)}${x.le
           )
         );
       };
+      // Devuelta en efectivo: se escribe con cuánto paga el cliente y la app
+      // calcula el cambio. No se guarda en la venta, es solo para ayudar a cobrar.
+      let CTOT = () => 0;
+      const efv = () =>
+        `<div id=vef><label>¿Con cuánto paga?<input id=vpc type=number min=0 inputmode=numeric placeholder="Ej: 100000" oninput="dev()"></label><div class=chips style="margin-top:6px">${[20000, 50000, 100000].map((b) => `<button type=button class=opt onclick="$('#vpc').value=${b};dev()">${money(b)}</button>`).join("")}</div><div class=row id=vdv style="margin-top:10px;display:none"><b id=vdvl></b><b class=nm id=vdvn style="margin:0"></b></div></div>`;
+      const dev = () => {
+        const i = $("#vpc"),
+          r = $("#vdv");
+        if (!i || !r) return;
+        const p = +i.value || 0,
+          t = CTOT(),
+          d = p - t;
+        r.style.display = p > 0 && t > 0 ? "" : "none";
+        $("#vdvl").textContent = d >= 0 ? "Devuelta" : "Faltan";
+        $("#vdvn").textContent = money(Math.abs(d));
+        $("#vdvn").style.color = d >= 0 ? "#86efac" : "var(--bad, #fb7185)";
+      };
       const pay = () =>
-        `<div class=card><b>Pago</b><div class=chips style="margin-top:8px"><button type=button class="opt on" data-k=efectivo onclick="setM('efectivo')"><svg class=ico aria-hidden=true><use href=#i-cash></use></svg> Efectivo</button><button type=button class=opt data-k=transferencia onclick="setM('transferencia')"><svg class=ico aria-hidden=true><use href=#i-transfer></use></svg> Transferencia</button>${CUL ? `<button type=button class=opt data-k=cuenta onclick="setM('cuenta')"><svg class=ico aria-hidden=true><use href=#i-receipt></use></svg> A cuenta</button>` : ""}</div><div id=vtr style="display:none"><label>Referencia o número de la transferencia<input id=vr></label><div class=mu style="margin-top:8px">Foto del comprobante</div><div class=grid style="margin-top:6px"><label class=fbt><svg class=ico aria-hidden=true><use href=#i-camera></use></svg> Tomar foto<input id=vf type=file accept="image/*" capture=environment hidden></label><label class=fbt><svg class=ico aria-hidden=true><use href=#i-image></use></svg> Galería<input id=vf2 type=file accept="image/*" hidden></label></div><div id=vp></div></div>${CUL ? `<div id=vcu style="display:none"><label>Anotar en la cuenta<select id=vcs onchange="CUS=this.value;$('#vcnw').style.display=this.value==='nueva'?'':'none'">${CUL.map((c) => `<option value="${c.id}"${c.id === CUS ? " selected" : ""}>${esc(c.nombre)} · ${money(c.total)}</option>`).join("")}<option value=nueva${CUL.some((c) => c.id === CUS) ? "" : " selected"}>+ Nueva cuenta…</option></select></label><label id=vcnw style="display:${CUL.some((c) => c.id === CUS) ? "none" : ""}">Mesa o nombre del cliente<input id=vcn maxlength=60 placeholder="Mesa 3, Don Carlos, gorra roja…" value="${esc(VCN)}"></label><p class=mu style="margin:6px 0 0">Puedes pasar de Ingresos a Licores sin perder lo elegido: todo queda en la misma cuenta.</p></div>` : ""}<div id=vl></div><div class=row style="margin-top:12px"><b>Total</b><b id=vt class=nm>$ 0</b></div><button class=xl id=vg>Registrar venta</button></div>`;
+        ((CTOT = vtot),
+        `<div class=card><b>Pago</b><div class=chips style="margin-top:8px"><button type=button class="opt on" data-k=efectivo onclick="setM('efectivo')"><svg class=ico aria-hidden=true><use href=#i-cash></use></svg> Efectivo</button><button type=button class=opt data-k=transferencia onclick="setM('transferencia')"><svg class=ico aria-hidden=true><use href=#i-transfer></use></svg> Transferencia</button>${CUL ? `<button type=button class=opt data-k=cuenta onclick="setM('cuenta')"><svg class=ico aria-hidden=true><use href=#i-receipt></use></svg> A cuenta</button>` : ""}</div><div id=vtr style="display:none"><label>Referencia o número de la transferencia<input id=vr></label><div class=mu style="margin-top:8px">Foto del comprobante</div><div class=grid style="margin-top:6px"><label class=fbt><svg class=ico aria-hidden=true><use href=#i-camera></use></svg> Tomar foto<input id=vf type=file accept="image/*" capture=environment hidden></label><label class=fbt><svg class=ico aria-hidden=true><use href=#i-image></use></svg> Galería<input id=vf2 type=file accept="image/*" hidden></label></div><div id=vp></div></div>${CUL ? `<div id=vcu style="display:none"><label>Anotar en la cuenta<select id=vcs onchange="CUS=this.value;$('#vcnw').style.display=this.value==='nueva'?'':'none'">${CUL.map((c) => `<option value="${c.id}"${c.id === CUS ? " selected" : ""}>${esc(c.nombre)} · ${money(c.total)}</option>`).join("")}<option value=nueva${CUL.some((c) => c.id === CUS) ? "" : " selected"}>+ Nueva cuenta…</option></select></label><label id=vcnw style="display:${CUL.some((c) => c.id === CUS) ? "none" : ""}">Mesa o nombre del cliente<input id=vcn maxlength=60 placeholder="Mesa 3, Don Carlos, gorra roja…" value="${esc(VCN)}"></label><p class=mu style="margin:6px 0 0">Puedes pasar de Ingresos a Licores sin perder lo elegido: todo queda en la misma cuenta.</p></div>` : ""}<div id=vl></div><div class=row style="margin-top:12px"><b>Total</b><b id=vt class=nm>$ 0</b></div>${efv()}<button class=xl id=vg>Registrar venta</button></div>`);
       // Valor de un ítem vendido: usa el que trae la venta; si no viene, lo calcula
       const isub = (x, i) =>
         i.subtotal != null
@@ -4348,10 +4369,11 @@ ${adm ? `<div class=nm style="margin:26px 0 6px"><svg class=ico aria-hidden=true
             tot = +c.total;
           MET = "efectivo";
           PHOTO = null;
+          CTOT = () => tot;
           m.innerHTML = `<div class=nm style="margin:4px 0 2px"><svg class=ico aria-hidden=true><use href=#i-receipt></use></svg> ${esc(c.nombre)}</div><div class=mu style="margin-bottom:10px">Abierta ${fd(c.abierta_en)}${c.abierta_por ? " por " + esc(c.abierta_por) : ""}</div>
 <div class=card><b>Consumo</b><table class="vt dt"><thead><tr><th>Hora</th><th>Producto</th><th>Cant.</th><th>Valor</th></tr></thead><tbody>${it.map((i) => `<tr><td>${hm(i.agregado_en)}</td><td>${cname(i)}${adm && i.agregado_por ? `<div class=mu>${esc(i.agregado_por)}</div>` : ""}</td><td>${i.cantidad}</td><td>${money(i.precio * i.cantidad)}<br><button class=g onclick="cuQ('${i.id}')" aria-label=Eliminar><svg class=ico aria-hidden=true><use href=#i-trash></use></svg></button></td></tr>`).join("") || "<tr><td colspan=4 class=mu>Aún no tiene productos</td></tr>"}</tbody>${it.length ? `<tfoot><tr><td colspan=3>Ingresos</td><td style="text-align:right">${money(csub(it.filter(cman)))}</td></tr><tr><td colspan=3>Licores</td><td style="text-align:right">${money(csub(it.filter((i) => !cman(i))))}</td></tr><tr><td colspan=3><b>Total</b></td><td style="text-align:right"><b>${money(tot)}</b></td></tr></tfoot>` : ""}</table>
 <div class=grid style="margin-top:12px"><button class=tile onclick="cuAdd('${c.id}','manillas')"><b><svg class=ico aria-hidden=true><use href=#i-plus></use></svg> Ingresos</b><span class=mu>Manillas</span></button><button class=tile onclick="cuAdd('${c.id}','bebidas')"><b><svg class=ico aria-hidden=true><use href=#i-plus></use></svg> Licores</b><span class=mu>Bebidas</span></button></div></div>
-${it.length ? `<div class=card><b>Cobrar la cuenta</b><div class=chips style="margin-top:8px"><button type=button class="opt on" data-k=efectivo onclick="setM('efectivo')"><svg class=ico aria-hidden=true><use href=#i-cash></use></svg> Efectivo</button><button type=button class=opt data-k=transferencia onclick="setM('transferencia')"><svg class=ico aria-hidden=true><use href=#i-transfer></use></svg> Transferencia</button></div><div id=vtr style="display:none"><label>Referencia o número de la transferencia<input id=vr></label><div class=mu style="margin-top:8px">Foto del comprobante</div><div class=grid style="margin-top:6px"><label class=fbt><svg class=ico aria-hidden=true><use href=#i-camera></use></svg> Tomar foto<input id=vf type=file accept="image/*" capture=environment hidden></label><label class=fbt><svg class=ico aria-hidden=true><use href=#i-image></use></svg> Galería<input id=vf2 type=file accept="image/*" hidden></label></div><div id=vp></div></div><div class=row style="margin-top:12px"><b>Total a cobrar</b><b class=nm>${money(tot)}</b></div><button class=xl id=cc>Cobrar ${money(tot)}</button></div>` : ""}
+${it.length ? `<div class=card><b>Cobrar la cuenta</b><div class=chips style="margin-top:8px"><button type=button class="opt on" data-k=efectivo onclick="setM('efectivo')"><svg class=ico aria-hidden=true><use href=#i-cash></use></svg> Efectivo</button><button type=button class=opt data-k=transferencia onclick="setM('transferencia')"><svg class=ico aria-hidden=true><use href=#i-transfer></use></svg> Transferencia</button></div><div id=vtr style="display:none"><label>Referencia o número de la transferencia<input id=vr></label><div class=mu style="margin-top:8px">Foto del comprobante</div><div class=grid style="margin-top:6px"><label class=fbt><svg class=ico aria-hidden=true><use href=#i-camera></use></svg> Tomar foto<input id=vf type=file accept="image/*" capture=environment hidden></label><label class=fbt><svg class=ico aria-hidden=true><use href=#i-image></use></svg> Galería<input id=vf2 type=file accept="image/*" hidden></label></div><div id=vp></div></div><div class=row style="margin-top:12px"><b>Total a cobrar</b><b class=nm>${money(tot)}</b></div>${efv()}<button class=xl id=cc>Cobrar ${money(tot)}</button></div>` : ""}
 <button class="g wide" onclick="cuDel('${c.id}')">Eliminar cuenta</button>`;
           if (!it.length) return;
           fotoIn(async (e) => {
