@@ -1594,6 +1594,13 @@
           -20px 0 60px rgba(0, 0, 0, 0.5);
         animation: sbinr 0.38s cubic-bezier(0.2, 0.9, 0.25, 1);
       }
+      /* Botones del menú lateral con color sólido (sin transparencia):
+         en algunos celulares el fondo semitransparente se pintaba por
+         bloques y aparecía un recuadro más claro en una parte del botón. */
+      .sbi:not(.on) {
+        background: linear-gradient(180deg, #3d5bc4, #304cae);
+        border-color: #4a67cc;
+      }
       @keyframes sbinr {
         from {
           transform: translateX(104%);
