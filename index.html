@@ -2931,7 +2931,8 @@ ${pers()}${r.map((x) => `<div class=card><div class=row><b>${esc(x.tarea)}${x.le
           rojo: "Acompañante",
         },
         MO = { azul: 0, verde: 1, bebe: 1.5, rojo: 2 },
-        // Bebé: se cobra como niño con precio especial (cámbialo aquí si sube)
+        // Bebé: ya no se vende (dic 2026). Se deja para que las ventas viejas
+        // de bebé se sigan viendo bien en los informes.
         BEBE = 10000,
         BB = { id: 0, nombre: "Bebé", precio: BEBE, manilla: "bebe" },
         mname = (x) =>
@@ -4480,7 +4481,6 @@ ${
   man
     ? `<div class=card><b>Manillas</b><div style="margin-top:10px">${[
         ...PR.filter((p) => p.manilla),
-        BB,
       ]
         .sort((a, b) => (MO[a.manilla] ?? 9) - (MO[b.manilla] ?? 9))
         .map(manBtn)
