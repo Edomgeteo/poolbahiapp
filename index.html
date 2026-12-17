@@ -532,6 +532,41 @@
         font-weight: 700;
         margin: 0 -4px;
       }
+      /* Dos relojes compactos lado a lado (inicio y fin del evento).
+         Las filas siguen midiendo 42px porque las ruedas se calculan con ese alto. */
+      .hh2 {
+        display: grid;
+        grid-template-columns: repeat(2, max-content);
+        justify-content: space-between;
+        gap: 8px;
+      }
+      .hh2 .whs {
+        gap: 3px;
+        margin: 4px 0 6px;
+      }
+      .hh2 .whs .wh {
+        padding: 0 2px;
+      }
+      .hh2 .wh::before {
+        left: 2px;
+        right: 2px;
+      }
+      .hh2 .wc {
+        height: 126px;
+        padding: 42px 0;
+        min-width: 34px;
+      }
+      .hh2 .wc div {
+        font-size: 16px;
+        padding: 0 3px;
+      }
+      .hh2 .wc div.on {
+        font-size: 19px;
+      }
+      .hh2 .whs .sep {
+        font-size: 18px;
+        margin: 0 -2px;
+      }
       .wh {
         display: flex;
         gap: 4px;
@@ -3393,7 +3428,7 @@ ${EVV === "prox" ? `<div class="card aviso"><b><svg class=ico aria-hidden=true><
 ${
   adm
     ? `<details class=card id=evf ${EVE || EVNF ? "open" : ""}><summary>${EVE ? "<svg class=ico aria-hidden=true><use href=#i-pencil></use></svg> Editar evento" : "<svg class=ico aria-hidden=true><use href=#i-plus></use></svg> Nuevo evento"}</summary>
-<label>Fecha<input id=ef type=date value="${e.fecha || EVNF || dv(new Date())}"></label><label>Hora de inicio</label>${pick("eh", e.hora || "14:00")}<label>Hora de fin</label>${pick("ehf", e.hora_fin || "18:00")}<div class=mu style="margin-top:4px">En la página pública, el pasadía queda cerrado solo entre estas horas.</div>
+<label>Fecha<input id=ef type=date value="${e.fecha || EVNF || dv(new Date())}"></label><div class=hh2><div><label>Hora de inicio</label>${pick("eh", e.hora || "14:00")}</div><div><label>Hora de fin</label>${pick("ehf", e.hora_fin || "18:00")}</div></div><div class=mu style="margin-top:4px">En la página pública, el pasadía queda cerrado solo entre estas horas.</div>
 <label>Tipo de evento<select id=et>${ETIPOS.map((t) => `<option${(e.tipo || "Cumpleaños") === t ? " selected" : ""}>${t}</option>`).join("")}</select></label>
 <label>Cliente o nombre del evento<input id=ec maxlength=80 value="${esc(e.cliente || "")}" placeholder="Familia Pérez, Colegio San José…"></label>
 <div class=row><label>Teléfono<input id=etl type=tel maxlength=30 value="${esc(e.telefono || "")}"></label><label>Personas<input id=ep type=number min=0 inputmode=numeric value="${e.personas ?? ""}"></label></div>
