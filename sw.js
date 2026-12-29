@@ -1,4 +1,4 @@
-const C = "piscina-v52",
+const C = "piscina-v53",
   F = [
     "./",
     "index.html",
@@ -7,6 +7,8 @@ const C = "piscina-v52",
     "icon-192.png",
     "icon-512.png",
     "apple-touch-icon.png",
+    "estado.js",
+    "roboto.woff2",
   ];
 self.addEventListener("install", (e) =>
   e.waitUntil(

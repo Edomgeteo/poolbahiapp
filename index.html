@@ -2345,7 +2345,7 @@
         const sub = (on, f, t, b) =>
           `<button class="${on ? "on" : ""}" onclick="${f}">${t}${b ? ` <span class=bd style="margin-left:auto;min-width:20px;height:20px;padding:0 6px;border-radius:99px;background:#ff9f43;color:#2a1400;font-size:11px;font-weight:800;display:grid;place-items:center">${b}</span>` : ""}</button>`;
         return `<aside class=sb onclick="event.stopPropagation()"><div class=sbh><img src="icon-192.png" alt=""><div><b>Pool Bahía</b><br><small>${adm ? "Administración" : "Equipo de trabajo"}</small></div><button class=sbx onclick="menu()" aria-label="Cerrar">›</button></div>
-${adm ? `<div class=sbl>Administración</div>${sbI("mant", "<svg class=ico aria-hidden=true><use href=#i-flask></use></svg>", "Mantenimiento")}${sbI("gastos", "<svg class=ico aria-hidden=true><use href=#i-expense></use></svg>", "Gastos")}${sbI("informes", "<svg class=ico aria-hidden=true><use href=#i-file></use></svg>", "Informes")}${sbI("equipo", "<svg class=ico aria-hidden=true><use href=#i-users></use></svg>", "Colaboradores")}${sbI("costos", "<svg class=ico aria-hidden=true><use href=#i-dollar></use></svg>", "Tarifa de horas y servicios")}${sbI("productos", "<svg class=ico aria-hidden=true><use href=#i-tag></use></svg>", "Productos y precios")}` : ""}
+${adm ? `<div class=sbl>Administración</div>${sbI("mant", "<svg class=ico aria-hidden=true><use href=#i-flask></use></svg>", "Mantenimiento")}${sbI("gastos", "<svg class=ico aria-hidden=true><use href=#i-expense></use></svg>", "Gastos")}${sbI("informes", "<svg class=ico aria-hidden=true><use href=#i-file></use></svg>", "Informes")}${sbI("estado", "<svg class=ico aria-hidden=true><use href=#i-image></use></svg>", "Crear estado")}${sbI("equipo", "<svg class=ico aria-hidden=true><use href=#i-users></use></svg>", "Colaboradores")}${sbI("costos", "<svg class=ico aria-hidden=true><use href=#i-dollar></use></svg>", "Tarifa de horas y servicios")}${sbI("productos", "<svg class=ico aria-hidden=true><use href=#i-tag></use></svg>", "Productos y precios")}` : ""}
 <div class=sbl>Mi cuenta</div>${sbI("perfil", "<svg class=ico aria-hidden=true><use href=#i-key></use></svg>", "Cambiar mi PIN")}
 <div class=sbc><div class=rg style="--p:${OFF ? "35%" : k ? "60%" : "100%"}"><i>${OFF ? "<svg class=ico aria-hidden=true><use href=#i-offline></use></svg>" : k ? "<svg class=ico aria-hidden=true><use href=#i-hourglass></use></svg>" : "<svg class=ico aria-hidden=true><use href=#i-check></use></svg>"}</i></div><div style="flex:1;line-height:1.25"><b>${OFF ? "Sin conexión" : k ? "Enviando registros" : "Todo al día"}</b><div class=mu style="font-size:13px">${OFF ? (k ? k + " guardados en el celular" : "Puedes seguir registrando") : k ? k + " por enviar" : "Conectado"}</div></div></div>
 <div class=sbu><div class=av>${esc(S.nombre[0])}</div><div><b>${esc(S.nombre)}</b><div class=mu style="font-size:13px">${adm ? "Administrador" : "Trabajador"}</div></div><button onclick="menu();out()">Salir</button></div></aside>`;
@@ -2388,6 +2388,7 @@ ${adm ? `<div class=sbl>Administración</div>${sbI("mant", "<svg class=ico aria-
             eventos,
             gastos,
             informes,
+            estado,
             productos,
             costos,
             equipo,
@@ -3895,6 +3896,38 @@ ${pers()}${
       };
       const vtb = (h, rows, foot) =>
         `<table class=vt><thead><tr>${h.map((x) => `<th>${x}</th>`).join("")}</tr></thead><tbody>${rows.join("") || `<tr><td colspan=${h.length} class=mu>Sin movimientos</td></tr>`}</tbody>${foot && rows.length ? `<tfoot><tr>${foot.map((x) => `<td><b>${x}</b></td>`).join("")}</tr></tfoot>` : ""}</table>`;
+      // ================= CREAR ESTADO (solo administrador) =================
+      // El módulo está en estado.js y solo se descarga al abrir esta pantalla.
+      let ESTJ = null;
+      async function estado(m) {
+        if (S.rol !== "admin") {
+          m.innerHTML =
+            "<p class=mu>Solo el administrador puede crear estados.</p>";
+          return;
+        }
+        try {
+          if (!window.estadoPantalla) {
+            m.innerHTML = "<p class=mu>Cargando…</p>";
+            ESTJ =
+              ESTJ ||
+              new Promise((ok, mal) => {
+                const j = document.createElement("script");
+                j.src = "estado.js";
+                j.onload = ok;
+                j.onerror = () =>
+                  mal(new Error("No se pudo cargar la pantalla. Revisa tu internet."));
+                document.head.appendChild(j);
+              });
+            await ESTJ;
+          }
+          if (tab === "estado") await window.estadoPantalla(m);
+        } catch (e) {
+          ESTJ = null;
+          if (tab === "estado")
+            m.innerHTML = `<div class=card><b>Crear estado</b><p class=mu>${esc(e.message)}</p><button onclick="show()">Reintentar</button></div>`;
+        }
+      }
+
       async function informes(m) {
         if (S.rol !== "admin") {
           m.innerHTML =
