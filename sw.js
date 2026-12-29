@@ -1,4 +1,4 @@
-const C = "piscina-v53",
+const C = "piscina-v54",
   F = [
     "./",
     "index.html",
